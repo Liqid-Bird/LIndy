@@ -1,0 +1,5268 @@
+
+)==µ)QeyQQÉ===ñð
+\b\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\f\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\f\r\r\r\r\r\r\r\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\b\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\n\n\n\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\b\b\b\b\a
+)))µ=QeyeyÉ)))ñð)))µ
+[0m
+[31m
+[34m
+                                 ! #$%&\'  *+ -. 0123456789       ABCDEFGHIJKLMNOPQRSTUVWXYZ   ^_`abcdefghijklmnopqrstuvwxyz | ~ 
+  <no message available>
+  Span: 
+ (1 frame)
+ (at character 
+ (at line 
+ (at offset 
+ (dart:io)
+ Erfolge geschafft
+ Failed assertion:
+ Focus Scope
+ Fächern hast du eingetragen.
+ GMT
+ IndY-Stunden sind abgezeichnet.
+ Noten in diesem Fach werden auch gelöscht.
+ Offset: 
+ Painting glass with 
+ Plätzen belegt
+ RG 
+ Rebuilding geometry
+ Skipping geometry rebuild.
+ Stunden eingetragen.
+ Stunden eintragen
+ Stunden haben eine Unterschrift.
+ Stunden im Plan.
+ Stunden in IndY.
+ Stunden vorbei
+ Supplierung: 
+ Tage frei
+ Tage konnten nicht geladen werden, die Zahlen sind unvollständig.
+ Tc 
+ Td 
+ Tf 
+ URI
+ ancestor was
+ are not in the same render tree.
+ background:
+ baseline: 
+ brauchst du auf die nächste Schularbeit 
+ brauchst du auf die nächste Schularbeit einen Einser.
+ but was 
+ bytes written but expected 
+ bytes written while expected 
+ bytes.
+ can only be used as a sample-only texture (sampleCount=1, enableShaderReadUsage=true, no render target, no shader write, and storageMode != deviceTransient)
+ cannot be the child of the traversalChild 
+ channel is 
+ channel was discarded before it could be handled.\nThis happens when a plugin sends messages to the framework side before the framework has had an opportunity to register a listener. See the ChannelBuffers API documentation for details on how to configure the channel to expect more messages, or to expect messages to get discarded:\n  https://api.flutter.dev/flutter/dart-ui/ChannelBuffers-class.html\nThe capacity of the 
+ characters long.
+ cm 
+ columns.
+ comes after offset 
+ constructor and forget the \'new\' operator\?
+ contains no elements matching 
+ contains no null elements.
+ declared in class \'
+ declared.
+ decorationStyle:
+ decorationThickness:
+ does not match 
+ doesn\'t have 
+ entfällt.
+ erledigte zeigen
+ exceeds the 
+ fillOpacity:
+ findet doch statt
+ firstLine: 
+ for ColorFilter.
+ frames from 
+ frames)
+ für alle IndY-Stunden als abwesend eingetragen.
+ geht sich mit einer Schularbeit nicht mehr aus.
+ geschafft in diesem Schuljahr
+ gespeichert, dann: 
+ gs 
+ has been registered.
+ hast du keinen Test und keine Hausübung.
+ hält auch mit einem Fünfer.
+ in HTTP header
+ in URI
+ in a line within \"
+ in hit-test order
+ in type cast
+ is empty and cannot be loaded as an image.
+ is expected to be a Hex digit
+ is not a _RenderDeferredLayoutBox
+ is not a _RenderTheater
+ is not a valid link-local address but contains %. Scope id should be used as part of link-local address.
+ is not a valid platformBrightness.
+ ist da: deine Stunden, deine Lehrer und deine Rekorde. Bis Ende August findest du ihn auch unter Ich.
+ ist noch offen.
+ ist wieder Schule.
+ last:
+ lastLine: 
+ licenses.
+ lineSpacing:
+ margins:
+ metrics:
+ must be less than the number of lines in the file, 
+ must be not be greater than the number of characters in the file, 
+ must come after start 
+ must have scheme \'file:\'.
+ must not be greater than the number of characters in the file, 
+ nicht (404). Ist das Repository privat\? Updates gehen nur aus einem öffentlichen Repository.
+ not in range 2..36
+ obj\n
+ oder besser.
+ ohne Unterschrift, weil der Lehrer fehlte
+ on channel 
+ rebuild 
+ rg 
+ shapes.
+ sind noch offen.
+ size limit
+ softMask:
+ statt in 
+ strokeOpacity:
+ texture
+ to jvalue
+ transferFunction:
+ vertritt
+ vom Klassenvorstand abgezeichnet
+ was invoked but isn\'t implemented by 
+ was not loaded.
+ was not.
+ was null, but part 
+ was. Bind every slot in [0, 
+ were not bound but slot 
+ widgets require an Overlay widget ancestor.\nAn overlay lets widgets float on top of other widget children.
+ with matching arguments
+ wordSpacing:
+ · lädt nach, sobald du Netz hast
+ Änderungen im Stundenplan
+!!!!!!!!!##!!#!!!!!!!!!!!!!!!!!!\" !                                                         !                                                                                                                                                                   
+%PDF-
+()Landroid/content/Context;
+()Ljava/io/File;
+()Ljava/lang/Object;
+()Ljava/lang/String;
+(...)
+(JJLjava/lang/String;)Lio/flutter/plugins/sharedpreferences/SharedPreferencesApiRegistrar;
+(Lio/flutter/plugins/sharedpreferences/SharedPreferencesApiRegistrar;)J
+(Ljava/lang/Object;)Z
+(Ljava/lang/String;DLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+(Ljava/lang/String;I)Ljava/io/File;
+(Ljava/lang/String;JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+(Ljava/lang/String;Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+(Ljava/lang/String;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+(Ljava/lang/String;ZLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+(Ljava/lang/String;[BLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+(\?:
+(\?:\\r\\n)\?[ \\t]+
+(\?:^|[,;]\\s*)(lindy|lindy_k)=([^;,\\s]*)
+(\?:^|[^\\d.])b\?(\\d{3,})(\?:\\D|$)
+(\?<=\\b\\d{1,2}\\.\?) (\?=(\?:J[aä]n|Feb|M[aä]r|Apr|Ma[iy]|Jun|Jul|Aug|Sep|O[kc]t|Nov|De[zc]))|(\?<=[a-z]) (\?=\\d{1,2}:\\d\\d$)
+(\?<G
+(\?<g
+(\\d)\\.
+(\\d+\\.\\d+(\?:\\.\\d+)\?)
+(^[a-zA-Z][-+.a-zA-Z\\d]*://|[^/])$
+(elided 
+(elided one frame from 
+(가)
+(나)
+(다)
+(라)
+(마)
+(바)
+(사)
+(아)
+(오전)
+(오후)
+(자)
+(주)
+(차)
+(카)
+(타)
+(파)
+(하)
+) + EdgeInsetsDirectional(
+) exceed a page height (
+) must be a multiple of BYTES_PER_ELEMENT (
+) must be in the range [1, 
+) to HostBuffer-managed DeviceBuffer (frame=
+) would result in an illegal infinite size (
+). Stimmt die Uhrzeit am Handy\?
+). To avoid that, the Overlay tried to size itself to one of its children, but no suitable non-positioned child that belongs to an OverlayEntry with canSizeOverlay set to true could be found.
+). You probably need a SpanningWidget or use a single page layout
+): part 
++xml
+, 0x1, 
+, 0x2, 
+, 0x3, 
+, 0x4, 
+, 0x5, 
+, 0x6, 
+, 0x7, 
+, 0x8, 
+, 0x9, 
+, 0xa, 
+, Today
+, \n\t
+, address = 
+, advanceWidth:
+, ascent:
+, buffer=
+, bytes: 
+, camera: 
+, character 
+, column 
+, dann hast du aus.
+, descent:
+, die es gibt.
+, errno = 
+, fileSelectorNativeException: 
+, heute in 
+, host: 
+, invalid port \'
+, isPrepared: 
+, leftBearing:
+, length=
+, logMessage: 
+, maxHeight: 
+, message: 
+, mimeType: 
+, name: 
+, offset=
+, path = \'
+, paths: 
+, port = 
+, port: 
+, renderingMode:
+, rightBearing:
+, so lief es bisher.
+, status: 
+, then you are done.
+, until
+, uri = 
+, uri=
+, usePhotoPicker: 
+. Stunde hast du laut Untis 
+. The app may not function as expected until you remove this plugin from pubspec.yaml
+. Unterrichtest du bald selbst\?
+.<anonymous closure>
+.\nNone of the provided map keys matched this set, and the type \"
+/AcroForm
+/Annots
+/Ascent
+/Author
+/BaseFont
+/CapHeight
+/Catalog
+/Contents
+/Count
+/CreationDate
+/Descent
+/DeviceRGB
+/Encoding
+/ExtGState
+/Fields
+/Filter
+/FirstChar
+/Flags
+/FlateDecode
+/Font
+/FontBBox
+/FontDescriptor
+/FontName
+/Group
+/ImageB
+/ImageC
+/Index
+/Info
+/ItalicAngle
+/Kids
+/LastChar
+/Length
+/MediaBox
+/MissingWidth
+/Name
+/PDF
+/Page
+/PageMode
+/Pages
+/Parent
+/Pattern
+/ProcSet
+/Producer
+/Resources
+/Root
+/Shading
+/SigFlags
+/Size
+/StemH
+/StemV
+/Subtype
+/Text
+/Title
+/Transparency
+/Type
+/Type1
+/UseNone
+/Version
+/Widths
+/WinAnsiEncoding
+/XObject
+/XRef
+/entry/date/\?indy_date=
+/specialindy/\?start_date=
+/studentcount/\?indy_date=
+/validdays/\?start_date=
+/validdays/status/\?start_date=
+0 Tr 
+0 j 
+0123456789ABCDEF
+0123456789abcdef
+0123456789abcdefghijklmnopqrstuvwxyz
+1 Stunde eintragen
+1 Stunde vorbei
+1 Stunde wird in IndY eingetragen. Ändern kannst du sie bis zum Tag davor.
+1 day left
+1 lesson over
+1 license.
+1 ohne Unterschrift, weil der Lehrer fehlte
+1 period entered
+1 period will be booked in IndY. You can change it until the day before.
+1 unsigned because the teacher was absent
+10 IndY periods entered
+10 IndY periods in December
+10 IndY periods in March and April
+10 Stunden an Montagen. Wer macht sowas freiwillig\?
+10 periods on Fridays. The weekend is waiting.
+10 periods on Mondays. Who does that voluntarily\?
+10 periods on Wednesdays
+10 periods with {0}. You say hi now.
+100 IndY periods. Respect.
+100 periods and at least 95 % signed
+100 periods signed
+15 periods in one month
+15 periods of {0}
+1⁄10
+20 IndY days in a row. Are you a robot\?
+20 IndY-Tage in Folge. Bist du ein Roboter\?
+20 periods spent with {0}. You really know each other by now.
+20 periods with {0}
+200 IndY periods
+25 IndY periods
+25 periods signed
+30 periods without a single absence entered
+300 IndY periods. People will talk about it for years.
+3dml
+4 Ziffern, die du dir merken kannst
+4.3.1
+40 Stunden {0}. Unterrichtest du bald selbst\?
+40 periods of {0}. Teaching it yourself soon\?
+40 periods with {0}. You’re basically part of the furniture.
+5 IndY periods in June
+5 characters or more
+5 periods in one week (this week)
+5.0.0
+5.1.0
+5.2.0
+5.3.0
+5.4.0
+5.4.1
+5.5.0
+5.6.0
+50 IndY periods
+60 Hz, mit Quality 120 Hz.
+60 Hz, or 120 Hz with Quality.
+75 periods with {0}. You should really be paying rent there.
+: Not greater than or equal to 
+: Not in inclusive range 
+: Not less than or equal to 
+: Only valid value is 
+: Valid value range is empty
+: \"
+: \'
+: _url \'
+: errno = 
+: index must not be negative
+: index should be less than 
+: no indices are valid
+:1080
+:dynamic_assert_assignable_stc_check
+<Default Text Editing Shortcuts>
+<Default WidgetsApp Shortcuts>
+<Shortcut Registrar>
+<State<StatefulWidget>>
+<Type1 Font \"
+<asynchronous suspension>
+<null>
+<optimized out>
+<unknown>
+===== asynchronous gap ===========================
+> object.
+>.+\?)
+A 1 on an exam
+A Dart object attempted to access a native peer, but the native peer has been collected (nullptr). This is usually the result of calling methods on a native-backed object when the native resources have already been disposed.
+A DefaultSelectionStyle constructed with DefaultSelectionStyle.fallback cannot be incorporated into the widget tree, it is meant only to provide a fallback value returned by DefaultSelectionStyle.of() when no enclosing default selection style is present in a BuildContext.
+A DefaultTextStyle constructed with DefaultTextStyle.fallback cannot be incorporated into the widget tree, it is meant only to provide a fallback value returned by DefaultTextStyle.of() when no enclosing default text style is present in a BuildContext.
+A GitHub repository or a link. Android only accepts versions signed with LIndy\'s key.
+A RenderObject does not have any constraints before it has been laid out.
+A few effects less.
+A message on the 
+A more efficient solution is to split your build function into several widgets. This introduces a new context from which you can obtain the Scaffold. In this solution, you would have an outer widget that creates the Scaffold populated by instances of your new inner widgets, and then in these inner widgets you would use Scaffold.of().\nA less elegant but more expedient solution is assign a GlobalKey to the Scaffold, then use the key.currentState property to obtain the ScaffoldState rather than using the Scaffold.of() function.
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDaaIIQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQQRRRRRbbbbbbbbbbb
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFFFFFFFFFFFFFFFFGGGGGGGGGGGGGGGGHHHHHHHHHHHHHHHHHHHHHHHHHHHIHHHJEEBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBKCCCCCCCCCCCCDCLONNNMEEEEEEEEEEE
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_
+AES_GCM_NoPadding
+AVRInput
+AVRPower
+Ab dem 24. Dezember liegt auf Heute ein Geschenk mit deinem Rückblick seit September
+Abbreviation, day, period, room
+Abendrot
+AbiSpecificInteger is missing mapping for \"
+Abmelden\?
+Abort
+Abwesend melden
+Abwesend melden\?
+Accel
+AccessibilityFocusBlockType.
+Account and data
+Account and school
+Acht neue Hintergründe mit Fotos, dazu eine Vorschau für alle dreizehn
+Across all subjects.
+Add a few grades and there will be more here.
+Add a period
+Add an animated frame\?
+Add grades and LIndy works out your average.
+Add tests yourself or connect Untis.
+Add your first grade.
+Added by you
+Address family not supported by protocol family, sourceAddress.type must be 
+Advent effort
+Again
+Alert turned off.
+Alignment.bottomLeft
+Alignment.topRight
+All IndY periods
+All colors are grayscale, no chroma.
+All days
+All effects on.
+All entries
+All grades
+All periods
+All render target attachments must render into the same size. Check that all color and depth-stencil attachments use matching texture sizes and mip levels.
+All rooms
+All teachers
+AllCandidates
+Alle Effekte an.
+Alle Einträge
+Alle Elemente, Auren und der Profil-Hintergrund werden auf den Anfang zurückgesetzt. Mit „Rückgängig\" holst du alles zurück, solange du den Editor nicht schließt.
+Alle Lehrer
+Alle Noten
+Alle Räume
+Alle Stunden
+Alle Tage
+Alles auf einen Blick
+Alles neu gezeichnet
+Alles wieder da
+Allow \"Install unknown apps\" for LIndy once, then tap Install again.
+Almost everything signed. Your form teacher loves you.
+Almost identical to Fidelity.\nTokens and palettes match source color.\nPrimary Container is source color, adjusted to ensure contrast with surfaces.\n\nTertiary palette is analogue of source color.\nFound by dividing color wheel by 6, then finding the 2 colors adjacent to source.\nThe one that increases hue is used.
+Alphanumeric
+Already waiting for next.
+Als Nächstes
+Als Nächstes: 
+Als Nächstes: {0}
+Also on the lock screen
+AltGraph
+AltLeft
+AltRight
+Am Freitag, mit den Namen der Lehrer
+Am Morgen
+Am Tag hell, am Abend dunkel
+Am einfachsten: ein öffentliches GitHub-Repository, z. B. „noah/lindy\". Das Build-Skript lädt die neue APK dort hoch, wenn du es mit LINDY_GITHUB_REPO=noah/lindy startest (einmalig „gh auth login\"). Alternativ ein Link zu einer update.json, die das Skript in ~/Downloads ablegt.\n\nLIndy schaut alle paar Stunden nach, meldet sich per Push-Nachricht und beim Öffnen mit einem Pop-up und fragt, bevor etwas installiert wird.
+Am öftesten bei 
+Am öftesten bei {0}
+An async operation is currently pending
+An diesem Tag gibt es kein Angebot.
+An diesem Tag steht nichts im Plan.
+An diesem Tag voll
+An exam counts
+An unexpected error occurred.
+Andere Datei wählen
+Andere Schriftdatei wählen
+Android bremst LIndy
+Android is slowing LIndy down
+AndroidBiometricType.
+AndroidOverscrollIndicator.
+Angemeldet bei IndY
+Animation beim Start
+AnimationBehavior.
+Animierten Rahmen dazu\?
+Another exception was thrown: 
+Antippen und entsperren
+AppExitResponse.
+AppLifecycleState.detached
+AppLifecycleState.inactive
+AppSwitch
+Arena no longer in use, `releaseAll(reuse: false)` was called.
+ArrowDown
+ArrowLeft
+ArrowRight
+ArrowUp
+As fast as your display can go.
+Assertion failed
+Assertion failed: 
+Assertiveness.
+Asset not found
+AssetManifest.bin
+AssetSource(path: 
+At least 90 % signed (from 20 periods)
+At {0} you have
+Attempt to access isolate static field \'
+Attempt to access variable that was not assigned a value.
+Attempt to execute code removed by Dart AOT compiler (TFA)
+Attempted to use type \'
+Attn
+Auch Regen und Nebel, braucht deinen Standort
+Auch am Sperrbildschirm
+Auch wenn nichts im Plan steht
+AudioBalanceLeft
+AudioBalanceRight
+AudioBassBoostDown
+AudioBassBoostToggle
+AudioBassBoostUp
+AudioEvent(eventType: 
+AudioEventType.
+AudioFaderFront
+AudioFaderRear
+AudioLogLevel.
+AudioPlayer has been disposed
+AudioPlayerException(\n\t
+AudioPlayers Error: 
+AudioPlayers Exception: 
+AudioPlayers throw: 
+AudioSurroundModeNext
+AudioTrebleDown
+AudioTrebleUp
+AudioVolumeDown
+AudioVolumeMute
+AudioVolumeUp
+Auf Heute, auf die Sekunde genau
+Authenticate to access
+Auto saver
+AutofillContextAction.
+AutovalidateMode.
+Average and goals
+Average {0}
+AxisDirection.
+BESP
+Back to the design\'s font
+BackdropSeed.
+Backquote
+Backslash
+Backspace
+Backup and PDF
+Bad end position: 
+Bad start position: 
+Bad state: 
+Basic
+Basic 
+Battery saver is on, LIndy is running like Performance right now
+Beere
+Behoben: Bei supplierten Stunden stand weiter „entfällt“. Jetzt steht dort, was du stattdessen hast
+Behoben: Ohne Internet waren gespeicherte Aufgaben plötzlich weg
+Bei Samsung manchmal nur über Developer options, dort „Live notifications for all apps“
+Bei neuer Version melden
+Berry
+Bis Neujahr gibt es ein Weihnachts-Special. Es kommt ab jetzt jedes Jahr am 1. Dezember von selbst wieder, ausschalten geht in den Einstellungen unter Bewegung
+Bis Neujahr siehst du das Weihnachtsbild, nur Fotos bleiben.
+Bis zur Pause
+Bis {0} hast du keinen Test und keine Hausübung.
+Black on white, good in the sun
+Blue arcs
+Blur while swiping
+Book 1 period
+Book IndY
+Book a period
+Book from any page with the plus at the bottom right
+Book the week
+Book your first period and there will be more here.
+Book {0} periods
+Booked, can be changed
+Booked.
+BorderStyle.
+BoxConstraint <
+BoxHeightStyle.
+BoxWidthStyle.
+BracketLeft
+BracketRight
+Braucht am wenigsten Akku.
+BrightnessDown
+BrightnessUp
+BrowserBack
+BrowserFavorites
+BrowserForward
+BrowserHome
+BrowserRefresh
+BrowserSearch
+BrowserStop
+Build 560
+Busiest month
+ButtonTextTheme.
+By NFC, QR code or file
+By NFC, phone to phone
+By hand
+CONNECT
+CacheRetrievalError(code: 
+CacheRetrievalResult(type: 
+CacheRetrievalType.
+Calendar, offers and regular week are now together under IndY. Grades, achievements and statistics are under Me
+Camera
+Camera permission denied.
+CameraDevice.
+CameraFacing.
+CameraFocus
+CameraLensType.
+Can be changed until 23:59 the day before
+Can\'t finalize a finalized Request.
+Can\'t modify a finalized Request.
+Cancelled: {0}
+Cannot add event after closing
+Cannot add event while adding a stream
+Cannot add new events after calling close
+Cannot add new events while doing an addStream
+Cannot add to a fixed-length list
+Cannot add to an unmodifiable list
+Cannot be a string, number, boolean, record, null, Pointer, Struct or Union
+Cannot change
+Cannot change an unmodifiable set
+Cannot check existence
+Cannot check existence of file
+Cannot clone a disposed image.\nThe clone() method of a previously-disposed Image was called. Once an Image object has been disposed, it can no longer be used to create handles, as the underlying data may have been released.
+Cannot close file
+Cannot complete a future with itself
+Cannot copy file to \'
+Cannot create file
+Cannot delete file
+Cannot extract a file path from a 
+Cannot extract a file path from a URI with a fragment component
+Cannot extract a file path from a URI with a query component
+Cannot extract a non-Windows file path from a file URI with an authority
+Cannot fire new event. Controller is already firing an event
+Cannot instantiate abstract class 
+Cannot modify an unmodifiable list
+Cannot modify unmodifiable map
+Cannot open file
+Cannot open stdio file for: 
+Cannot remove from a fixed-length list
+Cannot remove from an unmodifiable list
+Cannot render empty liquid-glass geometry.
+Cannot retrieve length of file
+Cannot retrieve modification time
+Cannot send errors on sockets
+Cannot set the body fields of a Request with content-type \"
+Canvas::Create
+Canvas::clipPath
+Canvas::clipRRect
+Canvas::clipRSuperellipse
+Canvas::clipRect
+Canvas::drawArc
+Canvas::drawCircle
+Canvas::drawDRRect
+Canvas::drawImage
+Canvas::drawImageRect
+Canvas::drawLine
+Canvas::drawOval
+Canvas::drawPaint
+Canvas::drawPath
+Canvas::drawPoints
+Canvas::drawRRect
+Canvas::drawRSuperellipse
+Canvas::drawRect
+Canvas::drawShadow
+Canvas::getTransform
+Canvas::restore
+Canvas::rotate
+Canvas::save
+Canvas::saveLayer
+Canvas::saveLayerWithoutBounds
+Canvas::scale
+Canvas::transform
+Canvas::translate
+CapsLock
+CertificateException
+Change PIN
+Change grade
+Change period
+Change profile picture
+Changed: {0}
+ChannelDown
+ChannelUp
+CharacterCategory.
+CharacterType.
+Check account and school
+Check now
+CheckedState.
+Choose a period
+Choose a subject
+Choose another file
+Choose another font file
+Choose at least one period.
+Chunk size overflows the integer
+Class \'
+Classic ist wieder da, das Standard-Design aus LIndy 1. Du findest es in den Einstellungen bei den Designs
+Classic und Milchglas
+Client is closed
+ClientException with 
+ClientException: 
+Clipboard.hasStrings
+ClipboardStatus.
+ClosedCaptionToggle
+Closure call with mismatched arguments: function \'
+CodeInput
+Codec failed to produce an image, possibly due to invalid image data.
+Codec::dispose
+Codec::frameCount
+Codec::getNextFrame
+Codec::repetitionCount
+ColorF0Red
+ColorF1Green
+ColorF2Yellow
+ColorF3Blue
+ColorF4Grey
+ColorF5Brown
+ColorFilter::Create
+ColorFilter::initLinearToSrgbGamma
+ColorFilter::initMatrix
+ColorFilter::initSrgbToLinearGamma
+ColorSpace.
+Colour and shape on the home screen
+Column may not be negative, was 
+Comma
+CommandBuffer has already been submitted.
+Compose
+Compressed pixel format 
+Computation ended without result
+Concurrent modification during iteration: 
+Connect Untis to see your next lesson here.
+Connected with QR code
+Connected with password
+Connected.
+Connected. There are {0} periods on your timetable this week.
+Connection attempt cancelled, host: 
+Connection closed before data was received
+Connection closed before full body was received
+Connection closed before full header was received
+Connection closed before response was received
+Connection closed while receiving data
+Connection failed
+Connection terminated during handshake
+ConnectionState.
+Constraints are not available because RenderView has not been given a configuration yet.
+Constructor will never be called because null is never provided as current tween.
+Contains invalid character code, not 0 <= code <= 0x10FFFF
+Contains invalid characters.
+Content size below specified contentLength.  
+Content size exceeds specified contentLength. 
+Content-Length must contain only digits
+Content-Length too large
+ContextMenu
+ContextMenu.hideSystemContextMenu
+ContextMenu.onDismissSystemContextMenu
+ContextMenu.onPerformCustomAction
+ContextMenu.showSystemContextMenu
+ContextMenuButtonType.
+Control character in string
+ControlLeft
+ControlRight
+Convert
+Converting object did not return an encodable object:
+Converting object to an encodable object failed:
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is copied below, and is also available with a FAQ at:\nhttps://scripts.sil.org/OFL\n\n\n-----------------------------------------------------------\nSIL OPEN FONT LICENSE Version 1.1 - 26 February 2007\n-----------------------------------------------------------\n\nPREAMBLE\nThe goals of the Open Font License (OFL) are to stimulate worldwide\ndevelopment of collaborative font projects, to support the font creation\nefforts of academic and linguistic communities, and to provide a free and\nopen framework in which fonts may be shared and improved in partnership\nwith others.\n\nThe OFL allows the licensed fonts to be used, studied, modified and\nredistributed freely as long as they are not sold by themselves. The\nfonts, including any derivative works, can be bundled, embedded, \nredistributed and/or sold with any software provided that any reserved\nnames are not used by derivative works. The fonts and derivatives,\nhowever, cannot be released under any other type of license. The\nrequirement for fonts to remain under this license does not apply\nto any document created using the fonts or their derivatives.\n\nDEFINITIONS\n\"Font Software\" refers to the set of files released by the Copyright\nHolder(s) under this license and clearly marked as such. This may\ninclude source files, build scripts and documentation.\n\n\"Reserved Font Name\" refers to any names specified as such after the\ncopyright statement(s).\n\n\"Original Version\" refers to the collection of Font Software components as\ndistributed by the Copyright Holder(s).\n\n\"Modified Version\" refers to any derivative made by adding to, deleting,\nor substituting -- in part or in whole -- any of the components of the\nOriginal Version, by changing formats or by porting the Font Software to a\nnew environment.\n\n\"Author\" refers to any designer, engineer, programmer, technical\nwriter or other person who contributed to the Font Software.\n\nPERMISSION & CONDITIONS\nPermission is hereby granted, free of charge, to any person obtaining\na copy of the Font Software, to use, study, copy, merge, embed, modify,\nredistribute, and sell modified and unmodified copies of the Font\nSoftware, subject to the following conditions:\n\n1) Neither the Font Software nor any of its individual components,\nin Original or Modified Versions, may be sold by itself.\n\n2) Original or Modified Versions of the Font Software may be bundled,\nredistributed and/or sold with any software, provided that each copy\ncontains the above copyright notice and this license. These can be\nincluded either as stand-alone text files, human-readable headers or\nin the appropriate machine-readable metadata fields within text or\nbinary files as long as those fields can be easily viewed by the user.\n\n3) No Modified Version of the Font Software may use the Reserved Font\nName(s) unless explicit written permission is granted by the corresponding\nCopyright Holder. This restriction only applies to the primary font name as\npresented to the users.\n\n4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font\nSoftware shall not be used to promote, endorse or advertise any\nModified Version, except to acknowledge the contribution(s) of the\nCopyright Holder(s) and the Author(s) or with their explicit written\npermission.\n\n5) The Font Software, modified or unmodified, in part or in whole,\nmust be distributed entirely under this license, and must not be\ndistributed under any other license. The requirement for fonts to\nremain under this license does not apply to any document created\nusing the Font Software.\n\nTERMINATION\nThis license becomes null and void if any of the above conditions are\nnot met.\n\nDISCLAIMER\nTHE FONT SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT\nOF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE\nCOPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,\nINCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL\nDAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING\nFROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM\nOTHER DEALINGS IN THE FONT SOFTWARE.
+Could not allocate 
+Could not load file at 
+Countdown in der Statusleiste
+Countdown in the status bar
+Counting starts with your first booking.
+Counting your IndY periods
+Courier
+Courier-Bold
+Courier-BoldOblique
+Courier-Oblique
+CrSel
+Creation failed
+CupertinoButtonSize.
+CupertinoSystemText
+CupertinoUserInterfaceLevelData.
+Curve sketching
+Cyclic error in JSON stringify
+C∕kg
+DELETE
+Da geht noch was
+Dafür braucht LIndy einmal deine IndY-Anmeldung. Sie wurde beim letzten Mal nicht gespeichert.
+Dafür ist gerade kein IndY-Tag offen.
+Dafür warst du 
+Dafür warst du {0} Stunden in IndY.
+Damit hat das Schuljahr angefangen.
+Damit hat es angefangen: 
+Damit hat es angefangen: {0}
+Damit wäre ein ausgezeichneter Erfolg drin.
+Danach hast du aus
+Daneben\? Dein Freund scannt den Code in LIndy auf „Heute“ oder einfach mit der Kamera.
+Danube
+Dark once the sun sets in Ybbs.
+Dart/
+DartPerformanceMode.
+DartPluginRegistrant_EnsureInitialized
+DartRuntimeHooks::GetCallbackFromHandle
+DartRuntimeHooks::GetCallbackHandle
+DartRuntimeHooks::Logger_PrintDebugString
+DartRuntimeHooks::Logger_PrintString
+DartRuntimeHooks::ScheduleMicrotask
+Das Handy vibriert öfter mit: bei Schaltern und Reglern, beim langen Drücken, beim Abhaken und wenn etwas nicht geklappt hat
+Das Standard-Design aus LIndy 1
+Das alte LiquidOS ist zurück, mit den Bögen im Hintergrund und dem Tagesablauf auf Heute. Es ersetzt das neue
+Das alte LiquidOS mit Bögen und Tagesablauf
+Das hast du seit September hinter dir. Jetzt ist frei.
+Das ist deine beste Note bisher.
+Das ist keine Schriftdatei.
+Data on closed connection
+Data on failed connection
+DatePickerEntryMode.
+DatePickerMode.
+Day Grid
+DebugSemanticsDumpOrder.
+DecompositionType.
+DecorationPosition.
+Default profile\?
+Deferred library 
+DeferredLoadException: \'
+Dein Handy gibt keine Farbe weiter, das geht erst ab Android 12.
+Dein Rückblick auf 
+Dein Rückblick auf {0} ist da: deine Stunden, deine Lehrer und deine Rekorde. Bis Ende August findest du ihn auch unter Ich.
+Dein Rückblick kommt gleich …
+Dein Schuljahr in Zahlen
+Dein Stammplatz
+Dein Standort wird auf etwa 1 km gerundet und nur an open-meteo.com geschickt.
+Dein Stundenplan hat sich geändert
+Dein angefangener Eintrag ist noch da.
+Dein stärkster Monat.
+Dein stärkster Monat. Am öftesten warst du am 
+Dein stärkster Monat. Am öftesten warst du am {0} da.
+Deine Daten
+Deine IndY-Stunden werden gezählt
+Deine Noten
+Deine Noten zum Durchtippen
+Deine Schule zeigt keine Lehrerliste. Hier sind die Lehrer aus deinem Plan.
+Deine Zugangsdaten werden von diesem Handy gelöscht. Einstellungen und Noten bleiben da.
+Deine fixen IndY-Stunden. LIndy trägt sie für die nächsten 7 Tage auf einmal ein.
+Deine jetzigen Einstellungen werden durch die aus der Datei ersetzt. Danach schließt sich LIndy.
+Delete entry\?
+Delete grade\?
+Delete template\?
+Delete {0}\?
+Deletion failed
+Der Energiesparmodus ist an, LIndy läuft gerade wie Performance
+Der Knopf steht im Kalender, wenn du einen Tag antippst. Er trägt sofort ein.
+Der Knopf trägt deine Stunde ein
+Der Knopf trägt dich als abwesend ein
+Der Link geht nicht auf.
+Der QR-Code gilt nicht mehr. Lass ihn in WebUntis neu anzeigen und scanne nochmal. Stimmt die Uhrzeit am Handy\?
+Der Schnelleintrag ist noch nicht fertig eingerichtet. Das geht in den Einstellungen unter Schnelleintrag.
+Der Tag als Himmel, darunter das Tal
+Design, Untis, Sprache
+Design, Untis, language
+Design, hell oder dunkel und Schwarz. Alles andere bleibt auf diesem Gerät.
+DeviceBuffer creation failed
+DeviceFileSource(path: 
+DiagnosticLevel.
+Die Angebote laden noch.
+Die Daten bleiben auf deinem Handy. Das Passwort liegt verschlüsselt im sicheren Speicher.
+Die Farbe von deinem Handy-Hintergrund.
+Die Note in diesem Fach wird auch gelöscht.
+Die Stamm-Woche gibt es nicht mehr
+Die Stunde läuft in Glas voll
+Die vom Design
+Die von LIndy
+Die {0} Noten in diesem Fach werden auch gelöscht.
+Dienstag und Donnerstag gelten nicht mehr als IndY-Tage
+Diese Woche versuchen
+Dieselbe PIN, dasselbe Muster oder Passwort
+Digest
+Digit0
+Digit1
+Digit2
+Digit3
+Digit4
+Digit5
+Digit6
+Digit7
+Digit8
+Digit9
+Dimmer
+DirectionOverride.
+Directory listing failed
+Directory: \'
+Discard changes\?
+Discs
+DisplayFeatureState.
+DisplayFeatureType.
+DisplaySwap
+DisplayToggleIntExt
+Donau
+Doppelt
+Double release error
+Double-check whether the map was used in a place that documents support for WidgetStateProperty objects. If so, please file a bug report. (The https://pub.dev/ page for a package contains a link to \"View/report issues\".)
+DragStartBehavior.
+Dreifach
+Du findest sie bei „Ich“ unter „Erfolge“.
+Du hast 5.6.0
+Du hast dann aus
+Du hast noch keine IndY-Stunde.
+Du hast noch keine Stunde verpasst.
+Du startest mit
+Du wirst am 
+Du wirst am {0} für alle IndY-Stunden als abwesend eingetragen.
+Du wirst für diese Stunden als abwesend eingetragen.
+Dunkel ist es
+Dunkel, sobald in Ybbs die Sonne untergeht.
+Düne
+Easiest: a public GitHub repository, e.g. “noah/lindy”. The build script uploads the new APK there if you start it with LINDY_GITHUB_REPO=noah/lindy (once “gh auth login”). Alternatively a link to an update.json that the script puts in ~/Downloads.\n\nLIndy checks every few periods, notifies you by push and with a pop-up when you open it, and asks before installing anything.
+EdgeInsets(
+EdgeInsetsDirectional(
+Editable periods
+Editable, open periods
+EditableText-
+Eigene Aufgabe
+Eigene PIN
+Ein Geschenk für dich
+Ein GitHub-Repository oder ein Link. Android nimmt nur Versionen mit dem Schlüssel von LIndy an.
+Ein Tipp auf eine Blase macht eine Welle. Beginnt die nächste Stunde, läuft die alte Farbe ab und die neue ein. Dafür brauchst du Ausgewogen oder Quality, ausschalten geht in den Einstellungen unter Bewegung
+Ein paar Effekte weniger.
+Eine Schularbeit zählt
+Eingetragen, änderbar
+Einmalige kurze Umfrage: Was würdest du an LIndy ändern, was weglassen, was fehlt\? Die Antworten gehen anonym an den Entwickler
+Einstellungen, Noten und Aufgaben in eine Datei
+Eintrag löschen\?
+Eintragen geht von jeder Seite aus mit dem Plus unten rechts
+Eintragen kannst du dich ab 
+Eintragen kannst du dich ab {0}.
+Eintragen und nachschauen
+Eisu
+Eject
+Empty IP address
+Encoded surrogate
+EndCall
+Endet auf .ttf oder .otf
+Ends in .ttf or .otf
+EngineLayer::dispose
+Enter Date
+Enter a few IndY periods and your Wrapped will show up here.
+Entfall, Supplierung, neuer Lehrer oder Raum. An Schultagen schaut LIndy etwa alle 15 Minuten nach.
+Entfall: {0}
+Entfernen
+Equal
+EraseEof
+Erfolge geschafft
+Erlaube LIndy einmal „Install unknown apps“ und tipp dann nochmal auf Installieren.
+Erlaube LIndy einmal „Unbekannte Apps installieren\" und tippe dann nochmal auf Installieren.
+Error event raised in event handler : error condition has been reset
+Error handler must accept one Object or one Object and a StackTrace as arguments, and return a value of the returned future\'s type
+Error handler must accept one Object or one Object and a StackTrace as arguments.
+Error on 
+ErrorContext.
+Escape
+Even if nothing is scheduled
+Event Method does not exist 
+Every design gets its own Christmas look. There is a present from the 24th and fireworks on New Year’s Eve. After New Year everything is back to normal.
+Every morning at {0}
+Every school day at the chosen time: quizzes and exams, homework due, substitutes, cancellations, room changes, your IndY periods and when it starts. Nothing on days off. The overview is updated when you open LIndy.
+Everything at a glance
+Everything is back
+ExSel
+Exactly 133 or 137 periods. Leet!
+Exactly 42 periods. The universe nods.
+Exam aced
+Exception in Java: 
+Excused by class teacher
+Execute
+Exists failed
+Expando:
+Expected envelope List, got 
+Expected envelope, got nothing
+Expected method call Map, got 
+Expecting \'=\'
+FILL
+FINER
+FINEST
+FLUTTER_TEST
+Fach anlegen
+Fach entfernen
+Fach entfernen\?
+Fach wählen
+Failed host lookup: \'
+Failed to append draw
+Failed to bind uniform
+Failed to bind uniform (no uniform struct named \'
+Failed to convert string to a JString: 
+Failed to decode data using encoding \'
+Failed to decode data using encoding \'utf-8\'
+Failed to initialize ShaderLibrary: 
+Failed to load dynamic library at path: 
+Failed to parse HTTP, 
+Failed to parse header value
+Failed to rasterize a picture: 
+Failed to write range (offset=
+Farbe und Form am Homescreen
+FavoriteClear0
+FavoriteClear1
+FavoriteClear2
+FavoriteClear3
+FavoriteRecall0
+FavoriteRecall1
+FavoriteRecall2
+FavoriteRecall3
+FavoriteStore0
+FavoriteStore1
+FavoriteStore2
+FavoriteStore3
+Ferien und Feiertage: {0}
+Ferien-Ansicht
+Field \'
+Field trip
+FieldAccessError: 
+File closed
+File: \'
+FileResponse(path: 
+FileSelectorExceptionCode.
+FileSelectorNativeException(fileSelectorExceptionCode: 
+FileSystemException
+FileTypes(mimeTypes: 
+FinalMode
+FinalizerEntry_SetExternalSize
+Find a timetable
+FindClass
+FinderPatternPosition.
+Fingerprint or face
+FloatingCursorDragState.
+FloatingCursorDragState.end
+FloatingCursorDragState.start
+FloatingCursorDragState.update
+FloatingLabelBehavior.
+Flutter GPU geometry render failed: 
+Flutter GPU is required for LiquidGlass. Enable it in the platform manifest or with --enable-flutter-gpu.
+Flutter GPU is unavailable; LiquidGlassLayer is using FakeGlass. Enable Impeller and Flutter GPU for the full glass effect. 
+FlutterError
+Flüssigkeit folgt dem Handy
+Flüssigkeit und Planänderungen
+FnLock
+FocusHighlightMode.
+FocusHighlightStrategy.
+FocusTraversalGroup
+FontCollection::LoadFontFromList
+FontLoader is already loaded
+For a {0} you need a 1 on the next exam.
+For a {0} you need a {1} or better on the next exam.
+For the list of periods and the calendar. Free moving, rotating, photos, texts and auras are in the profile editor.
+Forgot PIN\?
+Four digits, only for LIndy
+FragmentProgram::Create
+FragmentProgram::initFromAsset
+Free in Untis
+Free now, from {0} in
+Frei laut Untis
+Frei, danach
+Freunde scannen den QR mit der Kamera (oder bekommen den Code geschickt), kopieren den Text und tippen in LIndy unter Vorlagen auf „Code einfügen\". Eigene Fotos werden nicht mitgeschickt.
+Frohes neues Jahr!
+From December to early January
+From an hour before school until it ends
+From phone
+Full on this day
+Full timetable
+Future already completed
+Future not completed
+Färbt sich nach deiner Stunde
+Fünf Designs aus eurer Umfrage: LiquidOS, HyperOS, Liquid, Nebel und Material. Fach, Kontrast und Kompakt sind weg
+Fünf neue Designs
+Für heute hast du aus.
+Für {0} brauchst du auf die nächste Schularbeit einen Einser.
+Für {0} brauchst du auf die nächste Schularbeit {1} oder besser.
+GRAD
+GameButton1
+GameButton10
+GameButton11
+GameButton12
+GameButton13
+GameButton14
+GameButton15
+GameButton16
+GameButton2
+GameButton3
+GameButton4
+GameButton5
+GameButton6
+GameButton7
+GameButton8
+GameButton9
+GameButtonA
+GameButtonB
+GameButtonC
+GameButtonLeft1
+GameButtonLeft2
+GameButtonMode
+GameButtonRight1
+GameButtonRight2
+GameButtonSelect
+GameButtonStart
+GameButtonThumbLeft
+GameButtonThumbRight
+GameButtonX
+GameButtonY
+GameButtonZ
+Ganzer Plan
+Geht ab Android 16
+Gemacht von
+GeneralOptions(allowMultiple: 
+Genieß die freien Tage.
+GeometryFragment
+GeometryUniforms
+GeometryVertex
+Gerade frei, ab 
+Gerade frei, ab {0} in
+Gerade ist kein IndY-Tag offen.
+Gerät
+GestureDisposition.
+GestureMode.
+GestureRecognizerState.
+GetExceptionDetails
+GetGlobalEnv
+Getting current working directory failed
+Geändert: {0}
+Gilt in der ganzen App und in jedem Design.
+Gipfel
+GitHub can’t find {0}/{1} (404). Is the repository private\? Updates only work from a public repository.
+GitHub findet {0}/{1} nicht (404). Ist das Repository privat\? Updates gehen nur aus einem öffentlichen Repository.
+Glas mit Lichtbrechung
+Glas, das Licht bricht
+Glass that bends light
+GlassFrameState.
+Gleicher Look im Web
+Global Event Method does not exist 
+GlobalAudioEvent(eventType: 
+GlobalAudioEventType.
+GlobalObjectKey
+Glowing period badge
+GoBack
+GoHome
+Goal (periods)
+Goal progress (periods)
+Goal {0} periods
+Gone: own background picture, profile editor, tab editor and text colour. Your grades, tasks and profile picture are still there
+Grades, tasks, finished homework and the look are the same in the app and on LIndy Web. They are stored encrypted on the school server.
+Gradient::Create
+Gradient::initLinear
+Gradient::initRadial
+GroupFirst
+GroupLast
+GroupNext
+GroupPrevious
+GrowthDirection.
+Guide
+GuideNextDay
+GuidePreviousDay
+HEAD
+HMAC is closed
+HTTP connection timed out after 
+HTTP headers are not mutable
+HTTP request failed. Client is already closed.
+HTTPS_PROXY
+HTTP_PROXY
+HangulMode
+HanjaMode
+Hankaku
+HapticFeedback.vibrate
+HapticFeedbackType.errorNotification
+HapticFeedbackType.heavyImpact
+HapticFeedbackType.lightImpact
+HapticFeedbackType.mediumImpact
+HapticFeedbackType.selectionClick
+HapticFeedbackType.successNotification
+Has not run in the background yet
+Hash.add() called after close().
+Hashing is unsupported for messages with more than 2^53 bits.
+Header field
+Header value
+HeadsetHook
+Hell und Dunkel wechseln auf Wunsch mit der Tageszeit, nach der Sonne oder zu deinen eigenen Zeiten. Der Schalter ist in den Einstellungen unter Aussehen
+Helvetica
+Helvetica-Bold
+Helvetica-BoldOblique
+Helvetica-Oblique
+HeroFlightDirection.
+Heute letzter Tag
+Heute und Ich sind in jedem Design anders aufgebaut. In Liquid läuft die Stunde in einer Glaskugel voll, in Nebel wandert die Sonne über deinen Tag
+Heute zeigt oben, was du gerade hast und wo du danach hinmusst. Darunter kommen deine Stunden, Änderungen und Aufgaben
+Hibernate
+Hide password
+Hintergrundfotos
+Hiragana
+HiraganaKatakana
+Holiday view
+Holidays: {0}
+Honorary member with {0}
+Host platform returned null value for non-null return value.
+HttpClientResponseCompressionState.
+HttpException: 
+Hyphens.
+INFO
+IO Service
+IPv4
+IPv4 address should contain exactly 4 parts
+IPv4 addresses cannot have a scope ID
+IPv6
+Ice ribbon
+Ideas and design
+Ideen und Design
+If a period is full, tap the bell in the list of periods. LIndy checks every 15 minutes and lets you know as soon as someone leaves. Then the alert turns itself off.
+If a period is full, tap the bell under Offers. LIndy checks every 15 minutes.
+If it fails, your LIndy PIN helps
+Illegal IPv4 address, 
+Illegal IPv6 address, address is too short
+Illegal IPv6 address, an IPv6 part can contain a maximum of 4 hex digits
+Illegal IPv6 address, an address must contain at most 8 parts
+Illegal IPv6 address, an address without a wildcard must contain exactly 8 parts
+Illegal IPv6 address, invalid character
+Illegal IPv6 address, invalid start colon
+Illegal IPv6 address, missing part
+Illegal IPv6 address, only one wildcard `::` is allowed
+Illegal character in path
+Illegal character in path: 
+Illegal drive letter 
+Illegal length 
+Illegal path character 
+Illegal percent encoding in URI
+Illegal scheme character
+Illegal value 
+Im Winter
+Im dunklen Modus, spart Akku bei OLED
+Image::dispose
+Image::height
+Image::toByteData
+Image::width
+ImageDescriptor::height
+ImageDescriptor::initEncoded
+ImageDescriptor::instantiateCodec
+ImageDescriptor::width
+ImageFilter.shader only supported with Impeller rendering engine.
+ImageFilter.shader requires that the first uniform is a vec2 and at least one sampler uniform is present.\n
+ImageFilter::Create
+ImageFilter::equals
+ImageFilter::initBlur
+ImageFilter::initColorFilter
+ImageFilter::initComposeFilter
+ImageFilter::initMatrix
+ImageFilter::initShader
+ImageRepeat.
+ImageSelectionOptions(maxWidth: 
+ImageShader::Create
+ImageShader::initWithImage
+ImmutableBuffer::dispose
+ImmutableBuffer::init
+ImmutableBuffer::initFromAsset
+ImmutableBuffer::initFromFile
+In Liquid steht in jeder Blase, was sie zeigt. Ferien haben ihr eigenes Zeichen, zu Weihnachten einen Baum statt der Sonne
+In Untis and the calendar, swiping changes the week or month
+In Untis und im Kalender wechselt Wischen die Woche oder den Monat
+In dark mode, saves battery on OLED
+In den Blasen auf Heute und Ich
+In den Einstellungen kannst du es jederzeit wechseln.
+In den nächsten Tagen hast du keinen Unterricht.
+In den nächsten Tagen ist keiner geplant.
+In der {0}. Stunde hast du laut Untis {1}.
+In period {0} Untis shows {1}.
+In the morning
+In winter
+IndY abgezeichnet
+IndY antwortet nicht
+IndY eintragen
+IndY empfangen
+IndY entries in the timetable
+IndY in Untis
+IndY is not answering
+IndY laut Untis
+IndY on {0} · {1} period\n{2}\nJoin with LIndy: {3}
+IndY period {0}
+IndY period {0} with {1}
+IndY periods
+IndY periods as PDF
+IndY periods so far
+IndY periods this school year
+IndY {0}. Std. bei {1}
+IndY-Einträge im Plan
+IndY-Stunden als PDF
+IndY-Stunden bisher
+IndY-Tag ansehen
+Index out of range
+Indigo
+InitDartApiDL
+Input too long. 
+Insert
+InstantReplay
+IntegerDivisionByZeroException
+Internal error
+Internal error: unexpected format for ready message: \'
+InternalError: \'
+InternalFlutterGpu_CommandBuffer_Initialize
+InternalFlutterGpu_CommandBuffer_Submit
+InternalFlutterGpu_Context_GetMinimumUniformByteAlignment
+InternalFlutterGpu_Context_InitializeDefault
+InternalFlutterGpu_DeviceBuffer_Initialize
+InternalFlutterGpu_DeviceBuffer_InitializeWithHostData
+InternalFlutterGpu_DeviceBuffer_Overwrite
+InternalFlutterGpu_RenderPass_Begin
+InternalFlutterGpu_RenderPass_BindPipeline
+InternalFlutterGpu_RenderPass_BindUniformDeviceIndexed
+InternalFlutterGpu_RenderPass_BindVertexBufferDevice
+InternalFlutterGpu_RenderPass_Draw
+InternalFlutterGpu_RenderPass_Initialize
+InternalFlutterGpu_RenderPass_SetColorAttachment
+InternalFlutterGpu_RenderPass_SetPrimitiveType
+InternalFlutterGpu_RenderPass_SetScissor
+InternalFlutterGpu_RenderPass_SetViewport
+InternalFlutterGpu_RenderPipeline_Initialize
+InternalFlutterGpu_ShaderLibrary_GetShader
+InternalFlutterGpu_ShaderLibrary_InitializeWithAsset
+InternalFlutterGpu_Shader_GetUniformMemberOffset
+InternalFlutterGpu_Shader_GetUniformStructIndex
+InternalFlutterGpu_Shader_GetUniformStructSize
+InternalFlutterGpu_Texture_AsImage
+InternalFlutterGpu_Texture_Initialize
+InternetAddress(\'
+InternetAddressType: 
+IntlBackslash
+IntlRo
+IntlYen
+Invalid 
+Invalid HTTP header field name: 
+Invalid HTTP header field value: 
+Invalid IPv6 address with scope ID
+Invalid IPv6 host entry.
+Invalid IPvFuture address character
+Invalid MIME type
+Invalid Transfer-Encoding header: chunked must be the final transfer coding in requests (RFC 7230 section 3.3.3 rule 3).
+Invalid URL encoding
+Invalid UTF-8 byte
+Invalid argument
+Invalid arguments for \'overflow\' method sent to dev.flutter/channel-buffers (arguments must be a two-element list, channel name and flag state)
+Invalid arguments for \'overflow\' method sent to dev.flutter/channel-buffers (channel name must be less than 254 characters long)
+Invalid arguments for \'overflow\' method sent to dev.flutter/channel-buffers (first argument must be a string)
+Invalid arguments for \'overflow\' method sent to dev.flutter/channel-buffers (second argument must be a boolean)
+Invalid arguments for \'resize\' method sent to dev.flutter/channel-buffers (arguments must be a two-element list, channel name and new capacity)
+Invalid arguments for \'resize\' method sent to dev.flutter/channel-buffers (channel name must be less than 254 characters long)
+Invalid arguments for \'resize\' method sent to dev.flutter/channel-buffers (channel name must not contain any null bytes)
+Invalid arguments for \'resize\' method sent to dev.flutter/channel-buffers (first argument must be a string)
+Invalid arguments for \'resize\' method sent to dev.flutter/channel-buffers (second argument must be an integer in the range 0 to 2147483647)
+Invalid base64 data
+Invalid base64 encoding length 
+Invalid base64 padding, \'=\' not at the end
+Invalid base64 padding, more than two \'=\' characters
+Invalid base64 padding, padded length must be multiple of four, is 
+Invalid bytes parameter in SecureSocket.read (bytes: 
+Invalid character
+Invalid content length 
+Invalid date format
+Invalid direction 
+Invalid double
+Invalid empty scheme
+Invalid encoding before padding
+Invalid end of authority
+Invalid envelope
+Invalid envelope: 
+Invalid file mode for this operation
+Invalid format.
+Invalid header field name, with 
+Invalid hex digit
+Invalid image dimensions.
+Invalid internet address 
+Invalid length parameter in SecureSocket.read (length: 
+Invalid length, must be multiple of four
+Invalid method call
+Invalid method call: 
+Invalid number
+Invalid number of arguments in evaluate response
+Invalid offset parameter in SecureSocket.read (offset: 
+Invalid padding character
+Invalid port
+Invalid port 
+Invalid proxy configuration 
+Invalid radix-
+Invalid raw value.
+Invalid request body \"
+Invalid request method
+Invalid request, empty URI
+Invalid request, unexpected 
+Invalid response line
+Invalid response line, failed to parse HTTP version
+Invalid response status code with 
+Invalid response, invalid HTTP version
+Invalid response, status code is over 3 digits
+Invalid status code 
+Invalid type for \"path\": 
+Invalid type: 
+Invalid unicode escape
+Invalid value
+Invalid value in input: 
+InvalidOperation
+Isolate.exit
+Isolate.spawn
+Isolate.spawn ready
+IsolateSpawnException: 
+Ist eine Stunde voll, tipp bei den Angeboten auf die Glocke. LIndy schaut alle 15 Minuten nach.
+JSESSIONID=([^;,\\s]+)
+Jeden Morgen um 
+Jeden Morgen um {0}
+Jedes Design bekommt ein eigenes Weihnachtskleid. Dazu ein Geschenk ab dem 24. und Feuerwerk zu Silvester. Nach Neujahr ist alles wieder wie vorher.
+Jedes Design hat bis Neujahr ein eigenes Weihnachtskleid. Ausschalten geht in den Einstellungen unter Bewegung
+Jedes Fach hat seine Form
+Jetzt ansehen
+Jetzt bis 
+Jetzt bis {0}
+Jetzt dunkel, hell ab 
+Jetzt hell, dunkel ab 
+Jetzt nachschauen
+JunjaMode
+Jänner|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember
+Kachel für die Quick Settings
+Kalender, Angebote und Stamm-Woche sind jetzt zusammen unter IndY. Noten, Erfolge und Statistik findest du unter Ich
+KanaMode
+KanjiMode
+Katakana
+Kein Angebot
+Kein Blur. Für ältere Geräte.
+Kein IndY-Tag offen
+Kein Test
+Kein Unterricht mehr
+Kein Wecker gestellt
+Keine Tests, keine Hausübungen, alles wie immer
+Keine Änderungen
+Key not in map.
+Key11
+Key12
+KeyA
+KeyB
+KeyC
+KeyCipherAlgorithm.
+KeyD
+KeyDataTransitMode.
+KeyE
+KeyEventDeviceType.
+KeyEventResult.
+KeyEventType.
+KeyF
+KeyG
+KeyH
+KeyI
+KeyJ
+KeyK
+KeyL
+KeyM
+KeyN
+KeyO
+KeyP
+KeyQ
+KeyR
+KeyS
+KeyT
+KeyU
+KeyV
+KeyW
+KeyX
+KeyY
+KeyZ
+KeyboardLayoutSelect
+KeyboardLockMode.
+KeyboardSide.
+KeychainAccessibility.
+Kleines Update
+Konto und Daten
+Konto und Schule
+Konto und Schule prüfen
+Küste von oben
+LANDSCAPE_LEFT
+LANDSCAPE_RIGHT
+LIndy 5.6.0
+LIndy 5.6.0 (Build 560)
+LIndy Web hat jetzt dieselben fünf Designs. Stellst du in der App eines um, sieht das Web beim nächsten Öffnen genauso aus, und umgekehrt
+LIndy asks when you open it and after more than 30 seconds in the background.
+LIndy can play quiet music. It is off until you turn it on. Volume and your own music are in Settings.
+LIndy closes now. Just open it again.
+LIndy darf dir gerade nichts melden
+LIndy fragt beim Öffnen und wenn sie länger als 30 Sekunden im Hintergrund war.
+LIndy is not allowed to notify you
+LIndy ist aktuell (5.6.0).
+LIndy kann leise Musik spielen. Sie ist aus, bis du sie einschaltest. Lautstärke und eigene Musik findest du in den Einstellungen.
+LIndy meldet sich, sobald ein Platz frei wird.
+LIndy meldet sich, wenn sich dein Stundenplan ändert: Entfall, Supplierung, neuer Lehrer oder Raum
+LIndy needs your IndY sign-in once for this. It was not saved last time.
+LIndy redet direkt mit IndY und WebUntis. Deine Passwörter liegen verschlüsselt auf diesem Handy. Noten und Aufgaben gehen nur mit eingeschaltetem Abgleich verschlüsselt an LIndy Web.
+LIndy schließt sich jetzt. Öffne sie einfach neu.
+LIndy talks directly to IndY and WebUntis. Your passwords are stored encrypted on this phone. Grades and tasks only go to LIndy Web, encrypted, if you turn on sync.
+LIndy will tell you when a place opens up.
+LIndy\'s own
+Landroid/content/Context;
+Lang1
+Lang2
+Lang3
+Lang4
+Lang5
+Lange auf das App-Symbol drücken: gleich eintragen, zum Stundenplan oder einen Plan suchen
+Last day off.
+Last day today
+Last on {0}/{1} at {2}
+LastNumberRedial
+LateInitializationError: 
+Later in Settings, Snow and weather
+LaunchApp1
+LaunchApp2
+LaunchApplication1
+LaunchApplication2
+LaunchAssistant
+LaunchCalendar
+LaunchContacts
+LaunchControlPanel
+LaunchMail
+LaunchMediaPlayer
+LaunchMusicPlayer
+LaunchPhone
+LaunchScreenSaver
+LaunchSpreadsheet
+LaunchWebBrowser
+LaunchWebCam
+LaunchWordProcessor
+Leave empty if unchanged
+Leer lassen, wenn es gleich bleibt
+Leg fest, wo du jede Woche hingehst.
+Lehrausgang
+Lehrer, Fach oder Tätigkeit
+Lesson text
+LetterForm.
+Letzter freier Tag.
+Letzter freier Tag. 
+Licences
+Lichter
+Light or dark
+Like Android, in your colour
+Like outside
+Line may not be negative, was 
+Link: \'
+LinkedListEntry is already in a LinkedList
+Lio/flutter/plugins/sharedpreferences/FlutterError;
+Liquid-Bird/Lindy
+Liquid: Die Flüssigkeit in den Blasen bleibt waagrecht, wenn du das Handy kippst, und schwappt nach. Das Licht auf dem Glas wandert mit, und wenn es kräftig schwappt, spürst du es
+Liquid: Die Flüssigkeit in den Blasen schwappt weniger und kommt schneller zur Ruhe
+Liquid: In den Blasen siehst du jetzt eine richtige Oberfläche, Luftblasen und Licht am Glas
+Liquid: Wenn keine Stunde ansteht, ist die große Blase auf Heute eine Schneekugel. Schüttle das Handy oder tipp drauf, dann schneit es
+LiquidGlass requires Flutter GPU. Run with Flutter 3.47 or newer and enable Flutter GPU for the target platform.
+LiquidGlass.child
+LiquidGlassGeometryState.
+LiquidGlassLayer.child
+LiquidOS besteht jetzt aus Milchglas: Der Hintergrund scheint weich durch jede Karte. HyperOS sieht mit blauer Farbe, großer Uhr und runden Knöpfen mehr nach Xiaomi aus
+List of periods
+ListProgram
+ListTileStyle.
+ListTileTitleAlignment.
+Live Updates are off
+Live-Updates sind aus
+LiveContent
+LiveText.isLiveTextInputAvailable
+LiveTextInputStatus.
+Ljava/lang/Boolean;
+Ljava/lang/Object;
+Ljava/lang/Throwable;
+LoadAction.
+Local \'
+LocalFile: \'
+Lock grades
+LockState.
+LogOff
+Look Up
+Look back
+Look back, statistics and settings are new
+Look mit App und Web teilen
+LookUp.invoke
+Läuft, das dauert ein paar Sekunden.
+Läuft, solange LIndy offen ist
+MOBILE_SCANNER_ALREADY_STARTED_ERROR
+MOBILE_SCANNER_BARCODE_ERROR
+MOBILE_SCANNER_CAMERA_PERMISSION_DENIED
+MOBILE_SCANNER_NO_CAMERA_ERROR
+MOBILE_SCANNER_UNSUPPORTED_OPERATION
+Made by
+MailForward
+MailReply
+MailSend
+MannerMode
+MaterialGradientFragment
+MaterialIcons
+MaterialTapTargetSize.
+MaterialTintGradientFragment
+Matrix cannot be inverted
+MaxLengthEnforcement.
+MediaApps
+MediaAudioTrack
+MediaClose
+MediaFastForward
+MediaLast
+MediaPause
+MediaPlay
+MediaPlayPause
+MediaRecord
+MediaRewind
+MediaSelect
+MediaSelectionOptions(imageSelectionOptions: 
+MediaSkip
+MediaSkipBackward
+MediaSkipForward
+MediaStepBackward
+MediaStepForward
+MediaStop
+MediaTopMenu
+MediaTrackNext
+MediaTrackPrevious
+Mein IndY-Jahr 
+Mein IndY-Jahr {0}
+Meine IndY-Stunden
+Melden, wenn ein Platz frei wird
+Meldung ausgeschaltet.
+Meldungen kommen dadurch oft Stunden zu spät
+Menu.closed
+Menu.opened
+Menu.selectedCallback
+Message corrupted
+Meta
+MetaLeft
+MetaRight
+Method \"
+MethodChannel.invokeMethod unexpectedly returned null.
+MicrophoneMuteToggle
+MicrophoneToggle
+MicrophoneVolumeDown
+MicrophoneVolumeMute
+MicrophoneVolumeUp
+Microtasks are not supported
+Mindestens 5 Zeichen schreiben
+Minus
+Missing \'.\' in IPvFuture address
+Missing address in IPvFuture address, host, cursor
+Missing end `]` to match `[` in host
+Missing expected digit
+Missing extension byte
+Missing hex-digit in IPvFuture address
+Missing native clip geometry
+Missing padding character
+Missing periods
+MissingPlatformDirectoryException(
+MissingPluginException(
+Mit Passwort
+Mit deinem WebUntis-Login zeigt die Stundenliste bei jedem IndY-Angebot, ob es in eine Freistunde passt oder mit einer anderen Stunde kollidiert. Die Daten bleiben auf deinem Handy, das Passwort liegt verschlüsselt im sicheren Speicher.\n\nServer und Schule findest du in WebUntis im Browser: in der Adresse steht z. B. „neilo.webuntis.com\" und „\?school=sz-ybbs\".
+Mit der Kamera scannen, dann lädt die neueste LIndy-APK direkt von GitHub.
+Mit diesen Filtern gibt es nichts.
+Mit übertragen werden Design, Hell oder Dunkel, der Wechsel nach Tageszeit und Echtes Schwarz. Ausschalten kannst du das in den Einstellungen unter Aussehen
+Mitteilung zur Probe
+Mitteilungen sind aus
+MobileScannerAuthorizationState.
+MobileScannerBarcodeException(
+MobileScannerBarcodeException(Could not detect a barcode in the input image.)
+MobileScannerErrorCode.
+MobileScannerException(
+ModeChange
+ModifierKey.
+Months
+More than one value for header 
+Most often with {0}
+MultitouchDragStrategy.
+Must be positive and <= 2^32
+Must not be null
+My IndY periods
+My IndY year {0}
+NOTICES.Z
+NO_PROXY
+Nach Tageszeit wechseln
+Nach der Sonne
+Name oder Kürzel
+Name or code
+NativeIllegalArgumentException(
+NativeSemanticsFlags::initSemanticsFlags
+NativeStringAttribute::initSpellOutStringAttribute
+NavigateIn
+NavigateNext
+NavigateOut
+NavigatePrevious
+NavigationMode.
+Navigator Scope
+Negative input exceeds the limit of integer
+Neu in LIndy 5.6.0
+Neu zählen
+Neue Kachel für die Quick Settings mit deiner nächsten Stunde. Hinzufügen kannst du sie in den Einstellungen unter Widgets
+Neue Version von LIndy
+Neuer Build von 4.3.0 – keine sichtbaren Änderungen
+Neues Widget: Homescreen lange drücken, dann Widgets und LIndy.
+Never synced
+New grade
+New task
+New version of LIndy
+New widget: long-press the home screen, then Widgets and LIndy.
+Next month
+Next to each other\? Scan the code in LIndy on Today or with the camera.
+NextCandidate
+NextFavoriteChannel
+NextUserProfile
+Nicht bestätigt, die Sperre bleibt aus.
+Nicht geladen
+Nicht mehr dabei: eigenes Hintergrundbild, Profil-Editor, Tab-Editor und Textfarbe. Deine Noten, Aufgaben und dein Profilbild sind noch da
+Nicht nötig, du nutzt den QR-Code
+Nichts eingetragen
+Nichts mehr einzutragen
+No IndY day is open for this right now.
+No IndY day is open right now.
+No IndY day open
+No IndY periods on this day.
+No JNI instance is available
+No JNI or FFI api available
+No Overlay widget found.
+No Scaffold ancestor could be found starting from the context that was passed to Scaffold.of(). This usually happens when the context provided is from the same StatefulWidget as that whose build function actually creates the Scaffold widget being sought.
+No absences (from 20 periods)
+No blur. For older devices.
+No cards, only type and fog
+No constructor \'
+No content even though contentLength was specified to be greater than 0: 
+No day
+No element
+No events after a done.
+No host specified in URI 
+No implementation found for method 
+No instance 
+No invertible liquid-glass shapes to render.
+No licenses.
+No offers
+No periods yet
+No proxies given
+No static 
+No subjects yet
+No such element
+No such method or field: 
+No tests, no homework, everything as usual
+No top-level 
+NoSuchMethodError: 
+NoSuchMethodError: Cannot assign to final variable \'
+Noch 1 Tag
+Noch keine Fächer
+Noch keine Stunden
+Noch nicht verbunden
+Noch nichts da
+Noch nichts eingetragen\? Beim Tag auf „Heute“ gibt es jetzt gleich „Empfangen“ (NFC oder QR) neben „Eintragen“
+Noch nie abgeglichen
+Noch {0} Tage
+Noch {0} Tage frei
+Non-https connection \"
+NonConvert
+None planned in the next few days.
+Not a byte value at index 
+Not a capture group name: 
+Not a valid jstring pointer.
+Not a valid method
+Not confirmed, the lock stays off.
+Not connected yet
+Not loaded
+Not needed, you use the QR code
+Not signed yet
+Note löschen\?
+Note ändern
+Noten bisher
+Noten sperren
+Noten und Aufgaben überall gleich
+Noten, Aufgaben, erledigte Hausübungen und der Look sind in der App und auf LIndy Web gleich. Am Schulserver liegen sie verschlüsselt.
+Nothing booked
+Nothing booked yet
+Nothing here yet
+Nothing is offered on this day.
+Nothing left to book
+Nothing matches these filters.
+Nothing on the timetable this day.
+Notifications often arrive hours late because of it
+Now Bar and Live Update
+Now Bar und Live-Update
+Now until {0}
+NumLock
+Numpad0
+Numpad1
+Numpad2
+Numpad3
+Numpad4
+Numpad5
+Numpad6
+Numpad7
+Numpad8
+Numpad9
+NumpadAdd
+NumpadBackspace
+NumpadClear
+NumpadClearEntry
+NumpadComma
+NumpadDecimal
+NumpadDivide
+NumpadEnter
+NumpadEqual
+NumpadMemoryAdd
+NumpadMemoryClear
+NumpadMemoryRecall
+NumpadMemoryStore
+NumpadMemorySubtract
+NumpadMultiply
+NumpadParenLeft
+NumpadParenRight
+NumpadSubtract
+Nur mit Ausgewogen oder Quality
+Nächster Monat
+Nächster Tag: 
+OS Error
+Oder selbst eingeben
+Offen, änderbar
+Office period
+Office period note
+Offset (
+Offset may not be negative, was 
+Ohne Karten, nur Schrift und Nebel
+Ohne Tag
+On Friday, with the teachers\' names
+On Samsung sometimes only in Developer options, under \"Live notifications for all apps\"
+On Today, to the second
+OnDemand
+One exam is not enough to reach {0} any more.
+One hundred!
+Only open with fingerprint, face or code
+Open WebUntis in the browser, then Profile, Data access, and tap Display under \"Access via Untis Mobile\". Scan the code or upload a screenshot of it. You need no password for this.
+Open navigation menu
+Open them with fingerprint, face or your phone\'s code.
+Open, can be changed
+Opens with
+Operation \'toDartString\' not allowed on a \'nullptr\'.
+Or type it
+Out of Memory
+Out of range.
+Out of unicode range
+Out of {0}.
+Over half your periods with {0}. That’s real loyalty.
+OverflowBarAlignment.
+OverflowBoxFit.
+Overlay was given infinite constraints and cannot be sized by a suitable child.
+OverlayChildLocation.
+Overlong encoding
+Own PIN
+PIN vergessen\?
+PORTRAIT_DOWN
+PORTRAIT_UP
+PROXY 
+PageDown
+PageOrientation.
+PageUp
+PaintPhase.
+Pairing
+Paragraph::alphabeticBaseline
+Paragraph::computeLineMetrics
+Paragraph::didExceedMaxLines
+Paragraph::dispose
+Paragraph::getClosestGlyphInfo
+Paragraph::getGlyphInfoAt
+Paragraph::getLineBoundary
+Paragraph::getLineMetricsAt
+Paragraph::getNumberOfLines
+Paragraph::getPositionForOffset
+Paragraph::getRectsForPlaceholders
+Paragraph::getRectsForRange
+Paragraph::getWordBoundary
+Paragraph::height
+Paragraph::ideographicBaseline
+Paragraph::layout
+Paragraph::maxIntrinsicWidth
+Paragraph::minIntrinsicWidth
+Paragraph::paint
+Paragraph::width
+ParagraphBuilder::Create
+ParagraphBuilder::addPlaceholder
+ParagraphBuilder::addText
+ParagraphBuilder::build
+ParagraphBuilder::pop
+ParagraphBuilder::pushStyle
+Passwort verstecken
+Passwort von IndY nehmen
+Passwort zeigen
+Pastel tokens, low chroma palettes (32).\nDefault Material You theme at 2021 launch.
+Path.combine() failed.  This may be due an invalid path; in particular, check for NaN values.
+Path::Create
+Path::addArc
+Path::addOval
+Path::addPath
+Path::addPathWithMatrix
+Path::addPolygon
+Path::addRRect
+Path::addRSuperellipse
+Path::addRect
+Path::arcTo
+Path::arcToPoint
+Path::clone
+Path::close
+Path::contains
+Path::cubicTo
+Path::getBounds
+Path::lineTo
+Path::moveTo
+Path::op
+Path::quadraticBezierTo
+Path::reset
+Path::setFillType
+Path::shift
+Path::transform
+PathAccessException
+PathException: 
+PathExistsException
+PathNotFoundException
+Pattern matching error
+Pause, danach
+PdfCrossRefEntryType.
+PdfFontMetrics(left:
+PdfLineCap.
+PdfPageMode.
+PdfPageRotation.
+PdfPoint(
+PdfRect(
+PdfStringFormat.
+PdfTextRenderingMode.
+PdfVersion.
+Per NFC empfangen geht jetzt, ohne LIndy zu öffnen: Handy entsperren und an das andere halten. Beide brauchen dafür LIndy, das sendende Handy ab dieser Version
+Per NFC, Handy an Handy
+Per NFC, QR-Code oder Datei
+Per.
+Performance while your phone saves battery
+Performance, solange dein Handy Energie spart
+Period
+Period booked.
+Period count
+Period {0}
+Period {0} free
+Period {0}: {1}
+Periods
+Periods in IndY
+Periods not signed
+Periods per month
+Periods per teacher
+Periods per weekday
+Periods this month
+Periods this week
+Periods {0}–{1}
+Periods {0}–{1} free
+Photos from Unsplash, cropped. Unsplash License: https://unsplash.com/license\n\nGipfel: Greg Shield, https://unsplash.com/photos/Du30R57aCyM\n\nWelle: Tim Marshall, https://unsplash.com/photos/yEOCA6oiVqg\n\nWald: Paul Jarvis, https://unsplash.com/photos/6J--NXulQCs\n\nDüne: Luca Zanon, https://unsplash.com/photos/aViOQZzikVs\n\nNordlicht: Vashishtha Jogi, https://unsplash.com/photos/bClr95glx6k\n\nKüste von oben: NASA, https://unsplash.com/photos/6-jTZysYY_U\n\nLichter: Sebastian Muller, https://unsplash.com/photos/VLdaxYyXJvw\n\nQualle: Marat Gilyadzinov, https://unsplash.com/photos/wpTWYBll4_w\n
+Pick a design
+Picture::dispose
+Picture::toImage
+Picture::toImageSync
+PictureRecorder did not start recording.
+PictureRecorder::Create
+PictureRecorder::endRecording
+PigeonDefaultClassName32uh4ui3lh445uh4h3l2l455g4y34u
+PinPDown
+PinPMove
+PinPToggle
+PinPUp
+PixelFormat.
+Place available
+PlaceholderAlignment.
+PlaceholderSpanIndexSemanticsTag(
+Plan suchen
+Platform interfaces must not be implemented with `implements`
+PlatformConfigurationNativeApi::DefaultRouteName
+PlatformConfigurationNativeApi::EndWarmUpFrame
+PlatformConfigurationNativeApi::GetRootIsolateToken
+PlatformConfigurationNativeApi::GetScaledFontSize
+PlatformConfigurationNativeApi::Render
+PlatformConfigurationNativeApi::RequestDartPerformanceMode
+PlatformConfigurationNativeApi::RequestViewFocusChange
+PlatformConfigurationNativeApi::RespondToPlatformMessage
+PlatformConfigurationNativeApi::ScheduleFrame
+PlatformConfigurationNativeApi::SendChannelUpdate
+PlatformConfigurationNativeApi::SendPlatformMessage
+PlatformConfigurationNativeApi::SetApplicationLocale
+PlatformConfigurationNativeApi::SetNeedsReportTimings
+PlatformConfigurationNativeApi::SetSemanticsTreeEnabled
+PlatformConfigurationNativeApi::UpdateSemantics
+PlatformException(
+PlaySpeedDown
+PlaySpeedReset
+PlaySpeedUp
+Plays while LIndy is open
+Pointer address must be aligned to a multiple of the element size (2).
+PointerChange.
+PointerDeviceKind.
+PointerSignalKind.
+Pointer_asTypedListFinalizerAllocateData
+Pointer_asTypedListFinalizerCallbackPointer
+PortContinuation__ctor
+Positive input exceeds the limit of integer
+PowerOff
+Powered by Flutter
+Practice for the exam
+Previous month
+PreviousCandidate
+Print
+PrintScreen
+PrivacyScreenToggle
+Process
+ProcessText.processTextAction
+ProcessText.queryTextActions
+Profilbild ändern
+Programmierung
+Props
+Proxy failed to establish tunnel (
+Purple
+QR sign-in failed: {0} ({1}). Is your phone’s time correct\?
+QR-Anmeldung fehlgeschlagen: {0} ({1}). Stimmt die Uhrzeit am Handy\?
+QrCodeElement.
+QrDataModuleShape.
+QrEyeShape.
+QrInputTooLongException: 
+QrValidationStatus.
+Qualle
+RSA_ECB_OAEPwithSHA_256andMGF1Padding
+RSuperellipse::Create
+RSuperellipse::contains
+Radix 
+Rain and fog too, needs your location
+RandomToggle
+RangeError
+Raum geändert
+Raum zeigen
+Raum {0}: {1}
+RawShapeType.
+RawSocketEvent.closed
+RawSocketEvent.read
+RawSocketEvent.readClosed
+RawSocketEvent.write
+RcLowBattery
+ReachabilityError
+ReachabilityError: 
+Read failed
+Reading from a closed socket
+Really everything signed (from 30 periods)
+Reason phrase
+Received an invalid device orientation
+Received!
+Receiver: 
+Receiver: top-level
+RecordSpeedNext
+Recount
+Recounting
+Red: teacher has office periods, limited availability
+Redirect limit exceeded
+Redirect loop detected
+RedirectException: 
+Redrawn from scratch
+Regular with {0}
+Remove subject
+Remove subject\?
+RenderAnimatedSizeState.
+RenderBox was not laid out: 
+RenderComparison.
+RenderViewport.excludeFromScrolling
+RenderViewport.twoPane
+Report absent
+Report absent\?
+Request aborted by `abortTrigger`
+Request already sent
+Restore backup\?
+Resume
+ReusableFragmentShader::Create
+ReusableFragmentShader::Dispose
+ReusableFragmentShader::SetImageSampler
+ReusableFragmentShader::ValidateImageFilter
+RfBypass
+Ribbon
+Right next to you\? Your friend scans the code in LIndy on “Today” or just with the camera.
+Roboto
+Romaji
+Room changed
+Room to improve
+Room {0}: {1}
+Root Focus Scope
+RoutePopDisposition.
+Ruhigere Flüssigkeit
+Running, this takes a few seconds.
+Rückblick, Statistik und Einstellungen sind neu
+Rückseiten aneinander. Das andere Handy muss nur entsperrt sein, LIndy geht dort von selbst auf.
+STBInput
+STBPower
+Same
+Same as the app
+Same as your phone
+Same grades and tasks everywhere
+Saved
+Scaffold.of() called with a context that does not contain a Scaffold.
+Scan text
+Scan with the camera to download the newest LIndy APK straight from GitHub.
+ScanChannelsToggle
+Scanning is not supported on this device.
+Scene::dispose
+Scene::toImage
+Scene::toImageSync
+SceneBuilder::Create
+SceneBuilder::addPicture
+SceneBuilder::addRetained
+SceneBuilder::addTexture
+SceneBuilder::build
+SceneBuilder::pop
+SceneBuilder::pushBackdropFilter
+SceneBuilder::pushClipPath
+SceneBuilder::pushClipRRect
+SceneBuilder::pushClipRSuperellipse
+SceneBuilder::pushClipRect
+SceneBuilder::pushColorFilter
+SceneBuilder::pushImageFilter
+SceneBuilder::pushOffset
+SceneBuilder::pushOpacity
+SceneBuilder::pushTransformHandle
+Schau sie dir im Profil unter „Erfolge\" an.
+SchedulerPhase.
+Scheme not starting with alphabetic character
+Schnee und Wetter
+Schnitt und Ziele
+Schnitt {0}
+Schriftdatei wählen
+Schwarz auf Weiß, gut in der Sonne
+Schöne Weihnachten!
+ScreenModeNext
+Scribe.isFeatureAvailable
+Scribe.startStylusHandwriting
+ScrollDecelerationRate.
+ScrollIncrementType.
+ScrollLock
+ScrollPositionAlignmentPolicy.
+ScrollViewKeyboardDismissBehavior.
+ScrollbarOrientation.
+Search Web
+SearchWeb.invoke
+Sechs Designs: Liquid, Nebel, Fach, Kontrast, Kompakt und Material. Jedes kann dasselbe, wechseln geht in den Einstellungen ganz oben
+SeededBackdropPassLayer groups
+Selbst eingetragen
+Select All
+Select all
+Select date
+Select year
+SelectTask
+SelectionChangedCause.
+SemanticsHitTestBehavior.
+SemanticsInputType.
+SemanticsRole.
+SemanticsUpdateBuilder::Create
+SemanticsUpdateBuilder::build
+SemanticsUpdateBuilder::updateNode
+SemanticsValidationResult.
+Semester break
+Semicolon
+Sent!
+Server and school are in the WebUntis address in your browser, e.g. \"neilo.webuntis.com\" and \"\?school=sz-ybbs\".
+Server response has no Location header for redirect
+Server und Schule stehen im Browser in der Adresse von WebUntis, z. B. „neilo.webuntis.com“ und „\?school=sz-ybbs“.
+Set where you go every week.
+Settings, grades and tasks in one file
+ShapeJoiningType.
+Share...
+Share.invoke
+ShareResult(raw: 
+ShareResultStatus.
+Shift
+ShiftLeft
+ShiftLevel5
+ShiftRight
+Should it snow in LIndy\?
+Show password
+Show {0} completed
+ShowAllWindows
+ShowValueIndicator.
+Shows how many days off you have left
+Shows up once you get it.
+Shows where you are booked
+Sichern und PDF
+Sicherung einspielen
+Sicherung wiederherstellen\?
+Sign in once with your WebUntis account. Then you’ll see your timetable here with substitutes, room changes, cancellations and your IndY periods.
+Sign out of Google\?
+Sign out\?
+Signed by class teacher
+Signed in %
+Signed in to IndY
+Signed periods
+SingleCandidate
+Six designs: Liquid, Fog, Subject, Contrast, Compact and Material. They all do the same things, switch at the top of Settings
+Slash
+Sleep
+SliderInteraction.
+SliverPaintOrder.
+SmartDashesType.
+SmartQuotesType.
+SnapshotMode.
+Snow and weather
+So lange hast du keinen ausgelassen.
+So lief es bisher.
+So schnell, wie dein Display kann.
+Sobald Ferien beginnen, kannst du dich schon für die erste Woche danach eintragen. In den Sommerferien geht das nicht
+Sobald du dich einträgst, wird hier mitgezählt.
+Socket Event Handler
+Socket closed before request was sent
+Socket has been closed
+SocketException
+Soft1
+Soft2
+Soft3
+Soft4
+Soft5
+Soft6
+Soft7
+Soft8
+Soll es in LIndy schneien\?
+Sonst in 
+SourceCamera.
+SourceSpecification(type: 
+SourceType.
+SpeechCorrectionList
+SpeechInputToggle
+SpellCheck
+SplitScreenToggle
+Spooky period
+Spread over {0} days.
+Spring(spring: 
+Später unter Einstellungen, Schnee und Wetter
+Stack Overflow
+Stamp royalty
+Standard-Profil\?
+StandardComponentType.
+Standby
+Start may not be negative, was 
+Startet mit
+Steht ihr nebeneinander\? Den Code in LIndy auf Heute oder mit der Kamera scannen.
+StorageCipherAlgorithm.
+StorageMode.
+StoreAction.
+Stream closed before it got prepared
+Stream has already been listened to.
+Stream has been disposed.\nAn ImageStream is considered disposed once at least one listener has been added and subsequently all listeners have been removed and no handles are outstanding from the keepAlive method.\nTo resolve this error, maintain at least one listener on the stream, or create an ImageStreamCompleterHandle from the keepAlive method, or create a new stream for the image.
+Stream is already closed
+StreamSink is already bound to a stream
+StreamSink is bound to a stream
+StreamSink is closed
+Stunde eingetragen.
+Stunde eintragen
+Stunde hinzufügen
+Stunde ist entfallen
+Stunde war suppliert
+Stunde ändern
+Stunde, {0}
+Stunden IndY
+Stunden geschafft
+Stunden im {0}
+Stunden je Monat
+Stunden sind entfallen
+Stunden waren suppliert
+Stunden, die heute schon vorbei sind, werden grau. In der Liste auf Heute und im Wochenplan
+Stundenplan, IndY und Noten in einer App. LIndy ist ein Schülerprojekt und gehört nicht zur Schule.
+Stundentext
+Stärkster Monat
+Subscription passed to TLS upgrade is paused
+Substitution
+Substitution {0}: {1}
+Substitution {0}: {1} instead of {2}
+Subtitle
+Such dir ein Design aus
+Super class of class \'
+Supplierung
+Supplierung: 
+Suspend
+Swipe between tabs
+SwipeEdge.
+Switch to calendar
+Switch to input
+Symbol(\"
+SymbolLock
+Sync with LIndy Web
+System.initializationComplete
+System.requestAppExit
+SystemChrome.setApplicationSwitcherDescription
+SystemChrome.setSystemUIOverlayStyle
+SystemChrome.systemUIChange
+SystemNavigator.setFrameworkHandlesBack
+SystemSound.play
+SystemSoundType.
+TV3DMode
+TVAntennaCable
+TVAudioDescription
+TVAudioDescriptionMixDown
+TVAudioDescriptionMixUp
+TVContentsMenu
+TVDataService
+TVInput
+TVInputComponent1
+TVInputComponent2
+TVInputComposite1
+TVInputComposite2
+TVInputHDMI1
+TVInputHDMI2
+TVInputHDMI3
+TVInputHDMI4
+TVInputVGA1
+TVMediaContext
+TVNetwork
+TVNumberEntry
+TVPower
+TVRadioService
+TVSatellite
+TVSatelliteBS
+TVSatelliteCS
+TVSatelliteToggle
+TVTerrestrialAnalog
+TVTerrestrialDigital
+TVTimer
+TableCellVerticalAlignment.
+TableWidth.
+Takes the colour of your lesson
+Taking off
+Tap through your grades
+Tap to unlock
+Teacher, subject or activity
+Teal
+Teletext
+Tell me about new versions
+Tell me when a place opens up
+Tests, Hausübungen, Entfall und dein IndY. An freien Tagen kommt nichts.
+Tests, homework, cancelled lessons and your IndY. Nothing on days off.
+Text \"
+TextAffinity.
+TextAffinity.downstream
+TextAffinity.upstream
+TextBaseline.
+TextCapitalization.
+TextCapitalization.none
+TextDecoration.combine([
+TextDecorationStyle.
+TextInput.clearClient
+TextInput.finishAutofillContext
+TextInput.hide
+TextInput.requestAutofill
+TextInput.setCaretRect
+TextInput.setClient
+TextInput.setEditableSizeAndTransform
+TextInput.setEditingState
+TextInput.setMarkedTextRect
+TextInput.setStyle
+TextInput.show
+TextInput.startLiveTextInput
+TextInput.updateConfig
+TextInputAction.commitContent
+TextInputAction.continueAction
+TextInputAction.emergencyCall
+TextInputAction.go
+TextInputAction.join
+TextInputAction.newline
+TextInputAction.none
+TextInputAction.previous
+TextInputAction.route
+TextInputAction.search
+TextInputAction.send
+TextInputAction.unspecified
+TextInputClient.focusElement
+TextInputClient.insertTextPlaceholder
+TextInputClient.onConnectionClosed
+TextInputClient.onFocusReceived
+TextInputClient.performAction
+TextInputClient.performPrivateCommand
+TextInputClient.performSelectors
+TextInputClient.removeTextPlaceholder
+TextInputClient.requestElementsInRect
+TextInputClient.requestExistingInputState
+TextInputClient.scribbleInteractionBegan
+TextInputClient.scribbleInteractionFinished
+TextInputClient.showAutocorrectionPromptRect
+TextInputClient.showToolbar
+TextInputClient.updateEditingState
+TextInputClient.updateEditingStateWithDeltas
+TextInputClient.updateEditingStateWithTag
+TextInputClient.updateFloatingCursor
+TextLeadingDistribution.
+TextPainter.paint called when text geometry was not yet calculated.\nPlease call layout() before paint() to position the text before painting it.
+TextPainter.text must be set to a non-null value before using the TextPainter.
+TextPainter.textDirection must be set to a non-null value before using the TextPainter.
+TextSelectionHandleType.
+TextWidthBasis.
+Texture creation failed
+TextureType.
+That is how long you did not miss one.
+That is not a font file.
+That is your best grade so far.
+That would be enough for a distinction.
+The BackgroundIsolateBinaryMessenger.instance value is invalid until BackgroundIsolateBinaryMessenger.ensureInitialized is executed.
+The Content-Length header occurred more than once, at most one is allowed.
+The MobileScannerController has not been attached to MobileScanner. Call start() after the MobileScanner widget is built.
+The MobileScannerController has not been initialized. Call start() before using it.
+The MobileScannerController is already running. Stop it before starting again.
+The MobileScannerController is still initializing. Await the previous call to start() or disable autoStart before starting manually.
+The MobileScannerController was used after it was disposed.
+The QR code has expired. Show it again in WebUntis and scan once more. Is your phone’s time correct\?
+The app requested a view, but the platform did not provide one.\nThis is likely because the app called `runApp` to render its root widget, which expects the platform to provide a default view to render into (the \"implicit\" view).\nHowever, the platform likely has multi-view mode enabled, which does not create this default \"implicit\" view.\nTry using `runWidget` instead of `runApp` to start your app.\n`runWidget` allows you to provide a `View` widget, without requiring a default view.
+The asset does not exist or has empty data.
+The authentication challenge sent by the server is not correctly formatted.
+The button books your period
+The button is in the calendar when you tap a day. It books right away.
+The button marks you absent
+The colour of your phone\'s wallpaper.
+The constraints given to the overlay (
+The context line \"
+The current set of widget states is 
+The data stays on your phone. The password is encrypted in secure storage.
+The design\'s own
+The error handler of Future.catchError must return a value of the future\'s type
+The error handler of Future.then must return a value of the returned future\'s type
+The evening before an IndY day, if you don’t have a period for tomorrow yet.
+The grade in this subject will be deleted too.
+The length of the Uint8list returned by the custom RNG must be 16.
+The link does not open.
+The list of IndY periods
+The list of all IndY offers, filterable by abbreviation, day, period and room. Appears in the tab bar next to Indy as soon as you open Indy.
+The list of periods appears once the statistics in your profile have been reloaded.
+The null object does not have a 
+The offers are still loading.
+The old LiquidOS with arcs and the day in one card
+The quick entry is not set up yet. You can do that in Settings under Quick entry.
+The reference was null
+The same PIN, pattern or password
+The shader has fewer than two float uniforms.\n
+The shader is missing a sampler uniform.\n
+The span text \"
+The specific widget that could not find a 
+The start method did not return a texture id.
+The start method did not return a valid configuration.
+The start method did not return a view configuration.
+The ticker was canceled before the \"orCancel\" property was first used.
+The traversalParent 
+The {0} grades in this subject will be deleted too.
+Thema oder Notiz
+There are no IndY periods on this day.
+There are several ways to avoid this problem. The simplest is to use a Builder to get a context that is \"under\" the Scaffold. For an example of this, please see the documentation for Scaffold.of():\n  https://api.flutter.dev/flutter/material/Scaffold/of.html
+There was an attempt to access the \"
+This Decoration subclass does not expect to be used for clipping.
+This app uses the MiSans font (MiSans Latin) in the HyperOS design.\n\nCopyright 2020-2024 Beijing Xiaomi Mobile Software Co., Ltd. All rights reserved.\n\nMiSans is used under the MiSans Font Intellectual Property License Agreement:\nhttps://hyperos.mi.com/font/
+This is how it started: {0}
+This is how it went.
+This is how the school year started.
+This ticker was canceled: 
+This widget is the root of the tree, so it has no ancestors, let alone a \"
+Three 1s in a row in one subject
+Time out of range
+TimeoutException after 
+Timer interface not supported.
+Times-Bold
+Times-BoldItalic
+Times-Italic
+Times-Roman
+Timetable, IndY and grades in one app. LIndy is a student project and not part of the school.
+Tipp drauf und pack es aus
+Tipp zum Auspacken
+Tippe auf eine Vorlage, um sie zu übernehmen. Mit „Rückgängig\" kommst du jederzeit zurück, gespeichert wird erst mit „Speichern\".
+To do
+To introduce an Overlay widget, you can either directly include one, or use a widget that contains an Overlay itself, such as a Navigator or WidgetsApp.
+To print or send on
+To use CrossAxisAlignment.baseline, you must also specify which baseline to use using the \"textBaseline\" argument.
+Today shows what you have right now and where to go next. Your lessons, changes and tasks are below
+Tokens and palettes match source color.\nPrimary Container is source color, adjusted to ensure contrast with surfaces.\nFor example, if source color is black, it is lightened so it doesn\'t match surfaces in dark mode.\n\nTertiary palette is complement of source color.
+TonalPalette.of(
+TonePolarity.
+Too few elements
+Too many elements
+TooltipTriggerMode.
+Topic or note
+TorchState.
+Trag Noten ein und LIndy rechnet dir den Schnitt aus.
+Trag Tests selbst ein oder verbinde Untis.
+Trag dich einmal ein, dann steht hier mehr.
+Trag die erste Note ein.
+Trag ein paar Noten ein, dann steht hier mehr.
+TransitionRoute
+TraversalDirection.
+TraversalEdgeBehavior.
+Tried calling: 
+Triple
+Tristate.
+Truncated URI
+Try this week
+Try wrapping the Overlay in a SizedBox to give it a finite size or use an OverlayEntry with canSizeOverlay set to true.
+Trying to clear ContentLength on HTTP 1.0 headers with \'Connection: Keep-Alive\' set
+Trying to set \'Connection: Keep-Alive\' on HTTP 1.0 headers with no ContentLength
+Trying to set \'Transfer-Encoding: Chunked\' on HTTP 1.0 headers
+Tube
+Turbo
+TweenSequence.evaluate() could not find an interval for 
+Two favourite teachers with exactly the same number of periods
+Type1Fonts.
+Türkis
+UIKeyInputDownArrow
+UIKeyInputEnd
+UIKeyInputEscape
+UIKeyInputF1
+UIKeyInputF10
+UIKeyInputF11
+UIKeyInputF12
+UIKeyInputF2
+UIKeyInputF3
+UIKeyInputF4
+UIKeyInputF5
+UIKeyInputF6
+UIKeyInputF7
+UIKeyInputF8
+UIKeyInputF9
+UIKeyInputHome
+UIKeyInputLeftArrow
+UIKeyInputPageDown
+UIKeyInputPageUp
+UIKeyInputRightArrow
+UIKeyInputUpArrow
+UNC\\
+Um Mitternacht zu Silvester gibt es ein Feuerwerk, und bis Neujahrsabend startet jeder Tipp eine Rakete
+Um {0} hast du
+Unable to display U+
+Unable to establish connection on channel: \"
+Unable to find a path to \"
+Unable to get application documents directory
+Unable to get application support directory
+Unable to get temporary directory
+Unable to load asset: \"
+Unable to spawn isolate: 
+UndoDirection.
+UndoManagerClient.handleUndo
+Unexpected address type 
+Unexpected character
+Unexpected end of input
+Unexpected extension byte
+Unexpected function data 
+Unexpected pointer down event for trackpad
+Unexpected response (unsolicited response without request). This can be caused when a malformed request is sent to the server (e.g. a GET request containing a body) or if the server is not correctly implemented. Future requests to this server, using the same HttpClient, are likely to fail.
+Unexpected state: 
+Unexpected type for header named 
+Unfinished UTF-8 octet sequence
+UnfocusDisposition.
+Unidentified
+UnimplementedError
+UnimplementedError: 
+Unix
+Unknown error
+Unknown key event type: 
+Unknown keymap for key events: 
+Unknown mode 
+Unknown route 
+Unknown text cursor action: 
+Unknown text input action: 
+Unknown undo direction: 
+Unreachable
+Unrecognized message 
+Unrecognized message sent to dev.flutter/channel-buffers (method name too long)
+Unrecognized method \'
+Unrecognized string escape
+Unschärfe beim Wischen
+Unsupported \'strategy\'
+Unsupported encoding \"
+Unsupported operation.
+Unsupported operation: 
+Unsupported retained clip
+Unsupported scheme \'
+Unterminated number literal
+Unterminated string
+Until New Year you see the Christmas picture. Photos stay.
+Until the break
+Untis ansehen
+Untis is not connected yet
+Up next
+Uri 
+Use after release error
+Use biometrics or device credentials
+Used in the whole app and in every design.
+Uses the least battery.
+V128
+VGhpcyBpcyB0aGUgcHJlZml4IGZvciBhIGxpc3Qu!
+VIII
+Value not in range
+Variant.
+Verbinde Untis, dann siehst du hier deine nächste Stunde.
+Verbunden mit Passwort
+Verbunden mit QR-Code
+Verbunden.
+Verbunden. Diese Woche stehen 
+Verbunden. Diese Woche stehen {0} Stunden im Plan.
+Verteilt auf 
+Verteilt auf {0} Tage.
+VerticalDirection.
+Vertretung {0}: {1}
+Vertretung {0}: {1} statt {2}
+VideoModeNext
+VideoSelectionOptions(maxDurationSeconds: 
+Vier Ziffern, nur für LIndy
+View IndY day
+View Untis
+View now
+View report
+ViewFocusDirection.
+ViewFocusState.
+Vocabulary unit 5
+VoiceDial
+Vom Design
+Vom Handy
+Von Dezember bis Anfang Jänner
+Von Google abmelden\?
+Von Hand
+Von einer Stunde vor Beginn bis zum Schulschluss
+Von {0}, die es gibt.
+Voriger Monat
+Vorlage löschen\?
+W n 
+WakeUp
+Wald
+War noch nie im Hintergrund dran
+Was der Knopf macht
+Was die Farben bedeuten
+Was heute ansteht
+Was kann der Layout-Editor\?
+Was kann der Profil-Editor\?
+Was machst du in dieser Stunde\? (mindestens 5 Zeichen, wird bei jedem Eintrag verwendet)
+Was machst du\?
+Was soll der Knopf tun\?
+WebUntis can’t be reached. Are you online\?
+WebUntis can’t be reached. Is the server right\?
+WebUntis is not sending homework and tests right now. You still see your own entries.
+WebUntis nicht erreichbar. Bist du online\?
+WebUntis nicht erreichbar. Stimmt der Server\?
+WebUntis schickt gerade keine Hausübungen und Prüfungen. Eigene Einträge siehst du trotzdem.
+WebUntis-Benutzername
+Weihnachten für alle Designs
+Weihnachts-Special und NFC
+Welche Musik\?
+Welche Veranstaltung\?
+Wenn es nicht klappt, hilft deine LIndy-PIN
+Went to a Special IndY
+What can the layout editor do\?
+What can the profile editor do\?
+What do you do in this period\? (at least 5 characters, used for every entry)
+What is on today
+What should the button do\?
+What the button does
+What the colours mean
+What will you do\?
+Where updates come from
+Which event\?
+Which music\?
+Widget \"
+Widget won\'t fit into the page as its height (
+WidgetState.
+WidgetStateMouseCursor(adaptiveClickable)
+WidgetStateMouseCursor(clickable)
+WidgetStateMouseCursor(textable)
+WidgetStateProperty objects should only be used in places that document their support.
+Widgets that mix AutomaticKeepAliveClientMixin into their State must call super.build() but must ignore the return value of the superclass.
+Wie Android, in deiner Farbe
+Wie auf dem Xiaomi: Insel, Uhr und Kacheln
+Wie dein Handy
+Wie die App
+Wie draußen
+Wieder die vom Design
+Window toolkit not recognized: 
+Windows paths with \\\\\?\\ prefix must be absolute
+Windows paths with drive letter must be absolute
+Wird neu gezählt
+Wisch zweimal von oben, tipp auf den Stift und zieh LIndy nach oben.
+With password
+With your WebUntis login, the list of periods shows for every IndY offer whether it fits into a free period or clashes with another lesson. The data stays on your phone; the password is kept encrypted in secure storage.\n\nYou’ll find server and school in WebUntis in the browser: the address contains e.g. “neilo.webuntis.com” and “\?school=sz-ybbs”.
+Wochen in Folge alles abgezeichnet
+Wochen\nin Folge
+Woher die Updates kommen
+Word \"
+WrapCrossAlignment.
+Write 5 characters or more
+Write failed
+Writing to a closed socket
+Während LIndy per NFC teilt, soll sich der Kontaktaustausch von Google nicht mehr dazwischendrängen
+You added {0} grades in {1} subjects.
+You are done for today.
+You can book from {0}.
+You have no lessons in the next few days.
+You have no tests or homework until {0}.
+You have not missed a period yet.
+You spent {0} IndY periods on it.
+You start with
+You will be marked absent for all IndY periods on {0}.
+You will be marked absent for these periods.
+You will find them under Me, Achievements.
+Your IndY Wrapped {0} is here: your periods, favourite teacher, records and more. You’ll also find it in your profile until the end of August.
+Your busiest month.
+Your busiest month. Most often you came on {0}.
+Your current settings will be replaced by the ones in the file. LIndy closes afterwards.
+Your data
+Your fixed IndY periods. LIndy books them for the next 7 days in one go.
+Your goal of {0} holds even with a 5.
+Your grades
+Your location is rounded to about 1 km and only sent to open-meteo.com.
+Your look back at {0} is here: your periods, your teachers and your records. Until the end of August it is also under Me.
+Your phone does not share a colour, that needs Android 12.
+Your school does not share a teacher list. These are the teachers from your timetable.
+Your school year in numbers
+Your sign-in is deleted from this phone. Settings and grades stay.
+Your unfinished entry is still here.
+Your usual spot
+You’ll be marked absent for the chosen periods.
+You’re already marked absent for all periods.
+ZapfDingbats
+Zeigt deine nächste Stunde, wenn du von oben wischst
+Zeigt in den Ferien, wie lange du noch frei hast
+Zeigt sich, sobald du es schaffst.
+Zeigt während der Schulzeit dauerhaft, wie lange es noch bis zur Pause bzw. zum Schluss dauert (ab einer Stunde vor Beginn, nach der letzten Stunde verschwindet sie). Braucht Untis; die Zeiten werden beim Öffnen von LIndy für die nächsten Tage vorgerechnet.\nNow Bar: ab Android 16 / One UI 8 erscheint der Countdown als Live-Update im Status-Chip und in der Samsung Now Bar. Bei manchen One-UI-Versionen muss dafür in den Entwickleroptionen „Live-Benachrichtigungen für alle Apps\" an sein.
+Zeigt, wo du eingetragen bist
+Zenkaku
+ZenkakuHankaku
+Zeugnis ansehen
+Ziel {0} geht sich mit einer Schularbeit nicht mehr aus.
+Ziel {0} hält auch mit einem Fünfer.
+ZoneID should not contain % anymore
+ZoomIn
+ZoomOut
+ZoomToggle
+Zu festen Zeiten
+Zuletzt am 
+Zuletzt am {0}.{1}. um {2}
+Zum Ausdrucken oder Weiterschicken
+Zwischen Tabs wischen
+[()<>@,;:\"\\\\/\\[\\]\?={} \\t\\x00-\\x1F\\x7F]
+[/\\\\]
+[GlobalKey#
+[QR] WARN: width or height is zero. You should set a \'size\' value or nest this painter in a Widget that defines a non-zero size
+[\"*/:<>\?\\\\|]
+[\"\\x00-\\x1F\\x7F\\\\]
+[\\d_\\s].*
+[\\p{Space_Separator}\\p{Punctuation}]
+[\\s-]
+[\\x00-\\x1f]
+[^()<>@,;:\"\\\\/[\\]\?={} \\t\\x00-\\x1F\\x7F]+
+[^/\\\\]$
+[^/]$
+[^/]/+[^/]
+[_DeprecatedRawViewKey 
+[a-zA-Z][-+.a-zA-Z\\d]*://[^/]*
+\" (
+\" ancestor.
+\" field of a WidgetStateMapper<
+\" from \"
+\" is non-nullable.\nConsider using \"WidgetStateMapper<
+\" is not a supported type.
+\" is not supported by the platform. Refer to https://docs.flutter.dev/release/breaking-changes/network-policy-ios-android.
+\" must be 
+\" must contain \"
+\" must start at column 
+\" not handled.
+\" offset:
+\"(),/:;<=>\?@[]{}
+\"(\?:[^\"\\x00-\\x1F\\x7F\\\\]|\\\\.)*\"
+\": 
+\"colors\" and \"colorStops\" arguments must have equal length.
+\"colors\" must have length 2 if \"colorStops\" is omitted.
+\"matrix4\" must have 16 entries.
+\"recorder\" must not already be associated with another Canvas.
+\' as a function. Since types do not define a method \'call\', this is not possible. Did you intend to call the 
+\' has already been initialized.
+\' has been assigned during initialization.
+\' has no instance 
+\' has not been initialized.
+\' in URI 
+\' line 
+\' sent to 
+\' was called on null.
+\' without an isolate.
+\', 
+\': 
+\': Failed assertion: line 
+\'Uri.base\' is not supported
+\'print\' is not supported
+\?>()\", or adding the \"WidgetState.any\" key to this map.
+\?\?\?
+\?per_page=20
+\\+(\\d+)
+\\.(ttf|otf|ttc)$
+\\.[0-9a-f]{8}((\?:\\.(\?:js|wasm|mjs)\\.map)|(\?:\\.[^./]+))\?$
+\\.git$
+\\\"
+\\\\
+\\\\(.)
+\\\\\?\\
+\\btests\?\\b|lernzielkontrolle|\\blzk\\b
+\\p{Space_Separator}
+\\s*$
+\\{(\\d+)\\}
+\\{\\d+\\}
+\n%%EOF\n
+\nFound: 
+\nSource: 
+\nThe library was found at the specified path, but it could not be loaded. \nThis might be due to missing dependencies or incorrect file permissions. \nPlease ensure that the file has the correct permissions.\n\n
+\nTo see where the object was released, set `Jni.captureStackTraceOnRelease = true`.
+\nUnd 
+\n[1] 
+\n[2] 
+\n[3] 
+\nendstream
+\r\n
+] before drawing.
+] for a 
+], List<String>(3) [
+]TJ 
+^ *(\?:[-+*] |[0-9]+[.):] )\?
+^#(\\d+) +(.+) \\((.+\?):\?(\\d+){0,1}:\?(\\d+){0,1}\\)$
+^(Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag|MONTAG|DIENSTAG|MITTWOCH|DONNERSTAG|FREITAG|SAMSTAG|SONNTAG), (\\d{1,2})\\.(\?: (\\S+))\?(.*)$
+^([+-]\?\\d{4,6})-\?(\\d\\d)-\?(\\d\\d)(\?:[ T](\\d\\d)(\?::\?(\\d\\d)(\?::\?(\\d\\d)(\?:[.,](\\d+))\?)\?)\?( \?[zZ]| \?([-+])(\\d\\d)(\?::\?(\\d\\d))\?)\?)\?$
+^([\\w.-]+)/([\\w.-]+)$
+^(\\\\\\\\[^\\\\]+\\\\[^\\\\/]+|[a-zA-Z]:[/\\\\])
+^[/\\\\](\?![/\\\\])
+^[\\d. –-]*(\?:(\?:Jänner|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)[\\d. –-]*)+$
+^[\\w!#%&\'*+\\-.^`|~]+$
+^[\\wÄÖÜäöüß.\\- ]+$
+^\\d{4}-\\d{2}-\\d{2}$
+^\\d{6}$
+^\\s*
+^\\s*at ([^\\s]+).*$
+^https\?://
+_ActionLevel.
+_ActivityIndicatorType.
+_AnimationDirection.
+_Architecture.
+_AuthenticationScheme.
+_CardVariant.
+_CupertinoButtonStyle.
+_CupertinoTextSelectionToolbarItemsSlot.
+_DecorationSlot.
+_DragDirection.
+_DragState.
+_Editable must be mounted.
+_ElementLifecycle.
+_Focus.
+_ForceState.
+_GlowState.
+_HighlightType.
+_IconButtonVariant.
+_InputDecoratorState.prefix
+_InputDecoratorState.prefixIcon
+_InputDecoratorState.suffix
+_InputDecoratorState.suffixIcon
+_IntrinsicDimension.
+_JUb@378160358
+_LayoutMode.
+_LicenseEntryWithLineBreaksParserState.
+_LiquidGlassAncestorBoundary.
+_ListTileSlot.
+_MediaQueryAspect.
+_ModalRouteAspect.
+_OS.
+_PredictiveBackPhase.
+_Prf@919055762
+_Qne@219308174
+_Qrf@919055762
+_RouteLifecycle.
+_RouteRestorationType.
+_Rrf@919055762
+_SBd@121243954
+_Sbd@379451017
+_ScaffoldSlot.
+_ScaleState.
+_SliderAdjustmentType.
+_SliderType.
+_SliverAppVariant.
+_Srf@919055762
+_TextSelectionToolbarItemPosition.
+_Tne@220437083
+_ToolbarSlot.
+_TrainHoppingMode.
+_Trf@919055762
+_Urf@919055762
+_Vrf@919055762
+_Wkd@89032539
+_WordWrapParseMode.
+_Wrf@919055762
+_XMb@134240726
+_Xrf@919055762
+_YMb@134240726
+_Yrf@919055762
+_Ytb@16069316
+_ZMb@134240726
+_Zrf@919055762
+_aSc@58111801
+_asf@919055762
+_bsf@919055762
+_csf@919055762
+_dsf@919055762
+_esf@919055762
+_jAe@499147271
+_jAe@519209382
+_jMf@1036312174
+_jdb@338498029
+_jdb@378160358
+_jhb
+_kMf@1036312174
+_lMf@1036312174
+_lle@209442496
+_mHb@27089964
+_msf@919055762
+_mwd@107019562
+_nwd@107019562
+_ocf@660170333
+_ole@209442496
+_owd@107019562
+_pTe@519209382
+_pcf@660170333
+_qMf@1036312174
+_qle@209442496
+_rcf@660170333
+_sle@209442496
+_tTe@519209382
+_tle@209442496
+_uAe@338498029
+_vLc@199183791
+_xef@674383428
+_zCe@556321118
+`const Object()` cannot be used as the token.
+`file_selector_android` threw an error: 
+`google_sign_in_android` threw an error: 
+`image_picker_android` threw an error: 
+`path_provider_android` threw an error: 
+`shared_preferences_android` threw an error: 
+a.m.
+a\\b
+absolute
+accept-encoding
+accessibleNavigation
+achievements done
+actionLabel
+actions
+activateSystemCursor
+acutc
+add may only be called once.
+add must be called once.
+addTile
+addressCity
+addressLines
+addressState
+addressStreet
+addressZip
+addresses
+aifc
+aiff
+alphabetic
+altModifier
+alwaysUse24HourFormat
+alwaysVisible
+android
+android/content/Context
+angew\\w* math| am 
+anonymous
+ansi_x3.4-1968
+ansi_x3.4-1986
+antiAliasWithSaveLayer
+api.php\?a=
+appBar
+appcache
+appearanceData.length
+application/andrew-inset
+application/applixware
+application/atom+xml
+application/atomcat+xml
+application/atomsvc+xml
+application/ccxml+xml
+application/cdmi-capability
+application/cdmi-container
+application/cdmi-domain
+application/cdmi-object
+application/cdmi-queue
+application/cu-seeme
+application/davmount+xml
+application/dicom
+application/docbook+xml
+application/dssc+der
+application/dssc+xml
+application/ecmascript
+application/emma+xml
+application/epub+zip
+application/exi
+application/font-tdpfr
+application/gml+xml
+application/gpx+xml
+application/gxf
+application/hyperstudio
+application/inkml+xml
+application/ipfix
+application/java-archive
+application/java-serialized-object
+application/java-vm
+application/jsonml+json
+application/lost+xml
+application/mac-binhex40
+application/mac-compactpro
+application/mads+xml
+application/manifest+json
+application/marc
+application/marcxml+xml
+application/mathematica
+application/mathml+xml
+application/mbox
+application/mediaservercontrol+xml
+application/metalink+xml
+application/metalink4+xml
+application/mets+xml
+application/mods+xml
+application/mp21
+application/mp4
+application/msword
+application/mxf
+application/octet-stream
+application/oda
+application/oebps-package+xml
+application/ogg
+application/omdoc+xml
+application/onenote
+application/oxps
+application/patch-ops-error+xml
+application/pgp-encrypted
+application/pgp-signature
+application/pics-rules
+application/pkcs10
+application/pkcs7-mime
+application/pkcs7-signature
+application/pkcs8
+application/pkix-attr-cert
+application/pkix-cert
+application/pkix-crl
+application/pkix-pkipath
+application/pkixcmp
+application/pls+xml
+application/postscript
+application/prs.cww
+application/pskc+xml
+application/rdf+xml
+application/reginfo+xml
+application/relax-ng-compact-syntax
+application/resource-lists+xml
+application/resource-lists-diff+xml
+application/rls-services+xml
+application/rpki-ghostbusters
+application/rpki-manifest
+application/rpki-roa
+application/rsd+xml
+application/rss+xml
+application/rtf
+application/sbml+xml
+application/scvp-cv-request
+application/scvp-cv-response
+application/scvp-vp-request
+application/scvp-vp-response
+application/sdp
+application/set-payment-initiation
+application/set-registration-initiation
+application/shf+xml
+application/smil+xml
+application/sparql-query
+application/sparql-results+xml
+application/srgs
+application/srgs+xml
+application/sru+xml
+application/ssdl+xml
+application/ssml+xml
+application/tei+xml
+application/thraud+xml
+application/timestamped-data
+application/toml
+application/vnd.3gpp.pic-bw-large
+application/vnd.3gpp.pic-bw-small
+application/vnd.3gpp.pic-bw-var
+application/vnd.3gpp2.tcap
+application/vnd.3m.post-it-notes
+application/vnd.accpac.simply.aso
+application/vnd.accpac.simply.imp
+application/vnd.acucobol
+application/vnd.acucorp
+application/vnd.adobe.air-application-installer-package+zip
+application/vnd.adobe.formscentral.fcdt
+application/vnd.adobe.fxp
+application/vnd.adobe.xdp+xml
+application/vnd.adobe.xfdf
+application/vnd.ahead.space
+application/vnd.airzip.filesecure.azf
+application/vnd.airzip.filesecure.azs
+application/vnd.amazon.ebook
+application/vnd.americandynamics.acc
+application/vnd.amiga.ami
+application/vnd.android.package-archive
+application/vnd.anser-web-certificate-issue-initiation
+application/vnd.anser-web-funds-transfer-initiation
+application/vnd.antix.game-component
+application/vnd.apple.installer+xml
+application/vnd.apple.mpegurl
+application/vnd.aristanetworks.swi
+application/vnd.astraea-software.iota
+application/vnd.audiograph
+application/vnd.blueice.multipass
+application/vnd.bmi
+application/vnd.businessobjects
+application/vnd.chemdraw+xml
+application/vnd.chipnuts.karaoke-mmd
+application/vnd.cinderella
+application/vnd.claymore
+application/vnd.cloanto.rp9
+application/vnd.clonk.c4group
+application/vnd.cluetrust.cartomobile-config
+application/vnd.cluetrust.cartomobile-config-pkg
+application/vnd.commonspace
+application/vnd.contact.cmsg
+application/vnd.cosmocaller
+application/vnd.crick.clicker
+application/vnd.crick.clicker.keyboard
+application/vnd.crick.clicker.palette
+application/vnd.crick.clicker.template
+application/vnd.crick.clicker.wordbank
+application/vnd.criticaltools.wbs+xml
+application/vnd.ctc-posml
+application/vnd.cups-ppd
+application/vnd.curl.car
+application/vnd.curl.pcurl
+application/vnd.data-vision.rdz
+application/vnd.dece.data
+application/vnd.dece.ttml+xml
+application/vnd.dece.unspecified
+application/vnd.dece.zip
+application/vnd.denovo.fcselayout-link
+application/vnd.dna
+application/vnd.dolby.mlp
+application/vnd.dpgraph
+application/vnd.dreamfactory
+application/vnd.ds-keypoint
+application/vnd.dvb.ait
+application/vnd.dvb.service
+application/vnd.dynageo
+application/vnd.ecowin.chart
+application/vnd.enliven
+application/vnd.epson.esf
+application/vnd.epson.msf
+application/vnd.epson.quickanime
+application/vnd.epson.salt
+application/vnd.epson.ssf
+application/vnd.eszigno3+xml
+application/vnd.ezpix-album
+application/vnd.ezpix-package
+application/vnd.fdf
+application/vnd.fdsn.mseed
+application/vnd.fdsn.seed
+application/vnd.flographit
+application/vnd.fluxtime.clip
+application/vnd.framemaker
+application/vnd.frogans.fnc
+application/vnd.frogans.ltf
+application/vnd.fsc.weblaunch
+application/vnd.fujitsu.oasys
+application/vnd.fujitsu.oasys2
+application/vnd.fujitsu.oasys3
+application/vnd.fujitsu.oasysgp
+application/vnd.fujitsu.oasysprs
+application/vnd.fujixerox.ddd
+application/vnd.fujixerox.docuworks
+application/vnd.fujixerox.docuworks.binder
+application/vnd.fuzzysheet
+application/vnd.genomatix.tuxedo
+application/vnd.geogebra.file
+application/vnd.geogebra.slides
+application/vnd.geogebra.tool
+application/vnd.geometry-explorer
+application/vnd.geonext
+application/vnd.geoplan
+application/vnd.geospace
+application/vnd.gmx
+application/vnd.google-earth.kml+xml
+application/vnd.google-earth.kmz
+application/vnd.grafeq
+application/vnd.groove-account
+application/vnd.groove-help
+application/vnd.groove-identity-message
+application/vnd.groove-injector
+application/vnd.groove-tool-message
+application/vnd.groove-tool-template
+application/vnd.groove-vcard
+application/vnd.hal+xml
+application/vnd.handheld-entertainment+xml
+application/vnd.hbci
+application/vnd.hhe.lesson-player
+application/vnd.hp-hpgl
+application/vnd.hp-hpid
+application/vnd.hp-hps
+application/vnd.hp-jlyt
+application/vnd.hp-pcl
+application/vnd.hp-pclxl
+application/vnd.hydrostatix.sof-data
+application/vnd.ibm.minipay
+application/vnd.ibm.modcap
+application/vnd.ibm.rights-management
+application/vnd.ibm.secure-container
+application/vnd.iccprofile
+application/vnd.igloader
+application/vnd.immervision-ivp
+application/vnd.immervision-ivu
+application/vnd.insors.igm
+application/vnd.intercon.formnet
+application/vnd.intergeo
+application/vnd.intu.qbo
+application/vnd.intu.qfx
+application/vnd.ipunplugged.rcprofile
+application/vnd.irepository.package+xml
+application/vnd.is-xpr
+application/vnd.isac.fcs
+application/vnd.jam
+application/vnd.jcp.javame.midlet-rms
+application/vnd.jisp
+application/vnd.joost.joda-archive
+application/vnd.kahootz
+application/vnd.kde.karbon
+application/vnd.kde.kchart
+application/vnd.kde.kformula
+application/vnd.kde.kivio
+application/vnd.kde.kontour
+application/vnd.kde.kpresenter
+application/vnd.kde.kspread
+application/vnd.kde.kword
+application/vnd.kenameaapp
+application/vnd.kidspiration
+application/vnd.kinar
+application/vnd.koan
+application/vnd.kodak-descriptor
+application/vnd.las.las+xml
+application/vnd.llamagraphics.life-balance.desktop
+application/vnd.llamagraphics.life-balance.exchange+xml
+application/vnd.lotus-1-2-3
+application/vnd.lotus-approach
+application/vnd.lotus-freelance
+application/vnd.lotus-notes
+application/vnd.lotus-organizer
+application/vnd.lotus-screencam
+application/vnd.lotus-wordpro
+application/vnd.macports.portpkg
+application/vnd.mcd
+application/vnd.medcalcdata
+application/vnd.mediastation.cdkey
+application/vnd.mfer
+application/vnd.mfmp
+application/vnd.micrografx.flo
+application/vnd.micrografx.igx
+application/vnd.mif
+application/vnd.mobius.daf
+application/vnd.mobius.dis
+application/vnd.mobius.mbk
+application/vnd.mobius.mqy
+application/vnd.mobius.msl
+application/vnd.mobius.plc
+application/vnd.mobius.txf
+application/vnd.mophun.application
+application/vnd.mophun.certificate
+application/vnd.mozilla.xul+xml
+application/vnd.ms-artgalry
+application/vnd.ms-cab-compressed
+application/vnd.ms-excel
+application/vnd.ms-excel.addin.macroenabled.12
+application/vnd.ms-excel.sheet.binary.macroenabled.12
+application/vnd.ms-excel.sheet.macroenabled.12
+application/vnd.ms-excel.template.macroenabled.12
+application/vnd.ms-fontobject
+application/vnd.ms-htmlhelp
+application/vnd.ms-ims
+application/vnd.ms-lrm
+application/vnd.ms-officetheme
+application/vnd.ms-pki.seccat
+application/vnd.ms-pki.stl
+application/vnd.ms-powerpoint
+application/vnd.ms-powerpoint.addin.macroenabled.12
+application/vnd.ms-powerpoint.presentation.macroenabled.12
+application/vnd.ms-powerpoint.slide.macroenabled.12
+application/vnd.ms-powerpoint.slideshow.macroenabled.12
+application/vnd.ms-powerpoint.template.macroenabled.12
+application/vnd.ms-project
+application/vnd.ms-word.document.macroenabled.12
+application/vnd.ms-word.template.macroenabled.12
+application/vnd.ms-works
+application/vnd.ms-wpl
+application/vnd.ms-xpsdocument
+application/vnd.mseq
+application/vnd.musician
+application/vnd.muvee.style
+application/vnd.mynfc
+application/vnd.neurolanguage.nlu
+application/vnd.nitf
+application/vnd.noblenet-directory
+application/vnd.noblenet-sealer
+application/vnd.noblenet-web
+application/vnd.nokia.n-gage.data
+application/vnd.nokia.n-gage.symbian.install
+application/vnd.nokia.radio-preset
+application/vnd.nokia.radio-presets
+application/vnd.novadigm.edm
+application/vnd.novadigm.edx
+application/vnd.novadigm.ext
+application/vnd.oasis.opendocument.chart
+application/vnd.oasis.opendocument.chart-template
+application/vnd.oasis.opendocument.database
+application/vnd.oasis.opendocument.formula
+application/vnd.oasis.opendocument.formula-template
+application/vnd.oasis.opendocument.graphics
+application/vnd.oasis.opendocument.graphics-template
+application/vnd.oasis.opendocument.image
+application/vnd.oasis.opendocument.image-template
+application/vnd.oasis.opendocument.presentation
+application/vnd.oasis.opendocument.presentation-template
+application/vnd.oasis.opendocument.spreadsheet
+application/vnd.oasis.opendocument.spreadsheet-template
+application/vnd.oasis.opendocument.text
+application/vnd.oasis.opendocument.text-master
+application/vnd.oasis.opendocument.text-template
+application/vnd.oasis.opendocument.text-web
+application/vnd.olpc-sugar
+application/vnd.oma.dd2+xml
+application/vnd.openofficeorg.extension
+application/vnd.openxmlformats-officedocument.presentationml.presentation
+application/vnd.openxmlformats-officedocument.presentationml.slide
+application/vnd.openxmlformats-officedocument.presentationml.slideshow
+application/vnd.openxmlformats-officedocument.presentationml.template
+application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+application/vnd.openxmlformats-officedocument.spreadsheetml.template
+application/vnd.openxmlformats-officedocument.wordprocessingml.document
+application/vnd.openxmlformats-officedocument.wordprocessingml.template
+application/vnd.osgeo.mapguide.package
+application/vnd.osgi.dp
+application/vnd.osgi.subsystem
+application/vnd.palm
+application/vnd.pawaafile
+application/vnd.pg.format
+application/vnd.pg.osasli
+application/vnd.picsel
+application/vnd.pmi.widget
+application/vnd.pocketlearn
+application/vnd.powerbuilder6
+application/vnd.previewsystems.box
+application/vnd.proteus.magazine
+application/vnd.publishare-delta-tree
+application/vnd.pvi.ptid1
+application/vnd.quark.quarkxpress
+application/vnd.realvnc.bed
+application/vnd.recordare.musicxml
+application/vnd.recordare.musicxml+xml
+application/vnd.rig.cryptonote
+application/vnd.rim.cod
+application/vnd.rn-realmedia
+application/vnd.rn-realmedia-vbr
+application/vnd.route66.link66+xml
+application/vnd.sailingtracker.track
+application/vnd.seemail
+application/vnd.sema
+application/vnd.semd
+application/vnd.semf
+application/vnd.shana.informed.formdata
+application/vnd.shana.informed.formtemplate
+application/vnd.shana.informed.interchange
+application/vnd.shana.informed.package
+application/vnd.simtech-mindmapper
+application/vnd.smaf
+application/vnd.smart.teacher
+application/vnd.solent.sdkm+xml
+application/vnd.spotfire.dxp
+application/vnd.spotfire.sfs
+application/vnd.stardivision.calc
+application/vnd.stardivision.draw
+application/vnd.stardivision.impress
+application/vnd.stardivision.math
+application/vnd.stardivision.writer
+application/vnd.stardivision.writer-global
+application/vnd.stepmania.package
+application/vnd.stepmania.stepchart
+application/vnd.sun.xml.calc
+application/vnd.sun.xml.calc.template
+application/vnd.sun.xml.draw
+application/vnd.sun.xml.draw.template
+application/vnd.sun.xml.impress
+application/vnd.sun.xml.impress.template
+application/vnd.sun.xml.math
+application/vnd.sun.xml.writer
+application/vnd.sun.xml.writer.global
+application/vnd.sun.xml.writer.template
+application/vnd.sus-calendar
+application/vnd.svd
+application/vnd.symbian.install
+application/vnd.syncml+xml
+application/vnd.syncml.dm+wbxml
+application/vnd.syncml.dm+xml
+application/vnd.tao.intent-module-archive
+application/vnd.tcpdump.pcap
+application/vnd.tmobile-livetv
+application/vnd.trid.tpt
+application/vnd.triscape.mxs
+application/vnd.trueapp
+application/vnd.ufdl
+application/vnd.uiq.theme
+application/vnd.umajin
+application/vnd.unity
+application/vnd.uoml+xml
+application/vnd.vcx
+application/vnd.visio
+application/vnd.visionary
+application/vnd.vsf
+application/vnd.wap.wbxml
+application/vnd.wap.wmlc
+application/vnd.wap.wmlscriptc
+application/vnd.webturbo
+application/vnd.wolfram.player
+application/vnd.wordperfect
+application/vnd.wqd
+application/vnd.wt.stf
+application/vnd.xara
+application/vnd.xfdl
+application/vnd.yamaha.hv-dic
+application/vnd.yamaha.hv-script
+application/vnd.yamaha.hv-voice
+application/vnd.yamaha.openscoreformat
+application/vnd.yamaha.openscoreformat.osfpvg+xml
+application/vnd.yamaha.smaf-audio
+application/vnd.yamaha.smaf-phrase
+application/vnd.yellowriver-custom-menu
+application/vnd.zul
+application/vnd.zzazz.deck+xml
+application/voicexml+xml
+application/wasm
+application/widget
+application/winhlp
+application/wsdl+xml
+application/wspolicy+xml
+application/x-7z-compressed
+application/x-abiword
+application/x-ace-compressed
+application/x-apple-diskimage
+application/x-authorware-bin
+application/x-authorware-map
+application/x-authorware-seg
+application/x-bcpio
+application/x-bittorrent
+application/x-blorb
+application/x-bzip
+application/x-bzip2
+application/x-cbr
+application/x-cdlink
+application/x-cfs-compressed
+application/x-chat
+application/x-chess-pgn
+application/x-conference
+application/x-cpio
+application/x-csh
+application/x-debian-package
+application/x-dgc-compressed
+application/x-director
+application/x-doom
+application/x-dtbncx+xml
+application/x-dtbook+xml
+application/x-dtbresource+xml
+application/x-dvi
+application/x-envoy
+application/x-eva
+application/x-font-bdf
+application/x-font-ghostscript
+application/x-font-linux-psf
+application/x-font-pcf
+application/x-font-snf
+application/x-font-type1
+application/x-freearc
+application/x-futuresplash
+application/x-gca-compressed
+application/x-glulx
+application/x-gnumeric
+application/x-gramps-xml
+application/x-gtar
+application/x-hdf
+application/x-install-instructions
+application/x-iso9660-image
+application/x-java-jnlp-file
+application/x-latex
+application/x-lzh-compressed
+application/x-mie
+application/x-mobipocket-ebook
+application/x-ms-application
+application/x-ms-shortcut
+application/x-ms-wmd
+application/x-ms-wmz
+application/x-ms-xbap
+application/x-msaccess
+application/x-msbinder
+application/x-mscardfile
+application/x-msclip
+application/x-msdownload
+application/x-msmediaview
+application/x-msmetafile
+application/x-msmoney
+application/x-mspublisher
+application/x-msschedule
+application/x-msterminal
+application/x-mswrite
+application/x-netcdf
+application/x-nzb
+application/x-pkcs12
+application/x-pkcs7-certificates
+application/x-pkcs7-certreqresp
+application/x-rar-compressed
+application/x-research-info-systems
+application/x-sh
+application/x-shar
+application/x-shockwave-flash
+application/x-silverlight-app
+application/x-sql
+application/x-stuffit
+application/x-stuffitx
+application/x-subrip
+application/x-sv4cpio
+application/x-sv4crc
+application/x-t3vm-image
+application/x-tads
+application/x-tar
+application/x-tcl
+application/x-tex
+application/x-tex-tfm
+application/x-texinfo
+application/x-tgif
+application/x-ustar
+application/x-wais-source
+application/x-x509-ca-cert
+application/x-xfig
+application/x-xliff+xml
+application/x-xpinstall
+application/x-xz
+application/x-zmachine
+application/xaml+xml
+application/xcap-diff+xml
+application/xenc+xml
+application/xhtml+xml
+application/xml
+application/xml-dtd
+application/xml-external-parsed-entity
+application/xop+xml
+application/xproc+xml
+application/xslt+xml
+application/xspf+xml
+application/xv+xml
+application/yang
+application/yin+xml
+application/zip
+arm64
+ascii
+assertive
+assertiveness
+assets/walls/
+asynchronous suspension
+atBreak
+atom
+atomcat
+atomsvc
+attaching to the render tree
+audio.onComplete
+audio.onDuration
+audio.onLog
+audio.onPrepared
+audio.onSeekComplete
+audio/aac
+audio/adpcm
+audio/basic
+audio/midi
+audio/mp4
+audio/mpeg
+audio/ogg
+audio/s3m
+audio/silk
+audio/vnd.dece.audio
+audio/vnd.digital-winds
+audio/vnd.dra
+audio/vnd.dts
+audio/vnd.dts.hd
+audio/vnd.lucent.voice
+audio/vnd.ms-playready.media.pya
+audio/vnd.nuera.ecelp4800
+audio/vnd.nuera.ecelp7470
+audio/vnd.nuera.ecelp9600
+audio/vnd.rip
+audio/webm
+audio/x-aiff
+audio/x-caf
+audio/x-flac
+audio/x-matroska
+audio/x-mpegurl
+audio/x-ms-wax
+audio/x-ms-wma
+audio/x-pn-realaudio
+audio/x-pn-realaudio-plugin
+audio/x-wav
+audio/xm
+authorized
+autoTorch
+autoZoom
+autogenerated stack trace for 
+autovalidateMode
+averageBoundaryPointers
+avif
+aztec
+backButton
+backward
+bad maskPattern:
+baseline
+bcpio
+beforeParagraph
+betrieb|wirtschaft|rechnungs|management| bwm | rw 
+bevelShadowStrength
+biolog| bi\?u\? 
+biometricOrDeviceCredential
+biometricPromptNegativeButton
+biometricPromptSubtitle
+biometricPromptTitle
+biometricType
+birthDate
+blackMountainView bodyLarge
+blackMountainView bodyMedium
+blackMountainView bodySmall
+blackMountainView displayLarge
+blackMountainView displayMedium
+blackMountainView displaySmall
+blackMountainView headlineLarge
+blackMountainView headlineMedium
+blackMountainView headlineSmall
+blackMountainView labelLarge
+blackMountainView labelMedium
+blackMountainView labelSmall
+blackMountainView titleLarge
+blackMountainView titleMedium
+blackMountainView titleSmall
+blockNode
+blockSubtree
+blorb
+bodyScrim
+boldText
+booleanValue
+bottomLeft
+bottomSheet
+brieflyShowPassword
+btif
+bubble
+buffer too small: need 16: length=
+build/shaderbundles/liquid_glass_final_render.iplr
+build/shaderbundles/liquid_glass_final_render_material.iplr
+build/shaderbundles/liquid_glass_final_render_tint.iplr
+build/shaderbundles/liquid_glass_renderer.shaderbundle
+building
+building 
+by a synchronously-called image error listener
+by a synchronously-called image listener
+by an image listener
+c11amc
+c11amz
+calendarEvent
+calendarOnly
+calendar_entry_mode
+callback
+callbackId
+calloc
+cameraDevice
+cameraDirection
+cancelBackGesture
+cancelOperation:
+cannot change
+cannot convert 
+capsLock
+capsLockModifier
+captureTextFromCamera
+causing
+ccxml
+cdbcmsg
+cdkey
+cdmia
+cdmic
+cdmid
+cdmio
+cdmiq
+cdxml
+channel-error
+charCodes
+characterCodePoint
+charactersIgnoringModifiers
+chemical/x-cdx
+chemical/x-cif
+chemical/x-cmdf
+chemical/x-cml
+chemical/x-csml
+chemical/x-xyz
+childrenInHitTestOrder
+childrenInTraversalOrder
+choose a teacher first
+chromaGain
+chrt
+chunked
+class _AssertionError
+class _FakeAsync
+class _FrameCallbackEntry
+class _RawReceivePortImpl
+class _Timer
+click
+clkk
+clkp
+clkt
+clkw
+clkx
+closeButton
+closedLoop
+cmdf
+codabar
+code128
+code39
+code93
+codePixel
+codePixelEmpty
+codePoint
+collapse
+collapsed
+colorModel
+com/github/dart_lang/jni_flutter/JniFlutterPlugin
+commit
+commitBackGesture
+commonNumberSeparator
+compat
+composingBase
+composingExtent
+configurationId
+confirmButtonText
+contactInfo
+container
+content-encoding
+content-length
+content-type
+contentCommitMimeTypes
+contentTooLong
+continueAction
+contourDirectionality
+contourResponse
+controlModifier
+controllerAlreadyInitialized
+controllerDisposed
+controllerInitializing
+controllerNotAttached
+controllerUninitialized
+cookie2
+corners
+courier
+courierBold
+courierBoldOblique
+courierOblique
+cp367
+cp819
+cpio
+cryptonote
+csascii
+csisolatin1
+csml
+csutf8
+cupertino_icons
+curl
+currentTorchState
+customAction
+cutout
+darkFrom
+darkOwn
+darkTo
+darker
+dart:_internal
+dart:async-patch
+dart:ffi
+dart_pdf
+dartjni
+dataBar
+dataBarExpanded
+dataBarLimited
+dataMatrix
+dataless
+datenbank| dbi\? | insy 
+datetime
+davmount
+dcurl
+decimal
+decompressLicenses
+decompressed
+decrease
+decreasedValue
+defer
+deferToChild
+defunct
+deleteBackward:
+deleteFinalizableHandle
+deleteForward:
+deleteToBeginningOfLine:
+deleteToEndOfLine:
+deleteWordBackward:
+deleteWordForward:
+deltaEnd
+deltaStart
+deltaText
+deltas
+dense bodyLarge 2014
+dense bodyLarge 2021
+dense bodyMedium 2014
+dense bodyMedium 2021
+dense bodySmall 2014
+dense bodySmall 2021
+dense displayLarge 2014
+dense displayLarge 2021
+dense displayMedium 2014
+dense displayMedium 2021
+dense displaySmall 2014
+dense displaySmall 2021
+dense headlineLarge 2014
+dense headlineLarge 2021
+dense headlineMedium 2014
+dense headlineMedium 2021
+dense headlineSmall 2014
+dense headlineSmall 2021
+dense labelLarge 2014
+dense labelLarge 2021
+dense labelMedium 2014
+dense labelMedium 2021
+dense labelSmall 2014
+dense labelSmall 2021
+dense titleLarge 2014
+dense titleLarge 2021
+dense titleMedium 2014
+dense titleMedium 2021
+dense titleSmall 2014
+dense titleSmall 2021
+deploy
+der ganze Tag entfällt
+design5
+destinationOffsetInBytes must be positive
+deutsch| d 
+dev.flutter.pigeon.file_selector_android.FileSelectorApi.openFile
+dev.flutter.pigeon.image_picker_android.ImagePickerApi.pickImages
+dev.flutter/channel-buffers
+dev.fluttercommunity.plus/share
+dev.fluttercommunity.plus/share/unavailable
+dev.steenbakker.mobile_scanner/scanner/deviceOrientation
+dev.steenbakker.mobile_scanner/scanner/event
+dev.steenbakker.mobile_scanner/scanner/method
+deviceId
+deviceOrientation
+devicePrivate
+dfac
+didGainAccessibilityFocus
+didGainFocus
+didLoseAccessibilityFocus
+die Note 
+die Note {0}
+directional
+disabled
+dismiss
+dismissed
+displayCornerRadii
+displayP3
+displayValue
+disposing
+distz
+djvu
+doNotPop
+docm
+documentType
+docx
+done() must not be called more than once on the same 
+dontCare
+dotm
+dotx
+doubleTap
+downstream
+draw called with sparse vertex buffer bindings: slot(s) 
+drawer
+drawer_open
+driverLicense
+dssc
+dstOut
+dtshd
+duene
+dump
+during 
+during a platform message callback
+during a platform message response callback
+during a scheduler callback
+during a task callback
+during method call 
+each part must be in the range 0..255
+ean13
+ean8
+ecelp4800
+ecelp7470
+ecelp9600
+ecma
+editingValue
+efif
+elevated
+emailAddress
+emergencyCall
+emissionAlpha
+emissionColor
+emma
+enableDeltaModel
+enableIMEPersonalizedLearning
+enableInlinePrediction
+enableInteractiveSelection
+encryptionType
+endDrawer
+end_drawer_open
+endobj\n
+enforceBiometrics
+enforced
+englisch|sprach|franz|spanisch|italien|latein| e 
+englishLike bodyLarge 2014
+englishLike bodyLarge 2021
+englishLike bodyMedium 2014
+englishLike bodyMedium 2021
+englishLike bodySmall 2014
+englishLike bodySmall 2021
+englishLike displayLarge 2014
+englishLike displayLarge 2021
+englishLike displayMedium 2014
+englishLike displayMedium 2021
+englishLike displaySmall 2014
+englishLike displaySmall 2021
+englishLike headlineLarge 2014
+englishLike headlineLarge 2021
+englishLike headlineMedium 2014
+englishLike headlineMedium 2021
+englishLike headlineSmall 2014
+englishLike headlineSmall 2021
+englishLike labelLarge 2014
+englishLike labelLarge 2021
+englishLike labelMedium 2014
+englishLike labelMedium 2021
+englishLike labelSmall 2014
+englishLike labelSmall 2021
+englishLike titleLarge 2014
+englishLike titleLarge 2021
+englishLike titleMedium 2014
+englishLike titleMedium 2021
+englishLike titleSmall 2014
+englishLike titleSmall 2021
+epub
+equals
+error_container
+error_text
+erst Lehrer wählen
+expires
+expiryDate
+extendedSRGB
+externalSize
+facing
+fakeGlintLuminance
+fallback style; consider putting your text in a Material
+fcdt
+fe_launch
+fidelity
+file://
+file:///
+file:///C:/LindyBuild/home/lindy_app/.dart_tool/flutter_build/dart_plugin_registrant.dart
+filePath
+files provided, but cannot be empty
+finalForm
+find_plan
+finderPatternDot
+finderPatternInner
+finderPatternOuter
+firstIsTop
+firstName
+flags
+floatingActionButton
+flush failed
+flutter/accessibility
+flutter/assets
+flutter/backgesture
+flutter/keyboard
+flutter/keydata
+flutter/keyevent
+flutter/lifecycle
+flutter/menu
+flutter/mousecursor
+flutter/navigation
+flutter/platform
+flutter/processtext
+flutter/restoration
+flutter/scribe
+flutter/status_bar
+flutter/system
+flutter/textinput
+flutter/undomanager
+flutter_secure_storage_service
+focused
+font/collection
+font/otf
+font/ttf
+font/woff
+font/woff2
+fontFamilyFallback
+fontWeightIndex
+fontsChange
+forcePress
+formattedName
+fractionDigits
+free until {0}
+frei bis {0}
+frei von 
+front
+fuchsia
+function
+function result
+functionModifier
+futureValue
+fxpl
+genericError
+geoPoint
+geogra|erdkunde| gw[kb]\? 
+geschicht|politisch|recht| gg\?p 
+gestureSettings
+getAll
+getApplicationContext
+getCacheDir
+getCode
+getCurrentPosition
+getDetails
+getDir
+getFilesDir
+getKeyboardState
+getMessage
+getPath
+getter
+getter or setter
+gipfel
+github\\.com/([\\w.-]+)/([\\w.-]+)
+glas/
+glfw
+globalEnv_CallBooleanMethod
+globalEnv_CallObjectMethod
+globalEnv_CallStaticLongMethod
+globalEnv_CallStaticObjectMethod
+glog(
+gltf
+gnumeric
+grade {0}
+grades so far
+gramps
+grxml
+gtar
+h261
+h263
+h264
+handleError callback must take either an Object (the error), or both an Object (the error) and a StackTrace.
+handlesCropAndRotation
+handling status bar action
+hasCheckedState
+hasEnabledState
+hasExpandedState
+hasImplicitScrolling
+hasRequiredState
+hasSelectedState
+hasToggledState
+has_interacted_by_user
+hashCode
+hattest du am öftesten
+hbci
+heic
+heif
+helperError
+helvetica
+helveticaBold
+helveticaBoldOblique
+helveticaOblique
+herbst|autumn|fall
+hidUsage
+highContrast
+hinge
+hintLocales
+history
+holiday|break|vacation
+hostVisible
+hovered
+hpgl
+hpid
+htke
+http:
+http_proxy
+https://api.open-meteo.com/v1/forecast\?latitude=
+https://github.com/DavBfr/dart_pdf
+https://indy.sz-ybbs.ac.at:8443/refresh
+https://indy.sz-ybbs.ac.at:8443/token
+https_proxy
+ibm367
+ibm819
+ideographic
+if-modified-since
+ignored
+illegalArgumentException
+illegalStateException
+image failed to precache
+image/avif
+image/bmp
+image/cgm
+image/g3fax
+image/gif
+image/heic
+image/heif
+image/ief
+image/jpeg
+image/jxl
+image/ktx
+image/png
+image/prs.btif
+image/sgi
+image/svg+xml
+image/tiff
+image/vnd.adobe.photoshop
+image/vnd.dece.graphic
+image/vnd.djvu
+image/vnd.dvb.subtitle
+image/vnd.dwg
+image/vnd.dxf
+image/vnd.fastbidsheet
+image/vnd.fpx
+image/vnd.fst
+image/vnd.fujixerox.edmics-mmr
+image/vnd.fujixerox.edmics-rlc
+image/vnd.ms-modi
+image/vnd.ms-photo
+image/vnd.net-fpx
+image/vnd.wap.wbmp
+image/vnd.xiff
+image/webp
+image/x-3ds
+image/x-cmu-raster
+image/x-cmx
+image/x-freehand
+image/x-icon
+image/x-mrsid-image
+image/x-pcx
+image/x-pict
+image/x-portable-anymap
+image/x-portable-bitmap
+image/x-portable-graymap
+image/x-portable-pixmap
+image/x-rgb
+image/x-tga
+image/x-xbitmap
+image/x-xpixmap
+image/x-xwindowdump
+imageQuality
+in den nächsten Tagen
+inParagraph
+inSpace
+inUse
+inWord
+inactiveGray
+includeLineSpacingMiddle
+increase
+increasedValue
+indy|individual
+informat|betriebssys|programm|software|computer|labor| copr | sew | pos | syt 
+initialDirectory
+initialZoom
+ink renderer
+inkml
+input
+inputAction
+inputOnly
+inputType
+insertBacktab:
+insertTab:
+insgesamt
+instead of {0}
+invalid character
+invalid text selection: 
+inverseHitTest
+inverse_on_surface
+inverse_primary
+inverse_surface
+invertColors
+invertImage
+invertedStylus
+io/flutter/plugins/sharedpreferences/FlutterError
+io/flutter/plugins/sharedpreferences/SharedPreferencesApiRegistrar
+ioException
+ios27Clear
+ios27Dark
+ios27Light
+iota
+ipfix
+is not true.
+isButton
+isCheckStateMixed
+isChecked
+isExpanded
+isFalse
+isFocusable
+isFocused
+isHeader
+isHidden
+isImage
+isInMutuallyExclusiveGroup
+isKeyboardKey
+isLink
+isLiveRegion
+isLocal
+isMultiline
+isObscured
+isReadOnly
+isRequired
+isSelected
+isSlider
+isTextField
+isToggled
+isTrue
+iso-8859-1
+iso-ir-100
+iso-ir-6
+iso646-us
+iso_646.irv:1991
+iso_8859-1
+iso_8859-1:1987
+isolated
+issueDate
+issuingCountry
+ist wieder Schule.
+itf14
+itf2of5
+itf2of5WithChecksum
+java
+java/io/File
+java/lang/Boolean
+java/lang/Object
+jisp
+jni_libs
+jnlp
+joda
+jpeg
+jpgm
+jpgv
+jsonml
+justify
+karbon
+kcal
+keep-alive
+keepVisibleAtEnd
+keepVisibleAtStart
+kein offener IndY-Tag
+keyCipherAlgorithm
+keyCode
+keyDataThenRawKeyData
+keyboardAppearance
+keydown
+keymap
+keyup
+kotlin/Result
+kotlin/Result$Failure
+kotlin/coroutines/intrinsics/CoroutineSingletons
+kpxx
+kueste
+kunst|zeichn|werk|gestalt| be 
+landscapeLeft
+landscapeRight
+lastName
+lasxml
+latency
+lateral
+latestPointer
+latex
+length failed
+length must be in the range [0, 1073741823].
+length must be in the range [0, 536870911].
+lensType
+letterSpacingOverride
+lgr.geometry
+lgr.render
+lib/assets/shaders/fake_glass_surface.frag
+libdartjni.so
+licenseNumber
+lighter
+lindy/plan
+lindy/tilt
+lindy_rueckblick.png
+lindy_s_plus
+lindy_s_search
+lindy_s_week
+lineHeight
+lineHeightScaleFactorOverride
+link66
+linux
+liquidOS
+liquidTilt
+list3820
+listafp
+listener
+literal
+liveTextInput
+loadingSpinner
+localhost
+longPress
+lookUp
+lostxml
+luminanceLift
+lädt nach, sobald du Netz hast
+m2ts
+m3u8
+macOS
+macUTIs
+macos
+mads
+maker
+malloc
+markdown
+materialBanner
+mathe| m 
+mathml
+maxiCode
+maximize
+mbox
+mcurl
+media type
+medial
+medien|foto|film|video| medt\? | mt 
+memoryPressure
+mesh
+message/rfc822
+meta4
+metaModifier
+metaState
+metalink
+mets
+microQrCode
+midFrameMicrotasks
+middle
+middleName
+midi
+mightNeedUpdate
+migrateOnAlgorithmChange
+migrateWithBackup
+minimize
+mipLevelCount (
+mjp2
+mk3d
+mm/dd/yyyy
+model/gltf+json
+model/gltf-binary
+model/iges
+model/mesh
+model/vnd.collada+xml
+model/vnd.dwf
+model/vnd.gdl
+model/vnd.gtw
+model/vnd.vtu
+model/vrml
+model/x3d+binary
+model/x3d+vrml
+model/x3d+xml
+modifiers
+mods
+modulate
+monochrome
+moreButton
+moveBackward:
+moveCursorBackwardByCharacter
+moveCursorBackwardByWord
+moveCursorForwardByCharacter
+moveCursorForwardByWord
+moveDown:
+moveDownAndModifySelection:
+moveForward:
+moveLeft:
+moveLeftAndModifySelection:
+moveParagraphBackwardAndModifySelection:
+moveParagraphForwardAndModifySelection:
+moveRight:
+moveRightAndModifySelection:
+moveToBeginningOfDocument:
+moveToBeginningOfDocumentAndModifySelection:
+moveToBeginningOfParagraph:
+moveToEndOfDocument:
+moveToEndOfDocumentAndModifySelection:
+moveToEndOfParagraph:
+moveToLeftEndOfLine:
+moveToLeftEndOfLineAndModifySelection:
+moveToRightEndOfLine:
+moveToRightEndOfLineAndModifySelection:
+moveUp:
+moveUpAndModifySelection:
+moveWordLeft:
+moveWordLeftAndModifySelection:
+moveWordRight:
+moveWordRightAndModifySelection:
+mp21
+mp2a
+mp4a
+mp4s
+mp4v
+mpeg
+mpg4
+mpga
+mpkg
+mrcx
+mscml
+mseed
+mseq
+msty
+multiple
+musicxml
+musik|gesang| me\? 
+must contain two vec4 rows for each of 16 shapes
+must not be NaN
+mxml
+m∕s²
+n-gage
+name shouldn\'t end with a \'.\'
+name shouldn\'t start with a \'.\'
+named 
+namesRoute
+nativeSpellCheckServiceDefined
+naturalDeviceOrientation
+navigationMode
+nearer
+nearestOverlay
+needsUpdate
+nested
+netzwerk| nw\?tk\? | nvs 
+newBooleanFinalizableHandle
+newJObjectFinalizableHandle
+newPassword
+newYearShown
+newline
+nextButton
+ngdat
+nicht mehr angeboten
+nitf
+no longer offered
+no more input
+no open IndY day
+noBreak
+noRepeat
+no_proxy
+nodeId
+nonJoining
+nonspacingMark
+nordlicht
+not a subtype of \"
+notCompressed
+notPasteable
+null-error
+numLock
+numLockModifier
+numberOfCameras
+object
+octet-stream
+odft
+oldText
+omdoc
+onDrag
+onUnfocus
+onUserInteraction
+onUserInteractionIfError
+on_background
+on_error
+on_error_container
+on_primary
+on_primary_container
+on_primary_fixed
+on_primary_fixed_variant
+on_secondary
+on_secondary_container
+on_secondary_fixed
+on_secondary_fixed_variant
+on_surface
+on_surface_variant
+on_tertiary
+on_tertiary_container
+on_tertiary_fixed
+on_tertiary_fixed_variant
+onepkg
+onetmp
+onetoc
+onetoc2
+onlyForContinuous
+onlyForDiscrete
+operation failed
+opml
+oprc
+opsz
+opus
+organization
+organizer
+osfpvg
+oster|easter
+otherNeutrals
+outline_variant
+overline
+oxps
+p.m.
+package:ffi/src/allocation.dart
+package:flutter_gpu/gpu.dart
+package:stack_trace
+packages/
+packages/liquid_glass_renderer/
+padded
+pageDownAndModifySelection:
+pageUpAndModifySelection:
+panZoomEnd
+panZoomStart
+panZoomUpdate
+parentScope
+parseLicenses
+parts must not have leading zeros
+pasteable
+pcap
+pclxl
+pcurl
+pdf417
+pdf_1_5
+peaked
+performLayout
+performResize
+period, {0}
+periods in {0}
+periods of IndY
+permissionDenied
+permissive
+persistentCallbacks
+persistentFooter
+pfingst|whit|pentecost
+phoneNumber
+physik|chemi|naturwiss| ph | ch | nw 
+pigeonEngineKeyOf
+pigeonResolveInstance
+pkipath
+plainCodePoint
+planError
+planPush
+planSeen
+playerId
+plugins.flutter.io/file_selector
+plugins.flutter.io/image_picker
+plugins.flutter.io/path_provider
+plugins.flutter.io/shared_preferences
+plugins.it_nomads.com/flutter_secure_storage
+polite
+popRoute
+popping
+portpkg
+portrait
+portraitDown
+portraitUp
+position must be greater than or equal to 0.
+position must be less than or equal to the string length.
+posix
+postFrameCallbacks
+postureFlat
+postureHalfOpened
+potm
+potx
+ppam
+ppsm
+ppsx
+pptm
+pptx
+preferencesKeyPrefix
+prefixIcon
+prepared
+preserve
+previous
+previouslyFocusedChild
+primaryColor
+primary_container
+primary_fixed
+primary_fixed_dim
+productId
+progressBar
+projekt| itp | pre\? 
+pronunciation
+proxy-authenticate
+proxy-authorization
+pskcxml
+ptid
+pushReplace
+pushRoute
+pushRouteInformation
+pushing
+qr code
+qualle
+quaternarySystemFill
+quoted string
+r16g16b16a16Float
+r8g8b8a8UNormInt
+rad∕s
+rad∕s²
+rawBytes
+rawKeyData
+rawPayloadData
+rcprofile
+read failed
+readInto failed
+readOnly
+realm
+rear
+recede
+rectangle
+rejected
+releaseMode
+religi|ethik| r[ek]\? 
+reloads once you are online
+removing
+repeatCount
+requestFullMetadata
+requestedPort is not in the range 0..65535
+requireBiometricConfirmation
+requireBiometricsPerOperation
+resetOnError
+resolving an image codec
+resolving an image frame
+returnImage
+rmvb
+roff
+routeInformationUpdated
+rpss
+rpst
+sRGB
+sbml
+scanCode
+school starts again.
+schularbeit|\\bsa\\b
+schularbeit|prüfung|klausur|lernzielkontrolle|\\btests\?\\b|\\bsa\\b|\\blzk\\b
+scopesRoute
+scrim
+scrollDown
+scrollInertiaCancel
+scrollLeft
+scrollLock
+scrollLockModifier
+scrollPageDown:
+scrollPageUp:
+scrollRight
+scrollToBeginningOfDocument:
+scrollToEndOfDocument:
+scrollToOffset
+scrollUp
+scrolledUnder
+scurl
+sdkd
+sdkm
+searchWeb
+secondary_container
+secondary_fixed
+secondary_fixed_dim
+securityException
+seekComplete
+segmentSeparator
+selectAll
+selectSingleEntryHistory
+selected_date
+selectionAffinity
+selectionBase
+selectionExtent
+selectionIsDirectional
+semd
+semester|energie|winter|ski
+semf
+sensorOrientation
+separator
+setEncodedStringList
+setPosition failed
+setSelection
+setSourceUrl
+setText
+setpay
+setreg
+setter
+settings:untis
+sfd-hdstx
+sgml
+shaders/ink_sparkle.frag
+shaders/stretch_effect.frag
+shift-amount must be positive 
+shiftModifier
+shortcuts
+showOnScreen
+sicherheit| itsi 
+silo
+sisx
+sitx
+skipCount
+skipCount + length
+skipRemainingHandlers
+sldm
+sldx
+smartDashesType
+smartQuotesType
+smzip
+snackBar
+sommer|summer
+sozial|klassenvor|persönlich
+spaceAround
+specifiedLogicalKey
+spontaneous
+sport|beweg|turn| bsp\?m\? | bess\? 
+srcATop
+ssdl
+ssh:
+ssid
+ssml
+stable
+staging
+startBackGesture
+startIndex
+startTab
+startxref\n
+statt {0}
+statusBarBrightness
+stopped
+storageCipherAlgorithm
+storageNamespace
+stream\n
+stylus
+stylusHandwriting
+subscript
+suffixIcon
+superscript
+supportsAnnounce
+supportsShowingSystemContextMenu
+surface_bright
+surface_container
+surface_container_high
+surface_container_highest
+surface_container_low
+surface_container_lowest
+surface_dim
+surface_variant
+susp
+sv4cpio
+sv4crc
+svgz
+swipeEdge
+symbol
+symbolModifier
+sync_m_look
+systemBackground
+systemBlue
+systemFill
+systemFontFamily
+systemStatusBarContrastEnforced
+tab:indy
+taglet
+takeCount
+tall bodyLarge 2014
+tall bodyLarge 2021
+tall bodyMedium 2014
+tall bodyMedium 2021
+tall bodySmall 2014
+tall bodySmall 2021
+tall displayLarge 2014
+tall displayLarge 2021
+tall displayMedium 2014
+tall displayMedium 2021
+tall displaySmall 2014
+tall displaySmall 2021
+tall headlineLarge 2014
+tall headlineLarge 2021
+tall headlineMedium 2014
+tall headlineMedium 2021
+tall headlineSmall 2014
+tall headlineSmall 2021
+tall labelLarge 2014
+tall labelLarge 2021
+tall labelMedium 2014
+tall labelMedium 2021
+tall labelSmall 2014
+tall labelSmall 2021
+tall titleLarge 2014
+tall titleLarge 2021
+tall titleMedium 2014
+tall titleMedium 2021
+tall titleSmall 2014
+tall titleSmall 2021
+tapAndSlide
+targetRect
+tcap
+teicorpus
+tertiary
+tertiary_container
+tertiary_fixed
+tertiary_fixed_dim
+texi
+texinfo
+text provided, but cannot be empty
+text/cache-manifest
+text/calendar
+text/css
+text/csv
+text/javascript
+text/markdown
+text/n3
+text/prs.lines.tag
+text/richtext
+text/sgml
+text/tab-separated-values
+text/troff
+text/turtle
+text/uri-list
+text/vcard
+text/vnd.curl
+text/vnd.curl.dcurl
+text/vnd.curl.mcurl
+text/vnd.curl.scurl
+text/vnd.dvb.subtitle
+text/vnd.fly
+text/vnd.fmi.flexstor
+text/vnd.graphviz
+text/vnd.in3d.3dml
+text/vnd.in3d.spot
+text/vnd.sun.j2me.app-descriptor
+text/vnd.wap.wml
+text/vnd.wap.wmlscript
+text/x-asm
+text/x-c
+text/x-dart
+text/x-fortran
+text/x-java-source
+text/x-nfo
+text/x-opml
+text/x-pascal
+text/x-setext
+text/x-sfv
+text/x-uuencode
+text/x-vcalendar
+text/x-vcard
+textAlignIndex
+textCapitalization
+textDirectionIndex
+texture2D
+textureId
+thmx
+threeLine
+timesBold
+timesBoldItalic
+timesItalic
+titleHeight
+tnum
+toml
+tonal spot
+tonalSpot
+toneGammaLuminance
+toneHigh
+toneLow
+toolbar
+toolkit
+tooltip
+topRight
+torchState
+torrent
+touchOffset
+trackpad
+traditional
+trailer\n
+transfer-encoding
+transientCallbacks
+transmissionGamma
+transmittance
+transpose:
+traversalOrder
+twds
+twitter
+typeNumber
+uContourProps
+uLowRes
+uOffset
+uOpticalProps
+uRseData
+uShapeBounds
+uShapeData
+uShapeResponses
+uShapeTints
+uTextureSize
+udeb
+ufdl
+unavailable
+undefined
+undetermined
+unexpected yield
+unfocused
+unicodeScalarValues
+uniformTypeIdentifiers
+uniqueIdentifier
+unityweb
+unknown source
+unspecified
+unstable
+unsupported
+uoml
+upcA
+upcE
+updateBackGestureProgress
+updateScanWindow
+upgrade
+upstream
+uris
+urls
+us-ascii
+user-agent
+ustar
+utf8DecodeLicenses
+uuid.v1(): Can\'t create more than 10M uuids/sec
+uvva
+uvvd
+uvvf
+uvvg
+uvvh
+uvvi
+uvvm
+uvvp
+uvvs
+uvvt
+uvvu
+uvvv
+uvvx
+uvvz
+variable
+vcard
+vendorId
+vibrancy
+video/3gpp
+video/3gpp2
+video/h261
+video/h263
+video/h264
+video/jpeg
+video/jpm
+video/mj2
+video/mp2t
+video/mp4
+video/mpeg
+video/ogg
+video/quicktime
+video/vnd.dece.hd
+video/vnd.dece.mobile
+video/vnd.dece.pd
+video/vnd.dece.sd
+video/vnd.dece.video
+video/vnd.dvb.file
+video/vnd.fvt
+video/vnd.mpegurl
+video/vnd.ms-playready.media.pyv
+video/vnd.uvvu.mp4
+video/vnd.vivo
+video/webm
+video/x-f4v
+video/x-fli
+video/x-flv
+video/x-m4v
+video/x-matroska
+video/x-mng
+video/x-ms-asf
+video/x-ms-vob
+video/x-ms-wm
+video/x-ms-wmv
+video/x-ms-wmx
+video/x-ms-wvx
+video/x-msvideo
+video/x-sgi-movie
+video/x-smv
+viewId
+viewPadding
+viii
+visiblePassword
+vrml
+vxml
+wald
+wall5
+wasm
+wbmp
+wbxml
+webSearch
+webWildCards
+weba
+webm
+webmanifest
+weihnacht|christmas|xmas|no[eë]l
+wght
+when reporting an error to an image listener
+while activating platform stream on channel 
+while applying input formatters
+while attaching the text input client
+while building a TextSpan
+while calling onChanged
+while calling onSelectionChanged for 
+while calling onSubmitted for 
+while checking if the clipboard has strings
+while checking the availability of Live Text input
+while copying selection to clipboard
+while cutting selection to clipboard
+while de-activating platform stream on channel 
+while detaching the text input client
+while dispatching a non-hit-tested pointer event
+while dispatching a pointer event
+while dispatching notifications for 
+while dispatching notifications for WidgetsBindingObserver.didChangeAccessibilityFeatures
+while dispatching notifications for WidgetsBindingObserver.didChangeAppLifecycleState
+while dispatching notifications for WidgetsBindingObserver.didChangeLocales
+while dispatching notifications for WidgetsBindingObserver.didChangeMetrics
+while dispatching notifications for WidgetsBindingObserver.didChangePlatformBrightness
+while dispatching notifications for WidgetsBindingObserver.didChangeTextScaleFactor
+while dispatching notifications for WidgetsBindingObserver.didChangeViewFocus
+while dispatching notifications for WidgetsBindingObserver.didHaveMemoryPressure
+while dispatching notifications for WidgetsBindingObserver.didPopRoute
+while dispatching notifications for WidgetsBindingObserver.didPushRouteInformation
+while dispatching notifications for WidgetsBindingObserver.didRequestAppExit
+while dispatching notifications for WidgetsBindingObserver.handleCancelBackGesture
+while dispatching notifications for WidgetsBindingObserver.handleCommitBackGesture
+while dispatching notifications for WidgetsBindingObserver.handleStartBackGesture
+while dispatching notifications for WidgetsBindingObserver.handleUpdateBackGestureProgress
+while executing callbacks for FrameTiming
+while finalizing the widget tree
+while finishing autofill context
+while handling a gesture
+while handling a pointer data packet
+while handling pending events
+while hiding the text input client
+while notifying listeners for 
+while notifying status listeners for 
+while pasting text to EditableText
+while popping route
+while precaching liquid glass shaders
+while processing a key handler
+while processing a raw key listener
+while processing the key message handler
+while rebuilding dirty elements
+while requesting autofill
+while resolving a PointerSignalEvent
+while resolving an image
+while restoring focus in the navigator
+while routing a pointer event
+while sending accessibility event
+while sending semantics announcement
+while setting text input caret rect
+while setting text input composing rect
+while setting text input editing state
+while setting text input size and transform
+while setting the system UI overlay style
+while showing the text input client
+while starting Live Text input
+while updating text input configuration
+while updating text input style
+whiteMountainView bodyLarge
+whiteMountainView bodyMedium
+whiteMountainView bodySmall
+whiteMountainView displayLarge
+whiteMountainView displayMedium
+whiteMountainView displaySmall
+whiteMountainView headlineLarge
+whiteMountainView headlineMedium
+whiteMountainView headlineSmall
+whiteMountainView labelLarge
+whiteMountainView labelMedium
+whiteMountainView labelSmall
+whiteMountainView titleLarge
+whiteMountainView titleMedium
+whiteMountainView titleSmall
+whitespace
+windowing
+windows
+wird geprüft
+with no name
+wmlc
+wmls
+wmlsc
+woff
+woff2
+wordSpacing
+wordSpacingOverride
+writeFrom failed
+wsdl
+wspolicy
+www-authenticate
+x-conference/x-cooltalk
+x3db
+x3dbz
+x3dv
+x3dvz
+x3dz
+xaml
+xbap
+xdssc
+xenc
+xfdf
+xfdl
+xhtml
+xhvml
+xlam
+xlsb
+xlsm
+xlsx
+xltm
+xltx
+xmasPlan:
+xref\n
+xslt
+xspf
+xvml
+xyz.luan/audioplayers
+xyz.luan/audioplayers.global
+xyz.luan/audioplayers.global/events
+xyz.luan/audioplayers/events/
+yang
+yield before stream is listened to
+z. B. 42 oder „Mathe-König\"
+zapfDingbats
+zirz
+zoomScaleState
+{...}
+{0} Erfolge geschafft
+{0} Noten in {1} Fächern hast du eingetragen.
+{0} Stunden an {1} Tagen
+{0} Stunden bei {1}.
+{0} Stunden eingetragen.
+{0} Stunden eintragen
+{0} Stunden vorbei
+{0} Stunden werden in IndY eingetragen. Ändern kannst du sie bis zum Tag davor.
+{0} Tage konnten nicht geladen werden, die Zahlen sind unvollständig.
+{0} ab morgen
+{0} achievements done
+{0} booked
+{0} days could not be loaded, the numbers are incomplete.
+{0} did not work: {1}
+{0} done this school year
+{0} erledigte zeigen
+{0} from tomorrow
+{0} geschafft in diesem Schuljahr
+{0} ging nicht: {1}
+{0} in {1} Tagen
+{0} in {1} days
+{0} lessons over
+{0} löschen\?
+{0} more days off
+{0} not signed yet
+{0} of {1} done
+{0} of {1} periods already have a signature.
+{0} of {1} periods are signed.
+{0} of {1} periods signed
+{0} of {1} places taken
+{0} ohne Unterschrift, weil der Lehrer fehlte
+{0} period(s) saved, then error: {1}
+{0} periods
+{0} periods booked.
+{0} periods entered
+{0} periods on {1}
+{0} periods on {1} days
+{0} periods spent together
+{0} periods will be booked in IndY. You can change them until the day before.
+{0} periods with {1}.
+{0} signed by the class teacher
+{0} unsigned because the teacher was absent
+{0} vom Klassenvorstand abgezeichnet
+{0} von {1} Plätzen belegt
+{0} von {1} Stunden abgezeichnet
+{0} von {1} Stunden haben eine Unterschrift.
+{0} von {1} geschafft
+{0} {1} · period {2}
+{0} {1}: substitution {2}
+{0} · period {1}
+{0} · period {1} · {2}
+{0}, period {1}
+{0}, period {1} · {2}
+{0}, so lief es bisher.
+{0}, this is how it went.
+{0}, {1} period {2}
+{0}.–{1}. Std
+{0}: {1} periods
+{0}\nAnd {1} more
+{0}\nUnd {1} weitere
+{0}period {1}{2}
+|Entfall|
+Änderbar bis 23:59 am Tag davor
+Ändern geht nur bis 23:59 am Tag davor.
+Änderungen melden
+Änderungen verwerfen\?
+Öffne WebUntis im Browser, dann Profil, Freigaben und bei „Zugriff über Untis Mobile“ auf „Anzeigen“. Scanne den Code oder lade einen Screenshot davon hoch. Du brauchst dafür kein Passwort.
+Öffne sie mit Fingerabdruck, Gesicht oder dem Code deines Handys.
+Öffnen nur mit Fingerabdruck, Gesicht oder Code
+Über alle Fächer gerechnet.
+Übungen für die Schularbeit
+áááááááãááááÍá\"áá¬áááááááêááááÍá\n\"áá¬ëëëëëëëëëëëÍëëëë¬ë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëëë\vëë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëDëë\vë\vëÍ\vë\v\v\v\v\v\v\v\vD\v\v\v\v\v\v\v\v\v\vë\vë\vë¬åååååDååååååååååååååååååååååååååèååååÍåfåå¬åååååDåååååååååååååååååååååååååååååååÍåfåå¬ççççççççççççççççççççççççççççççççDçççççççççççççççççççççççççççççççççÍçççççççççççç\a\a\a\a\a\a\a\a\aççççç¬ççççççççççççççççççççççççççççççççDçççççççççççççççççççççççççççççççççÍççççççççççç\a\a\a\a\a\a\a\a\a\aççççç¬\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\b\bë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëëë\vëë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëêëë\vë\vëÍ\vë\v\v\v\v\v\v\v\vê\v\v\v\v\v\v\v\v\v\vë\vë\vë¬ë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëëë\vëë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëêëë\vë\vëÍ\vë\v\v\v\v\v\v\v\v\n\v\v\v\v\v\v\v\v\v\vë\vë\vë¬ë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëëë\vëë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëêëë\vë\vëÍ\vë\v\v\v\v\v\v\v\v\v\n\v\v\v\v\v\v\v\v\v\vë\vë\vë¬ì\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\fììì\fìì\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\f\fìììì\fì\fìÍ\fì\f\f\f\f\f\f\f\f\fì\f\f\f\f\f\f\f\f\f\fì\fì\fì\fí\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\rííí\ríí\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\r\ríííí\rí\ríí\rí\r\r\r\r\r\r\r\r\rí\r\r\r\r\r\r\r\r\r\rí\rí\rí\ráááááááêááááÍáê\"áá¬áááááááéááááÍá\t\"áá¬ë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëëë\vëë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëêëë\vë\vëÍ\vë\v\v\v\v\v\v\v\vê\v\v\v\v\v\v\v\v\v\vë\vë\vë¬ë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëëë\vëë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëéëë\vë\vëÍ\vë\v\v\v\v\v\v\v\v\v\t\v\v\v\v\v\v\v\v\v\vë\vë\vë¬ë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëëë\vëë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëêëë\vë\vëÍ\vë\v\v\v\v\v\v\v\vê\v\v\v\v\v\v\v\v\v\vë\vë\vë¬ë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëëë\vëë\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\vëêëë\vë\vëÍ\vë\v\v\v\v\v\v\v\v\vê\v\v\v\v\v\v\v\v\v\vë\vë\vë¬õõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõõ
+اكبر
+الله
+جل جلاله
+رسول
+ریال
+صلعم
+صلى الله عليه وسلم
+عليه
+محمد
+وسلم
+주의
+참고
+ᄲᙬᙬ⁯ᇀᏻᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬ᯿᯿᯿ᰶᙬᙬᙬᙬᙬᙬᙬᙬ᫮ᙬᙬᙬᙬᙬᙬᙬ᾵֜♭ᙬ♎ᙬੰ᝜ᙬᙬጐ̺ẽ੫⌂ᙬᙬ⋼ᙬỸ⚝ጯθᙬᯨᙬੱक὚ὯҢȂ࡫ȚʚᐧᔘŇẫᎹ࢟ࢶ⪑˘࡫ࢂࣕމᝪ├ᵬᙬͥͼʺ⊯޿߃ȸɋᴹᵎՊ⊯޿ᙬᑖ⪟ᙬߎ⩡ᙬᙬ⩱᫩ᙬѦ⨮ᙬጾֵलᝦᙬᙬ̄ẔỎᑃᙬᙬᙬ߮߮߮ԆԆԞԦԦᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᥫᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬមᙗѬѬᙬ͈ᑯᙬոᙬᙬᙬ⊬ᝣᙬᙬᙬἺᙬᙬᙬᙬᙬᙬ҂ᙬ፤̢ᙬ੫ῆᙬፙ἟✎ợ‎ᒎᙬ᎔ᙬ⩈ᙬᙬᙬᙬֈ፺ᙬᙬᙬᙬᙬᙬ᯿᯿ᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᎩᏨ╴ኰᙬᙬ੫ᰵᙬݫᙬᙬ▦⨣ᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬ݇╵ᙬᙬ╵ᙬ╮ޠᙬᙬᙬᙬᙬᙬ╻ᙬᙬᙬᙬᙬᙬݗ╝౭൶⣰⣰⣰⧪⣰⣰⣰⨄⨙ɺ⚓╆࠲ᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬݍᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬࡌᙬࠞᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙚᙬᙬᙬᝍᙬᙬᙬ᯿ᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬɡᙬᙬѥᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬ♶ᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬ⚤ᥪᙬᙬѮᙬᙬᙬᙬᙬᙬᙬᙬἓዝᙬᙬᓞዪጆ˲ᙬ⩢գ߱‍ᶎᦌᝧᙬᏐᶀᝐᙬᐋᝫ⪴ᙬᙬᙬᙬᙬᙬᙬࠎӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӒӖӚӂӆӊӎӶࣵԪᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᇀᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᝎᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᙬᰶᰶᙬᙬᙬᙬᙬ⁯ᙬᙬᙬᙬᥪᙬᙬዀᙬᙯᚌᤒᙬᙬᙬᙬᙬᙬΙᙬᙬឆ∆⊼ᾎᒙ⑛ᶪ⎇₴ᕩ↗᧦ஈ⚷ᙬ৩સ᱆
+„Heute\" und „Legende\"
+„{0}\" wird gelöscht. Dein aktuelles Profil bleibt, wie es ist.
+„{0}\" übernommen · Rückgängig holt dein altes Profil zurück
+′′′′
+∫∫∫∫
+アパート
+アルファ
+アンペア
+イニング
+エスクード
+エーカー
+カラット
+カロリー
+キュリー
+キログラム
+キロメートル
+キロワット
+ギルダー
+クルゼイロ
+クローネ
+グラムトン
+サイクル
+サンチーム
+シリング
+バーレル
+パーセント
+ピアストル
+ファラッド
+フィート
+ブッシェル
+ヘクタール
+ポイント
+マイクロ
+マンション
+ミクロン
+ミリバール
+メガトン
+メートル
+リットル
+ルーブル
+レントゲン
+株式会社
+🟣 IndY period {0}{1}{2}
