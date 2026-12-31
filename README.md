@@ -18,7 +18,7 @@ It should look like this:
 <h1>Installation</h1>
 
 Download the .apk file from the latest release (you can find it under **Releases** on the right side of this page).
-You will need to uninstall older versions that were released before this repo was created!
+You can install it over your current version. Only versions older than 2.2.1 need to be uninstalled first.
 
 **LINDY UPDATES AUTOMATICALLY**
 <br>
