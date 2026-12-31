@@ -1,0 +1,485 @@
+KI-Zusammenfassung ist noch nicht verfügbar.	AI summary isn’t available yet.
+Lunara antwortet gerade nicht.	Lunara isn’t responding right now.
+Lunara hat unerwartet geantwortet.	Lunara gave an unexpected answer.
+Lunara ist nicht erreichbar.	Lunara can’t be reached.
+Lunara-Fehler ({0}).	Lunara error ({0}).
+Lunara-Zugang ungültig.	Lunara access invalid.
+April	April
+August	August
+Benutzername oder Passwort stimmt nicht.	Username or password is wrong.
+Das Sicherheitszertifikat des IndY-Servers ist abgelaufen. Das muss die Schule erneuern – an LIndy oder deinem Internet liegt es nicht. Danach geht alles wieder von selbst.	The IndY server’s security certificate has expired. The school has to renew it – it’s not LIndy or your internet. After that everything works again on its own.
+Der IndY-Server antwortet gerade nicht.	The IndY server isn’t responding right now.
+Der IndY-Server hat kein gültiges Sicherheitszertifikat. Das muss die Schule beheben – an LIndy oder deinem Internet liegt es nicht.	The IndY server has no valid security certificate. The school has to fix that – it’s not LIndy or your internet.
+Dezember	December
+Dienstag	Tuesday
+Donnerstag	Thursday
+Februar	February
+Fehler {0}	Error {0}
+Formular	Form
+Freitag	Friday
+Januar	January
+Jänner	January
+Juli	July
+Juni	June
+Kein Schülerkonto gefunden.	No student account found.
+Keine Verbindung zum Server.	No connection to the server.
+Mai	May
+Mittwoch	Wednesday
+Montag	Monday
+März	March
+November	November
+Oktober	October
+Samstag	Saturday
+September	September
+Server antwortet nicht	Server not responding
+Server-Fehler ({0}).	Server error ({0}).
+Sitzung abgelaufen ({0}, HTTP {1}). Bitte neu anmelden.	Session expired ({0}, HTTP {1}). Please sign in again.
+Sonntag	Sunday
+Unerwartete Antwort vom Server (kein Token).	Unexpected response from the server (no token).
+Unerwarteter Fehler: {0}	Unexpected error: {0}
+Zertifikat der Schule abgelaufen	School certificate expired
+Zertifikat der Schule ungültig	School certificate invalid
+{0} {1} noch auf eine Unterschrift: {2}	{0} {1} still waiting for a signature: {2}
+Dein Tag · {0}–{1}	Your day · {0}–{1}
+Heute frei	Day off today
+Heute steht etwas an	Something’s on today
+Heute {0}! · {1}–{2}	Today {0}! · {1}–{2}
+Schularbeit	Exam
+Test	Quiz
+ohne Fach	no subject
+… und {0} weitere Änderungen	… and {0} more changes
+⏰ Beginn {0} · {1}{2}	⏰ Start {0} · {1}{2}
+✅ Keine Tests, keine Hausübung, keine Änderungen	✅ No quizzes, no homework, no changes
+❌ {0} {1} entfällt	❌ {0} {1} cancelled
+📚 Hausübung fällig: {0}	📚 Homework due: {0}
+Ausschnitt ändern	Change crop
+Das Foto konnte nicht zugeschnitten werden.	The photo couldn’t be cropped.
+Neues Foto wählen	Choose new photo
+Profilbild	Profile picture
+Profilbild-Ausschnitt	Profile picture crop
+Ausschnitt wählen	Choose crop
+Der neue Ausschnitt wird nicht übernommen.	The new crop won’t be applied.
+Ein Finger verschiebt, zwei Finger zoomen, doppelt tippen = Zoom an/aus.	One finger moves, two fingers zoom, double tap = zoom on/off.
+Verwerfen	Discard
+Zurücksetzen	Reset
+Änderungen verwerfen?	Discard changes?
+Ausblenden	Hide
+Du hast Änderungen gemacht, die noch nicht gespeichert sind. Wenn du jetzt schließt, gehen sie verloren.	You have unsaved changes. If you close now, they’ll be lost.
+Speichern	Save
+Bereiche	Sections
+Bereiche ein- und ausblenden	Show and hide sections
+Bereiche umsortieren: am Griff ziehen	Reorder sections: drag the handle
+Details	Details
+Details der Karten an- und ausschalten	Turn card details on and off
+Für Stundenliste und Kalender. Frei verschieben, drehen, Fotos, Texte und Auren gibt es im Profil-Editor.	For the list of hours and the calendar. Free moving, rotating, photos, texts and auras are in the profile editor.
+Größe	Size
+Größe jedes Bereichs ändern (70 bis 150 %)	Change the size of each section (70 to 150 %)
+Layout-Editor	Layout editor
+Reihenfolge von oben nach unten, wie auf der Seite.	Order from top to bottom, as on the page.
+Standard wiederherstellen	Restore default
+Was kann der Layout-Editor?	What can the layout editor do?
+Angebote	Offers
+Die Liste der IndY-Stunden	The list of IndY hours
+Die Tage des Monats	The days of the month
+Einblend-Welle	Fade-in wave
+Farben, die im Monat vorkommen	Colours that appear this month
+Farblegende	Colour legend
+Filter	Filter
+Glasplatte hinter dem Kalender	Glass panel behind the calendar
+Heute leuchtet	Today glows
+Kalender	Calendar
+Knöpfe	Buttons
+Kürzel, Tag, Stunde, Raum	Abbreviation, day, hour, room
+Leuchtende Stunden-Plakette	Glowing hour badge
+Monat	Month
+Monatsname mit Pfeilen	Month name with arrows
+Nur Umrandung statt Füllung	Outline only instead of fill
+Plus-Symbol	Plus icon
+Raum und Bereich	Room and area
+Runde Tage	Round days
+Schatten unter den Tagen	Shadow under the days
+Sprechstunden-Hinweis	Office hour note
+Titel	Title
+Wochentag-Überschriften	Weekday headings
+Überschrift mit Anzahl der Angebote	Heading with number of offers
+„Heute" und „Legende"	“Today” and “Legend”
+Das ist keine LIndy-Sicherung.	This isn’t a LIndy backup.
+Abgezeichnet	Signed off
+Alle IndY-Stunden	All IndY hours
+Art	Type
+Datum	Date
+Die Stundenliste erscheint, sobald die Statistik im Profil einmal neu geladen wurde.	The list of hours appears once the statistics in your profile have been reloaded.
+Erstellt mit LIndy am {0}	Created with LIndy on {0}
+Fach	Subject
+Fehlstunden	Absences
+IndY-Stunden	IndY hours
+IndY-Übersicht	IndY overview
+Lehrer	Teacher
+Lehrer abwesend	Teacher absent
+Längste Serie	Longest streak
+Seite {0} von {1}	Page {0} of {1}
+Special	Special
+Status	Status
+Stunden	Hours
+Stunden pro Lehrer	Hours per teacher
+Veranstaltung	Event
+{0} Tage	{0} days
+{0} von {1} ({2} %)	{0} of {1} ({2} %)
+Mitarbeit	Participation
+Mündlich	Oral
+Noten anzeigen	Show grades
+Bild konnte nicht erstellt werden	Image couldn’t be created
+Bild nicht bereit	Image not ready
+Nebel	Fog
+Regen	Rain
+Schnee	Snow
+Standort	Location
+Standort nicht freigegeben – es gilt die Jahreszeit	Location not allowed – the season is used instead
+kein Niederschlag	no precipitation
+Aus	Off
+Schneeflocken fallen und kleine Schneehaufen liegen auf den Karten – in jedem Design im passenden Stil. Mit echtem Wetter gibt es auch Regen und Nebel. Später änderbar unter Einstellungen → Bewegung.	Snowflakes fall and little piles of snow sit on the cards – in a matching style for every design. With real weather there’s also rain and fog. You can change this later under Settings → Motion.
+Alles begann am	It all started on
+Allrounder	All-rounder
+Als Bild teilen	Share as image
+Am liebsten am Montag. Respekt, ehrlich.	Mostly on Mondays. Respect, honestly.
+Am meisten am Freitag. Das Wochenende kann warten.	Mostly on Fridays. The weekend can wait.
+Ausgezeichneter Erfolg in Reichweite!	Distinction within reach!
+Das sind {0} Minuten. Genug für {1} Filme 🍿	That’s {0} minutes. Enough for {1} movies 🍿
+Dein Fach	Your subject
+Dein IndY-Jahr fängt gerade erst an.	Your IndY year is only just starting.
+Dein Rekord-Tag	Your record day
+Dein Rückblick {0}	Your review {0}
+Dein Zeugnis-\nRückblick	Your report\ncard review
+Dein stärkster Monat	Your strongest month
+Dein stärkstes Fach	Your strongest subject
+Ein bisschen von allem, genau richtig.	A bit of everything, just right.
+Einser	A grades
+Erfolge	Achievements
+Erfolge freigeschaltet	Achievements unlocked
+Fach-Profi	Subject pro
+Fast alles abgezeichnet. Dein KV liebt dich.	Almost everything signed off. Your form teacher loves you.
+Freitags-Biene	Friday bee
+Genieß die freie Zeit – du hast sie dir verdient.	Enjoy your free time – you’ve earned it.
+Gerade läuft eine Serie von {0} Tagen.	You’re on a streak of {0} days right now.
+IndY-Tage am Stück	IndY days in a row
+Insgesamt bei {0} Lehrern	With {0} teachers in total
+Lieblingsfach	Favourite subject
+Maschine	Machine
+Montagsmensch	Monday person
+Neuling	Newcomer
+Noch kein Rückblick	No review yet
+Nr. 1 Lehrer	No. 1 teacher
+Ordnungs-Profi	Neatness pro
+Schnitt 1,5 oder besser und kein Fach schlechter als 2.	Average 1.5 or better and no subject worse than 2.
+Stunden im IndY	Hours in IndY
+Teilen ging nicht: {0}	Sharing didn’t work: {0}
+Tippe rechts für weiter, links für zurück. Gedrückt halten pausiert.	Tap right to go on, left to go back. Hold to pause.
+Trag ein paar IndY-Stunden ein, dann gibt es hier dein Wrapped.	Enter a few IndY hours and your Wrapped will show up here.
+Trag im Noten-Rechner ein paar Noten ein.	Enter a few grades in the grade calculator.
+Und dein IndY-Tag ist der	And your IndY day is
+Weltenbummler	Globetrotter
+Wintersemester	Winter semester
+Zeit für eine neue Serie!	Time for a new streak!
+bei {0}	with {0}
+um {0} Noten mit der letzten Note	by {0} grades with the last grade
+und {0} {1} geschrieben	and wrote {0} {1}
+von {0}	of {0}
+{0} IndY-Tage am Stück. Pausen sind was für andere.	{0} IndY days in a row. Breaks are for other people.
+{0} Stunden	{0} hours
+{0} Stunden am {1}	{0} hours on {1}
+{0} Stunden zusammen verbracht	{0} hours spent together
+{0} ist ganz klar dein Ding.	{0} is clearly your thing.
+{0} von {1}	{0} of {1}
+{0} von {1} Stunden haben schon eine Unterschrift.	{0} of {1} hours already have a signature.
+{0},\ndein IndY-Jahr	{0},\nyour IndY year
+{0}: {1} Stunden	{0}: {1} hours
+Über die Hälfte deiner Stunden bei {0}. Das ist echte Treue.	Over half your hours with {0}. That’s real loyalty.
+über {0} {1} und {2} Noten	across {0} {1} and {2} grades
+Abmelden und entsperren	Sign out and unlock
+App-Sperre	App lock
+Bestätige, dass du es bist	Confirm it’s you
+Du wirst abgemeldet und die Sperre wird ausgeschaltet. Danach meldest du dich einfach neu an.	You’ll be signed out and the lock turned off. Then just sign in again.
+Einmal bestätigen, um die Sperre einzuschalten	Confirm once to turn on the lock
+Entsperre wie bei deinem Handy	Unlock like your phone
+Entsperren	Unlock
+Fingerabdruck/Gesicht oder PIN	Fingerprint/face or PIN
+LIndy ist gesperrt	LIndy is locked
+Zur Sicherheit noch einmal	Once more to be safe
+Zurück	Back
+{0} Ziffern, die du dir merken kannst	{0} digits you can remember
+Anmeldung gerade nicht möglich. Bitte nochmal versuchen.	Signing in isn’t possible right now. Please try again.
+Bitte melde dich neu mit Google an.	Please sign in with Google again.
+Deine Schule hat LIndy für Schulkonten noch nicht freigegeben (Google-Admin → App-Zugriff).	Your school hasn’t approved LIndy for school accounts yet (Google Admin → app access).
+E-Mail ist in dieser LIndy-Version nicht eingerichtet.	Email isn’t set up in this LIndy version.
+Gmail antwortet nicht. Bitte später nochmal.	Gmail isn’t responding. Please try again later.
+Gmail-Fehler ({0}).	Gmail error ({0}).
+Google-Anmeldung ist falsch eingerichtet (Client-ID/SHA-1 in der Google Cloud prüfen).	Google sign-in is set up wrong (check client ID/SHA-1 in Google Cloud).
+Kein Zugriff auf Gmail. Evtl. blockiert die Schule Apps von Drittanbietern.	No access to Gmail. The school may be blocking third-party apps.
+Hintergrundmusik	Background music
+LIndy hat optionale Hintergrundmusik. Sie ist standardmäßig aus. Du kannst sie jetzt einschalten oder später in den Einstellungen ändern (Lautstärke, eigene Musik).	LIndy has optional background music. It’s off by default. You can turn it on now or change it later in Settings (volume, your own music).
+Musik einschalten	Turn on music
+Biometrie	Biometrics
+Fingerabdruck	Fingerprint
+Gesicht	Face
+Installieren geht nur auf Android.	Installing only works on Android.
+{0} oder {1}	{0} or {1}
+(neuer Raum!)	(new room!)
+1. Stunde: {0}	1st lesson: {0}
+Danach: Schluss für heute 🎉	Next: done for today 🎉
+Freistunde, noch	Free period, still
+Pause in	Break in
+Pause, noch	Break, still
+Schluss in	School’s out in
+Schule beginnt in	School starts in
+10 IndY-Stunden eingetragen	10 IndY hours entered
+10 IndY-Stunden im Dezember	10 IndY hours in December
+10 IndY-Stunden im März und April	10 IndY hours in March and April
+10 IndY-Tage in Folge	10 IndY days in a row
+10 Stunden an Freitagen. Das Wochenende wartet.	10 hours on Fridays. The weekend is waiting.
+10 Stunden an Mittwochen	10 hours on Wednesdays
+10 Stunden an Montagen. Wer macht sowas freiwillig?	10 hours on Mondays. Who does that voluntarily?
+10 Stunden bei {0}. Man grüßt sich jetzt.	10 hours with {0}. You say hi now.
+100 IndY-Stunden. Respekt.	100 IndY hours. Respect.
+100 Stunden abgezeichnet	100 hours signed off
+100 Stunden und mindestens 95 % abgezeichnet	100 hours and at least 95 % signed off
+15 Stunden in einem Monat	15 hours in one month
+15 Stunden {0}	15 hours of {0}
+20 IndY-Tage in Folge. Bist du ein Roboter?	20 IndY days in a row. Are you a robot?
+20 Noten eingetragen	20 grades entered
+20 Stunden bei {0}	20 hours with {0}
+20 Stunden bei {0} verbracht. Ihr kennt euch inzwischen echt gut.	20 hours spent with {0}. You really know each other by now.
+200 IndY-Stunden	200 IndY hours
+25 IndY-Stunden	25 IndY hours
+25 Stunden abgezeichnet	25 hours signed off
+3 Abzeichen im Profil ausgestellt	3 badges shown in your profile
+3 Einser hintereinander in einem Fach	3 A grades in a row in one subject
+3 Elemente mit Bewegung	3 elements with motion
+3 Elemente mit animiertem Rahmen	3 elements with an animated frame
+3 Elemente mit leuchtender Aura	3 elements with a glowing aura
+3 Fotos im Profil	3 photos in your profile
+3 IndY-Tage in Folge mit Eintrag	3 IndY days in a row with an entry
+30 Stunden ohne eine einzige eingetragene Abwesenheit	30 hours without a single absence entered
+300 IndY-Stunden. Erzählt man sich noch in Jahren.	300 IndY hours. People will talk about it for years.
+4 Statistiken im Profil	4 statistics in your profile
+40 Stunden bei {0}. Du gehörst quasi zum Inventar.	40 hours with {0}. You’re basically part of the furniture.
+40 Stunden {0}. Unterrichtest du bald selbst?	40 hours of {0}. Teaching it yourself soon?
+5 IndY-Stunden im Juni	5 IndY hours in June
+5 IndY-Tage in Folge	5 IndY days in a row
+5 Stunden in einer Woche (diese Woche)	5 hours in one week (this week)
+5 verschiedene Fächer	5 different subjects
+50 IndY-Stunden	50 IndY hours
+75 Stunden bei {0}. Eigentlich solltest du dort Miete zahlen.	75 hours with {0}. You should really be paying rent there.
+Adventsfleiß	Advent diligence
+Alle	All
+Alle drei Challenges in einer Woche geschafft	All three challenges done in one week
+Alles bewegt sich	Everything moves
+Alles im Griff	All under control
+An 25 IndY-Tagen eingetragen	Entered on 25 IndY days
+An 5 Tagen im Jänner oder Februar im IndY	In IndY on 5 days in January or February
+An 50 IndY-Tagen eingetragen	Entered on 50 IndY days
+Angeber	Show-off
+Aufwärts	Upwards
+Aura-Meister	Aura master
+Ausgezeichnet	Distinction
+Bergfest-Held	Halfway hero
+Bronze	Bronze
+Buchhalter	Bookkeeper
+Challenge-Jäger	Challenge hunter
+Challenge-Legende	Challenge legend
+Comeback	Comeback
+Dauergast	Permanent guest
+Diamant	Diamond
+Die Antwort auf alles	The answer to everything
+Die letzte Note hat einen Schnitt um mindestens eine Viertelnote verbessert	The last grade improved an average by at least a quarter grade
+Doppelhundert	Double hundred
+Durchstarter	High flyer
+Ehrenmitglied bei {0}	Honorary member at {0}
+Ein Sehr gut auf eine Schularbeit	An A on an exam
+Ein Special IndY besucht	Attended a Special IndY
+Einser-Serie	A-grade streak
+Elite	Elite
+Endspurt	Final sprint
+Erfolg freigeschaltet · {0}	Achievement unlocked · {0}
+Erste Note im Noten-Rechner eingetragen	First grade entered in the grade calculator
+Event-Profi	Event pro
+Fotograf	Photographer
+Freitags-Fleißbiene	Friday busy bee
+Frühlingsgefühle	Spring fever
+Geheim	Secret
+Geheimer Erfolg	Secret achievement
+Geist der Schule	School spirit
+Genau 133 oder 137 Stunden. Leet!	Exactly 133 or 137 hours. Leet!
+Genau 42 Stunden. Das Universum nickt.	Exactly 42 hours. The universe nods.
+Gesamtschnitt 1,5 oder besser und kein Fach schlechter als 2 (mindestens 5 Fächer)	Overall average 1.5 or better and no subject worse than 2 (at least 5 subjects)
+Gesamtschnitt 2,0 oder besser (mindestens 3 Fächer)	Overall average 2.0 or better (at least 3 subjects)
+Geschafft	Done
+Gold	Gold
+Gruselstunde	Spooky hour
+Herausforderer	Challenger
+IndY in der Halloween-Woche (27. bis 31. Oktober)	IndY in Halloween week (27 to 31 October)
+IndY in der Woche vor Weihnachten (15. bis 23. Dezember)	IndY in the week before Christmas (15 to 23 December)
+Innenarchitekt	Interior designer
+Keine Fehlstunden (ab 20 Stunden)	No absences (from 20 hours)
+Lehrer-Sammler	Teacher collector
+Mindestens 90 % abgezeichnet (ab 20 Stunden)	At least 90 % signed off (from 20 hours)
+Monats-Champion	Month champion
+Musterschüler	Model student
+Nach einem Fünfer in einem Fach wieder eine 2 oder besser	A 2 or better again after a 5 in a subject
+Notenbuch	Grade book
+Offen	Open
+Perfektionist	Perfectionist
+Power-Woche	Power week
+Profil im Profil-Editor umgestaltet	Redesigned your profile in the profile editor
+Rahmenkünstler	Frame artist
+Schatten von {0}	Shadow of {0}
+Schau sie dir im Profil unter „Erfolge" an.	Have a look in your profile under “Achievements”.
+Schneeflocke	Snowflake
+Schularbeit gerockt	Rocked the exam
+Silber	Silver
+Spezial	Special
+Stammgast bei {0}	Regular at {0}
+Stammkunde	Regular
+Statistik-Nerd	Stats nerd
+Stempelkönig	Stamp king
+Stempelsammler	Stamp collector
+Unaufhaltsam	Unstoppable
+Unentschieden	Tie
+Unterschriften-Jäger	Signature hunter
+Warmgelaufen	Warmed up
+Weihnachtself	Christmas elf
+Willkommen bei den Erfolgen	Welcome to achievements
+Wird verraten, sobald du ihn schaffst.	Revealed once you get it.
+Wirklich alles abgezeichnet (ab 30 Stunden)	Really everything signed off (from 30 hours)
+Wochen-Sieger	Week winner
+Zwei Lieblingslehrer mit genau gleich vielen Stunden	Two favourite teachers with exactly the same number of hours
+leider eine Abwesenheit	unfortunately one absence
+noch kein Schnitt	no average yet
+{0} Erfolge freigeschaltet!	{0} achievements unlocked!
+{0} von {1} freigeschaltet	{0} of {1} unlocked
+2 verschiedene Fächer	2 different subjects
+3 verschiedene Fächer	3 different subjects
+Ein Fach, das du bei IndY noch nie hattest	A subject you’ve never had in IndY
+Ein Lehrer, bei dem du noch nie warst	A teacher you’ve never been with
+Ein Special IndY besuchen	Attend a Special IndY
+Woche vorbei	Week over
+Wochen-Challenges	Weekly challenges
+heute letzter Tag	last day today
+noch {0} {1}	{0} {1} left
+Aura wählen	Choose aura
+Eis	Ice
+Elektro	Electric
+Feuer	Fire
+Galaxie	Galaxy
+Herzschlag	Heartbeat
+Lava	Lava
+Neon	Neon
+Nordlicht	Northern lights
+Ohne	None
+Plasma	Plasma
+Rahmen wählen	Choose frame
+Regenbogen	Rainbow
+Sternenstaub	Stardust
+Drehen	Rotate
+Hüpfen	Bounce
+Keine	None
+Pulsieren	Pulse
+Schweben	Float
+Wackeln	Wobble
+Zittern	Shake
+Abdunkeln	Darken
+Abstand	Spacing
+Abzeichen	Badge
+Abzeichen wählen	Choose badge
+Akzent	Accent
+Alle Elemente, Auren und der Profil-Hintergrund werden auf den Anfang zurückgesetzt. Mit „Rückgängig" holst du alles zurück, solange du den Editor nicht schließt.	All elements, auras and the profile background will be reset. With “Undo” you get everything back as long as you don’t close the editor.
+Alles verschieben: antippen zum Auswählen, dann ziehen	Move anything: tap to select, then drag
+Allgemein	General
+Ausschnitt	Crop
+Ausschnitt (Vorschau bildschirmfüllend)	Crop (full-screen preview)
+Automatisch	Automatic
+Beschriftung	Label
+Bewegung	Motion
+Bild ändern	Change image
+Breite	Width
+Code einfügen	Paste code
+Darstellung	Appearance
+Das Profil nutzt den Hintergrund der App (Einstellungen → Bilder & Logo).	The profile uses the app background (Settings → Images & logo).
+Deckkraft	Opacity
+Diagramm	Chart
+Dieser Look ist zu groß für einen QR-Code. Teile einfach den Code.	This look is too big for a QR code. Just share the code.
+Drehen: Griff oben oder mit zwei Fingern	Rotate: top handle or with two fingers
+Dunkel	Dark
+Ebenen, Kopieren, Löschen, Rückgängig	Layers, copy, delete, undo
+Ecken	Corners
+Effekte	Effects
+Eigener Hintergrund nur fürs Profil	Own background just for the profile
+Eigenes Bild	Own image
+Ein ausgewähltes Element nochmal antippen öffnet seinen Stil. Der Einstellungen-Knopf bleibt immer, damit du zurückfindest.{0}	Tapping a selected element again opens its style. The settings button always stays so you can find your way back.{0}
+Emoji	Emoji
+Emoji wählen	Choose emoji
+Emoji ändern	Change emoji
+Erfolg wählen	Choose achievement
+Farbe	Colour
+Farbe oben	Top colour
+Farbe unten	Bottom colour
+Farbfläche	Colour panel
+Farbverlauf	Gradient
+Farbverlauf (zweite Farbe)	Gradient (second colour)
+Fertig	Done
+Fett	Bold
+Fließend animiert	Smoothly animated
+Form	Shape
+Fortschritt	Progress
+Foto	Photo
+Foto ändern	Change photo
+Freigeschaltete Erfolge leuchten, gesperrte bleiben grau mit Schloss.	Unlocked achievements glow, locked ones stay grey with a lock.
+Freunde scannen den QR mit der Kamera (oder bekommen den Code geschickt), kopieren den Text und tippen in LIndy unter Vorlagen auf „Code einfügen". Eigene Fotos werden nicht mitgeschickt.	Friends scan the QR with their camera (or get the code sent), copy the text and tap “Paste code” under Templates in LIndy. Your own photos aren’t included.
+Für die ganze App	For the whole app
+Für schwächere Handys: keine Auren, keine animierten Rahmen – nur ein ganz sparsamer Effekt wie Schnee, der über den Bildschirm fliegt.	For weaker phones: no auras, no animated frames – just a very light effect like snow flying across the screen.
+Gerade	Straight
+Gesperrt	Locked
+Gesperrt: lässt sich nicht verschieben, nur noch antippen und gestalten.	Locked: can’t be moved, only tapped and styled.
+Glas-Tönung	Glass tint
+Glasfläche	Glass panel
+Größe: Griff unten rechts oder mit zwei Fingern	Size: bottom right handle or with two fingers
+Hinten	Back
+Hintergrund	Background
+Hintergrund und Effekt der Vorlage auch in Start, Untis und Indy.	Template background and effect also in Today, Untis and Indy.
+Hintergrundfarbe	Background colour
+Hinzufügen	Add
+Im Editor bewegt sich das ausgewählte Element nicht, damit du es greifen kannst.	In the editor the selected element doesn’t move, so you can grab it.
+Kartenhintergrund	Card background
+Kein LIndy-Code in der Zwischenablage	No LIndy code in the clipboard
+Klar	Clear
+Kontur	Outline
+Konturfarbe	Outline colour
+Kopie	Copy
+Kopieren	Copy
+Kreis	Circle
+Kursiv	Italic
+Leuchten	Glow
+Leuchtende Auren für jedes Element (Stil)	Glowing auras for every element (style)
+Linear	Linear
+Links	Left
+Löschen	Delete
+Mein Profil {0}	My profile {0}
+Milchig	Frosted
+Mitte	Centre
+Mittig	Centred
+Mono	Mono
+Neu: Fotos, Texte, Emojis, Glas- und Farbflächen	New: photos, texts, emojis, glass and colour panels
+Noch keine Erfolge freigeschaltet. Du kannst trotzdem eins als Ziel ausstellen (grau mit Schloss).	No achievements unlocked yet. You can still show one as a goal (grey with a lock).
+Originalgröße	Original size
+Performance	Performance
+Profil gespeichert	Profile saved
+Profil-Editor	Profile editor
+Profil-Elemente wieder einfügen	Restore profile elements
+Profil-Hintergrund	Profile background
+Rahmen	Frame
+Rahmenfarbe	Frame colour
+Raster	Grid
+Rechts	Right
+Rundum	All around
+Schatten	Shadow
+Schmal	Narrow
+Schrift	Font

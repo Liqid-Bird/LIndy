@@ -1,0 +1,261 @@
+wird nicht angeboten	not offered
+{0}. Stunde	Hour {0}
+{0}. Stunde: {1}	Hour {0}: {1}
+Freistunde	Free period
+Ich melde mich, sobald ein Platz frei wird 🔔	I’ll let you know as soon as a place opens up 🔔
+Raum	Room
+Sprechstunde	Office hour
+Stamm-Stunden eingetragen.	Standard hours entered.
+Stundenliste	List of hours
+Wecker aus	Alert off
+Woche eintragen	Enter week
+{0} bis {1}	{0} to {1}
+{0} von {1} Angeboten	{0} of {1} offers
+{0}{1}. Stunde{2}	{0}hour {1}{2}
+IndY-Stunden im Schuljahr	IndY hours this school year
+Klasse {0}	Class {0}
+Klasse {0} · IndY-Konto	Class {0} · IndY account
+Mehr	More
+Unvollständig: {0} Tage nicht geladen	Incomplete: {0} days not loaded
+Was die Kalenderfarben bedeuten	What the calendar colours mean
+{0} Lehrer abwesend	{0} teachers absent
+{0} noch nicht abgezeichnet	{0} not signed off yet
+{0} von heute	{0} from today
+Bild hochladen	Upload image
+Das Bild konnte nicht gelesen werden.	The image couldn’t be read.
+Halte die Kamera auf den QR-Code aus WebUntis (Profil → Freigaben). Er wird automatisch erkannt.	Point the camera at the QR code from WebUntis (Profile → Sharing). It’s detected automatically.
+Halte die Kamera auf den QR-Code. Er wird automatisch erkannt.	Point the camera at the QR code. It’s detected automatically.
+Im Bild ist kein QR-Code zu finden.	No QR code found in the image.
+Im Bild ist kein QR-Code zu finden. Schneide den Screenshot enger zu.	No QR code found in the image. Crop the screenshot tighter.
+In der Zwischenablage ist nichts.	The clipboard is empty.
+Link einfügen	Paste link
+Stattdessen Bild hochladen	Upload an image instead
+60 Hz: weniger Ruckler und Akku, etwas weniger butterweich.	60 Hz: less stutter and battery, slightly less buttery.
+Abgemeldet	Signed out
+Abmelden	Sign out
+Abmelden?	Sign out?
+Aktion	Action
+Akzentfarbe	Accent colour
+Alles in eine Datei	Everything in one file
+Am Abend vor einem IndY-Tag, wenn du für morgen noch keine Stunde hast.	The evening before an IndY day, if you don’t have an hour for tomorrow yet.
+Am einfachsten: ein öffentliches GitHub-Repository, z. B. „noah/lindy". Das Build-Skript lädt die neue APK dort hoch, wenn du es mit LINDY_GITHUB_REPO=noah/lindy startest (einmalig „gh auth login"). Alternativ ein Link zu einer update.json, die das Skript in ~/Downloads ablegt.\n\nLIndy schaut alle paar Stunden nach, meldet sich per Push-Nachricht und beim Öffnen mit einem Pop-up und fragt, bevor etwas installiert wird.	Easiest: a public GitHub repository, e.g. “noah/lindy”. The build script uploads the new APK there if you start it with LINDY_GITHUB_REPO=noah/lindy (once “gh auth login”). Alternatively a link to an update.json that the script puts in ~/Downloads.\n\nLIndy checks every few hours, notifies you by push and with a pop-up when you open it, and asks before installing anything.
+An	On
+Andere Schrift wählen	Choose another font
+Android bremst Apps im Hintergrund. Ohne Ausnahme kommen Update-Hinweise und Platz-frei-Meldungen oft erst Stunden später. LIndy prüft alle 15 Minuten (das Minimum von Android) und braucht dafür kaum Akku.	Android slows down apps in the background. Without an exception, update notes and free-place alerts often arrive hours late. LIndy checks every 15 minutes (Android’s minimum) and barely uses any battery for it.
+Animiert	Animated
+App-Icon	App icon
+App-Schrift	App font
+Auch wenn LIndy gerade nicht offen ist.	Even when LIndy isn’t open.
+Auf Heute: wie lange es noch bis zur nächsten Pause dauert	On Today: how long until the next break
+Auf deinem Handy ist weder eine Displaysperre noch Fingerabdruck oder Gesicht eingerichtet. Richte sie in den Android-Einstellungen ein, dann kannst du sie hier wählen.	Your phone has no screen lock, fingerprint or face unlock set up. Set it up in Android settings, then you can choose it here.
+Aus einer Sicherung	From a backup
+Ausgeschaltet: kein E-Mail-Tab in der Tab-Leiste. Die Anmeldung bleibt erhalten.	Off: no email tab in the tab bar. You stay signed in.
+Ausgeschaltet: kein Heute-Tab, LIndy startet direkt in Untis.	Off: no Today tab, LIndy starts straight in Untis.
+Ausgeschaltet: keine Übersicht in der Tab-Leiste. Angebote und Eintragen gibt es weiter im Indy-Tab.	Off: no Overview in the tab bar. Offers and entering are still in the Indy tab.
+Ausnehmen	Exempt
+Aussehen	Look
+Auswahl	Selection
+Auto	Auto
+Automatisch: ruhige 60 Hz, im Quality-Modus 120 Hz (gleichmäßiger als 144 oder 165 Hz).	Automatic: calm 60 Hz, 120 Hz in Quality mode (smoother than 144 or 165 Hz).
+Beim Anmelden war „Angemeldet bleiben“ aus. Für den Sync braucht LIndy deine IndY-Zugangsdaten einmal.	“Stay signed in” was off when you signed in. For syncing, LIndy needs your IndY login once.
+Beim Tab-Wechsel verschwimmt die Seite ganz leicht und nur waagrecht – in die Richtung, in die du wischst.	When switching tabs the page blurs very slightly and only horizontally – in the direction you swipe.
+Benachrichtigungen	Notifications
+Benachrichtigungen sind aus	Notifications are off
+Bewegungsunschärfe	Motion blur
+Bild	Image
+Bildrate	Frame rate
+Bunt	Colourful
+Countdown bis zur Pause in der Benachrichtigungsleiste.	Countdown to the break in the notification shade.
+Countdown im Status-Chip und in der Now Bar am Sperrbildschirm.	Countdown in the status chip and in the Now Bar on the lock screen.
+Damit Nachrichten pünktlich kommen, LIndy ausnehmen.	Exempt LIndy so messages arrive on time.
+Danach den runden Ausschnitt selbst festlegen	Then set the round crop yourself
+Das Glas hinter dem Wochenplan. „Aus“ zeigt den Plan direkt auf dem Hintergrund.	The glass behind the week timetable. “Off” shows the timetable directly on the background.
+Das Profilbild bleibt nur auf deinem Handy.	The profile picture stays on your phone only.
+Das ist keine Schriftdatei (.ttf/.otf)	That isn’t a font file (.ttf/.otf)
+Datei wählen	Choose file
+Datei ändern	Change file
+Deckend	Solid
+Dein Handy liefert keine Systemfarbe (erst ab Android 12). Bis dahin bleibt es Amber.	Your phone doesn’t provide a system colour (Android 12 and up). Until then it stays amber.
+Deine Schul-Mails direkt in LIndy, angemeldet mit deinem Google-Konto. Nur lesen.	Your school email right in LIndy, signed in with your Google account. Read only.
+Deine aktuellen Einstellungen werden durch die aus der Datei ersetzt. Danach schließt sich LIndy und du öffnest sie einfach neu.	Your current settings will be replaced by those from the file. Then LIndy closes and you simply open it again.
+Deine gespeicherten Zugangsdaten werden von diesem Handy gelöscht. Einstellungen und Bilder bleiben erhalten.	Your saved login will be deleted from this phone. Settings and images stay.
+Der Hintergrund passt Licht und Farbe dezent der Jahreszeit an – im Winter kühler, bei HyperOS mit feinem Funkenstaub, bei Nothing mit einem Pixelfeld.	The background subtly adapts light and colour to the season – cooler in winter, with fine sparkle dust in HyperOS, with a pixel field in Nothing.
+Der erste Knopf im Tages-Fenster des Kalenders trägt sofort ein.	The first button in the calendar’s day window enters you right away.
+Design	Design
+Deutsch	Deutsch
+Dezente Schneeflocken und kleine Schneehaufen auf den Karten; mit echtem Wetter auch Regen und Nebel.	Subtle snowflakes and little piles of snow on the cards; with real weather also rain and fog.
+Die Hauptfarbe deines LIndy-Hintergrunds wird automatisch verwendet.	The main colour of your LIndy background is used automatically.
+Die Stundenliste mit allen IndY-Angeboten, filterbar nach Kürzel, Tag, Stunde und Raum. Erscheint in der Tab-Leiste neben Indy, sobald du Indy öffnest.	The list of all IndY offers, filterable by abbreviation, day, hour and room. Appears in the tab bar next to Indy as soon as you open Indy.
+E-Mail vor der Freigabe (nur Testnutzer)	Email before approval (test users only)
+E-Mail-Tab aus	Email tab off
+E-Mail-Tab an	Email tab on
+E-Mail-Tab	Email tab
+E-Mail	Email
+Eigene	Own
+Eigene 4-stellige PIN nur für LIndy.	Your own 4-digit PIN just for LIndy.
+Eigene Datei	Own file
+Eigener Hintergrund	Own background
+Eigenes	Own
+Eigenes Design	Own design
+Eine Schriftdatei (.ttf oder .otf) vom Handy wählen – sie gilt dann für die ganze App, in jedem Design. „Standard“ nimmt wieder die Schrift des Designs.	Choose a font file (.ttf or .otf) from your phone – it then applies to the whole app, in every design. “Standard” goes back to the design’s font.
+Einrichten	Set up
+Einstellungen	Settings
+Energiesparmodus an: läuft gerade wie Performance.	Battery saver on: currently running like Performance.
+English	English
+Entsperren geändert	Unlock changed
+Entsperren mit	Unlock with
+Erinnerungen	Reminders
+Erlauben	Allow
+Erscheinungsbild	Appearance
+Es werden nur die Möglichkeiten angezeigt, die dein Handy kann und eingerichtet hat.	Only the options your phone supports and has set up are shown.
+Farbe am Homescreen	Colour on the home screen
+Farbe der Widgets	Widget colour
+Farbe wählen	Choose colour
+Farben	Colours
+Ferienmodus	Holiday mode
+Foto oder GIF als Hintergrund, außerhalb des Profils unscharf.	Photo or GIF as background, blurred outside the profile.
+Freitags eine Übersicht, bei wem noch Unterschriften fehlen.	On Fridays, an overview of which teachers still need to sign.
+Für ältere Handys (Start-Modus): Milchglas ohne Brechung und ohne Blur, nur leichte Animationen. Läuft überall flüssig und spart Akku. Neuere Handys schaffen locker Quality.	For older phones (start mode): frosted glass without refraction or blur, only light animations. Runs smoothly everywhere and saves battery. Newer phones easily handle Quality.
+Genau wie beim Entsperren deines Handys: {0}PIN, Muster oder Passwort.	Just like unlocking your phone: {0}PIN, pattern or password.
+Gerade kein Wecker gestellt.	No alert set right now.
+Gilt für alle LIndy-Widgets am Homescreen. Die Änderung erscheint nach ein paar Sekunden.	Applies to all LIndy widgets on the home screen. The change shows up after a few seconds.
+Glas & Tempo	Glass & speed
+Glas-Stil	Glass style
+Google-Konto	Google account
+Handy-Sperre	Phone lock
+Hell	Light
+Hell ab Sonnenaufgang, dunkel ab Sonnenuntergang (Zeiten für Österreich).	Light from sunrise, dark from sunset (times for Austria).
+Heute-Tab	Today tab
+Heute-Tab an · LIndy startet dort	Today tab on · LIndy starts there
+Heute-Tab aus · LIndy startet in Untis	Today tab off · LIndy starts in Untis
+Heutige Übersicht jetzt zeigen	Show today’s overview now
+Hintergrund animiert	Animated background
+Hintergrundbild wählen	Choose background image
+Hintergrundbild ändern	Change background image
+Homescreen lange drücken → Widgets → LIndy. Es gibt Nächste Stunden, Tagesübersicht, Lieblingslehrer und Schnelleintrag.	Long-press the home screen → Widgets → LIndy. There are Next lessons, Day overview, Favourite teacher and Quick entry.
+Im Energiesparmodus des Handys automatisch Performance.	Automatically Performance in the phone’s battery saver mode.
+Immer	Always
+In den Android-Einstellungen erlauben, sonst bleibt es eine normale Benachrichtigung.	Allow it in Android settings, otherwise it stays a normal notification.
+In den Ferien zeigt der Heute-Tab eine Ferien-Startseite mit Countdown bis Schulbeginn, Schulsachen rücken nach unten.	During holidays the Today tab shows a holiday start page with a countdown to the first school day; school things move down.
+Indy-Tab	Indy tab
+Info	Info
+Ist eine Stunde voll, tippe in der Stundenliste auf die Glocke. LIndy schaut alle 15 Minuten nach und meldet sich, sobald jemand austrägt. Danach geht der Wecker von selbst aus.	If an hour is full, tap the bell in the list of hours. LIndy checks every 15 minutes and lets you know as soon as someone leaves. Then the alert turns itself off.
+Jahreszeit	Season
+Jahreszeit im Hintergrund	Season in the background
+Jahreszeit: Schnee vom 1. Dezember bis 6. Jänner.	Season: snow from 1 December to 6 January.
+Jeden Schultag zur gewählten Uhrzeit: Tests und Schularbeiten, fällige Hausübungen, Vertretungen, Entfall, Raumänderungen, deine IndY-Stunden und wann es losgeht. An freien Tagen kommt nichts. Die Übersicht wird beim Öffnen von LIndy aktualisiert.	Every school day at the chosen time: quizzes and exams, homework due, substitutes, cancellations, room changes, your IndY hours and when it starts. Nothing on days off. The overview is updated when you open LIndy.
+Jetzt im Hintergrund prüfen	Check in the background now
+Keins	None
+Klarglas	Clear glass
+Kontrast wählt Schwarz oder Weiß passend zum Hintergrund.	Contrast picks black or white to suit the background.
+LIndy fragt beim Öffnen und nach 30 Sekunden im Hintergrund. Eine eigene PIN liegt verschlüsselt im sicheren Speicher deines Handys.	LIndy asks when you open it and after 30 seconds in the background. Your own PIN is kept encrypted in your phone’s secure storage.
+LIndy ist ein inoffizieller, privater Client für das IndY-System der Schule und nutzt dieselben Server wie die Original-App.	LIndy is an unofficial, private client for the school’s IndY system and uses the same servers as the original app.
+LIndy vergisst den Zugriff auf deine Mails. Du kannst dich jederzeit wieder anmelden.	LIndy forgets the access to your emails. You can sign in again any time.
+LIndy-PIN ändern	Change LIndy PIN
+Lautstärke	Volume
+Liquid Glass auf Leiste, Sheets und großen Flächen. Listen und kleine Knöpfe bleiben leichtes Milchglas.	Liquid Glass on the bar, sheets and large surfaces. Lists and small buttons stay light frosted glass.
+Live-Updates sind für LIndy aus	Live updates are off for LIndy
+Login-Logo	Login logo
+Logo auf dem Login	Logo on the login screen
+Logo-Animation beim frischen Start von LIndy, nicht beim Zurückwechseln aus dem Hintergrund.	Logo animation on a fresh start of LIndy, not when returning from the background.
+Look	Look
+Läuft. In ein paar Sekunden steht hier das Ergebnis.	Running. The result shows up here in a few seconds.
+Material You: die Farbe deines Handy-Hintergrunds, wie im ganzen System.	Material You: the colour of your phone wallpaper, like across the system.
+Mattglas	Matte glass
+Maximale Brechung mit Farbsäumen, Lichtpunkten im Hintergrund und echtem Glas auf Flächen und Knöpfen. Listenkarten bleiben leicht, damit das Scrollen flüssig ist.	Maximum refraction with colour fringes, light spots in the background and real glass on surfaces and buttons. List cards stay light so scrolling is smooth.
+Maximum (z. B. 144 oder 165 Hz): alles, was dein Display kann.	Maximum (e.g. 144 or 165 Hz): everything your display can do.
+Milchigkeit	Frostiness
+Mitteilungen	Messages
+Modus	Mode
+Morgen noch nichts eingetragen	Nothing entered for tomorrow yet
+Morgens: was heute ansteht	Mornings: what’s on today
+Musik	Music
+Nach links oder rechts wischen wechselt den Tab, die Seite folgt dem Finger. In Untis und im Indy-Kalender wechselt Wischen dort weiter Woche bzw. Monat.	Swiping left or right switches tabs; the page follows your finger. In Untis and the Indy calendar, swiping still changes the week or month there.
+Nicht bestätigt, Sperre bleibt aus	Not confirmed, lock stays off
+Noch nicht abgeglichen	Not synced yet
+Noch nicht freigegeben – spätestens ab nächster Woche liest du hier deine Schul-Mails.	Not approved yet – from next week at the latest you’ll read your school email here.
+Noch nie im Hintergrund gelaufen.	Never run in the background yet.
+Noten, Aufgaben und Stamm-Woche wie im Web	Grades, tasks and standard week like on the web
+Noten, SA-Gewicht, eigene Aufgaben, erledigte Hausübungen und die Stamm-Woche sind in der App und auf {0} gleich. Am Server liegen sie verschlüsselt, pro IndY-Konto. Pro Bereich gewinnt der neueste Stand.	Grades, exam weighting, own tasks, finished homework and the standard week are the same in the app and on {0}. They’re stored encrypted on the server, per IndY account. For each area the newest version wins.
+Nur bei {0}	Only with {0}
+Nächste Stunden	Next lessons
+Ohne Erlaubnis kann LIndy dir nichts melden.	Without permission LIndy can’t notify you.
+Ohne Farbe	No colour
+PDF-Übersicht	PDF overview
+Pausen-Countdown	Break countdown
+Pixel-Schnee fällt, Schneehaufen aus Pixeln liegen auf den Karten; mit echtem Wetter auch Regen und Nebel.	Pixel snow falls and pixel snow piles sit on the cards; with real weather also rain and fog.
+Platz-frei-Wecker	Free-place alert
+Profilbild wählen	Choose profile picture
+Prüfen	Check
+Push-Nachricht bei neuer Version	Push message for a new version
+Push-Nachricht mit deinem Tag auf einen Blick.	Push message with your day at a glance.
+Qualität	Quality
+Quelle	Source
+Reihenfolge, verstecken oder nur bei einem anderen Tab zeigen	Order, hide, or show only with another tab
+Schnee fällt über die App und liegt auf den Glasplatten, mit echtem Wetter auch Regen und Nebel. Im Performance-Modus nur ganz sparsam.	Snow falls over the app and settles on the glass panels; with real weather also rain and fog. Very sparing in Performance mode.
+Schnell per {0}. Deine LIndy-PIN ist der Notausgang.	Quickly with {0}. Your LIndy PIN is the emergency exit.
+Schnelleintrag	Quick entry
+Schule	School
+Schwarz	Black
+Shortcut	Shortcut
+Sichern	Back up
+Sichern ging nicht: {0}	Backup didn’t work: {0}
+Sobald ein Update da ist.	As soon as an update is available.
+Sonne	Sun
+Sprache · Language	Language
+Standard-Schrift	Default font
+Standardmäßig aus	Off by default
+Start-Animation	Start animation
+Stil, Untis-Glas, Bildrate	Style, Untis glass, frame rate
+Sync	Sync
+System	System
+Tagesübersicht	Day overview
+Team	Team
+Teilen oder drucken	Share or print
+Test-Benachrichtigung	Test notification
+Testmodus	Test mode
+Tönung	Tint
+Uhrzeit	Time
+Unschärfe	Blur
+Untis-Plan	Untis timetable
+Update-Quelle	Update source
+Updates	Updates
+Verbunden	Connected
+Versteckt	Hidden
+Vorschau	Preview
+Was heute zählt, auf einen Blick. LIndy startet dort.	What matters today, at a glance. LIndy starts there.
+Was ist neu	What’s new
+Was soll der Knopf tun?	What should the button do?
+Weichzeichnen	Blur
+Welche Musik?	Which music?
+Wetter nach	Weather by
+Wetter-Effekte	Weather effects
+Wichtig: Updates lassen sich nur über eine LIndy mit demselben Signatur-Schlüssel installieren. Das Build-Skript nutzt dafür ab jetzt immer den festen LIndy-Schlüssel.	Important: updates can only be installed over a LIndy with the same signing key. From now on the build script always uses the fixed LIndy key.
+Widgets	Widgets
+Wie eines der sechs App-Designs oder ganz eigen. Hell/Dunkel folgt der App.	Like one of the six app designs or completely your own. Light/dark follows the app.
+Wiederhergestellt	Restored
+Wiederherstellen	Restore
+Wochenplan	Week timetable
+Wähle zuerst ein Hintergrundbild. Bis dahin bleibt es Amber.	Choose a background image first. Until then it stays amber.
+Zeigt während der Schulzeit dauerhaft, wie lange es noch bis zur Pause bzw. zum Schluss dauert (ab einer Stunde vor Beginn, nach der letzten Stunde verschwindet sie). Braucht Untis; die Zeiten werden beim Öffnen von LIndy für die nächsten Tage vorgerechnet.\nNow Bar: ab Android 16 / One UI 8 erscheint der Countdown als Live-Update im Status-Chip und in der Samsung Now Bar. Bei manchen One-UI-Versionen muss dafür in den Entwickleroptionen „Live-Benachrichtigungen für alle Apps" an sein.	During school hours, permanently shows how long until the break or the end of school (from one hour before the start; it disappears after the last lesson). Needs Untis; the times for the next days are worked out when you open LIndy.\nNow Bar: from Android 16 / One UI 8 the countdown appears as a live update in the status chip and in the Samsung Now Bar. On some One UI versions “Live notifications for all apps” must be on in the developer options.
+Zoomen und verschieben, welcher Teil des Bildes zu sehen ist	Zoom and move to choose which part of the image is visible
+Zuletzt geprüft: {0}{1}	Last checked: {0}{1}
+nutzer/repo oder https://…/update.json	user/repo or https://…/update.json
+{0} Einstellungen sind zurück. LIndy schließt sich jetzt, öffne sie danach neu.	{0} settings are back. LIndy closes now, open it again afterwards.
+{0} Stamm-Stunden	{0} standard hours
+{0} · voll ab {1}	{0} · full from {1}
+{0}. Dafür wird dein grober Standort (auf ~1 km gerundet) bei Open-Meteo abgefragt, alle 30 Minuten höchstens.	{0}. For this your rough location (rounded to ~1 km) is sent to Open-Meteo, at most every 30 minutes.
+Über LIndy	About LIndy
+Übersicht-Tab	Overview tab
+Übersicht-Tab an	Overview tab on
+Übersicht-Tab aus	Overview tab off
+„Nur bei …“: Der Tab erscheint in der Leiste nur, solange der andere Tab offen ist. Profil bleibt immer sichtbar – dort sind die Einstellungen.	“Only with …”: the tab appears in the bar only while the other tab is open. Profile always stays visible – that’s where the settings are.
++ {0} weitere im Untis-Tab	+ {0} more in the Untis tab
+1 Stunde eingetragen	1 hour entered
+Am	On
+Aufgaben	Tasks
+Beginn {0} · Schluss {1}	Start {0} · end {1}
+Bitte ein Fach eintragen.	Please enter a subject.
+Tabs anpassen	Customise tabs
+Sprache	Language
+Zurücksetzen	Reset

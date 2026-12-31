@@ -1,0 +1,1 @@
+LIndy 4.3.0: LIndy gibt es jetzt auch auf Englisch (Weltkugel auf Heute), Tabs lassen sich anpassen, der Pausen-Countdown ist als Option zurück und im Profil gibt es „Meine IndY-Statistik“ mit Torten, Tabelle und PDF. LUntis heißt jetzt Untis.

@@ -1,0 +1,6 @@
+# Signatur-Schluessel NIE ins Repo
+keystore/
+*.keystore
+*.jks
+build/
+.dart_tool/

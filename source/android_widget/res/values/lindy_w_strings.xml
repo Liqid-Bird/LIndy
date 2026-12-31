@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lindy_w_next_name">LIndy · Nächste Stunden</string>
+    <string name="lindy_w_next_desc">Deine nächsten eingetragenen IndY-Stunden.</string>
+    <string name="lindy_w_day_name">LIndy · Tagesübersicht</string>
+    <string name="lindy_w_day_desc">Heute (oder der nächste IndY-Tag) Stunde für Stunde.</string>
+    <string name="lindy_w_teacher_name">LIndy · Lieblingslehrer</string>
+    <string name="lindy_w_teacher_desc">Bei wem du die meisten IndY-Stunden hattest.</string>
+    <string name="lindy_w_quick_name">LIndy · Schnellzugriff</string>
+    <string name="lindy_w_quick_desc">Eintragen, Universal-Suche und Pausen-Uhr mit einem Tipp.</string>
+    <string name="lindy_w_lesson_name">LIndy · Nächste Stunde</string>
+    <string name="lindy_w_lesson_desc">Fach, Raum und Countdown bis zur nächsten Stunde (aus Untis).</string>
+    <string name="lindy_hce_desc">LIndy · Einträge per NFC teilen</string>
+</resources>

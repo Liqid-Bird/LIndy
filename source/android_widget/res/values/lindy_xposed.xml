@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 4.2: Root-Glas fuer Widgets - vorgeschlagener Bereich des LSPosed/Vector-Moduls -->
+<resources>
+    <string-array name="lindy_xposed_scope">
+        <item>com.google.android.apps.nexuslauncher</item>
+    </string-array>
+</resources>

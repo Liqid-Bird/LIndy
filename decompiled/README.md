@@ -7,3 +7,5 @@ Recovered from the installed APK because the original source folder (`lindy_v3`)
 
 The app itself is written in Dart and only exists here as machine code in `apk/lib/arm64-v8a/libapp.so`.
 This is **not** the original Flutter source and cannot be built with `flutter build`.
+
+`patch560.py` points 5.6.0 to this repository for updates (run it on `5.6.0/apk`, then build with Apktool and sign).

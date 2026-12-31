@@ -1,0 +1,134 @@
+        <!-- LINDY-WIDGETS -->
+        <!-- 4.2: Root-Glas fuer Widgets - LIndy ist zugleich ein LSPosed/Vector-Modul (ohne Root wirkungslos) -->
+        <meta-data android:name="xposedmodule" android:value="true" />
+        <meta-data
+            android:name="xposeddescription"
+            android:value="Echtes Glas für LIndy-Widgets auf dem Homescreen. Bereich: Pixel Launcher." />
+        <meta-data android:name="xposedminversion" android:value="93" />
+        <meta-data android:name="xposedscope" android:resource="@array/lindy_xposed_scope" />
+        <!-- echtes Liquid Glass (Refraktion) braucht Impeller + Flutter GPU, sonst FakeGlass -->
+        <meta-data
+            android:name="io.flutter.embedding.android.EnableImpeller"
+            android:value="true" />
+        <meta-data
+            android:name="io.flutter.embedding.android.EnableFlutterGPU"
+            android:value="true" />
+        <!-- 3.6.6: geteilte IndY-Eintraege (lindy://e/CODE, von der Teilen-Seite) oeffnen LIndy -->
+        <activity-alias
+            android:name="__PKG__.LindyShareLink"
+            android:targetActivity="__PKG__.MainActivity"
+            android:exported="true">
+            <meta-data android:name="flutter_deeplinking_enabled" android:value="false" />
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="lindy" android:host="e" />
+            </intent-filter>
+            <!-- 3.7.2: Teilen-Links oeffnen LIndy direkt (App Link, bestaetigt per .well-known/assetlinks.json) -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="liquid-bird.github.io" android:pathPrefix="/Lindy/e" />
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="liqid-bird.github.io" android:pathPrefix="/LIndy/e" />
+            </intent-filter>
+        </activity-alias>
+        <!-- 3.7.2: NFC Handy an Handy - LIndy spielt beim Teilen kurz eine Karte (nur mit eigener AID) -->
+        <service
+            android:name="__PKG__.LindyHce"
+            android:exported="true"
+            android:permission="android.permission.BIND_NFC_SERVICE">
+            <intent-filter>
+                <action android:name="android.nfc.cardemulation.action.HOST_APDU_SERVICE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.nfc.cardemulation.host_apdu_service"
+                android:resource="@xml/lindy_hce" />
+        </service>
+        <receiver
+            android:name="__PKG__.LindyNextWidget"
+            android:exported="true"
+            android:label="@string/lindy_w_next_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/lindy_w_next_info" />
+        </receiver>
+        <receiver
+            android:name="__PKG__.LindyDayWidget"
+            android:exported="true"
+            android:label="@string/lindy_w_day_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/lindy_w_day_info" />
+        </receiver>
+        <receiver
+            android:name="__PKG__.LindyTeacherWidget"
+            android:exported="true"
+            android:label="@string/lindy_w_teacher_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/lindy_w_teacher_info" />
+        </receiver>
+        <receiver
+            android:name="__PKG__.LindyQuickWidget"
+            android:exported="true"
+            android:label="@string/lindy_w_quick_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/lindy_w_quick_info" />
+        </receiver>
+        <receiver
+            android:name="__PKG__.LindyLessonWidget"
+            android:exported="true"
+            android:label="@string/lindy_w_lesson_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/lindy_w_lesson_info" />
+        </receiver>
+        <service
+            android:name="__PKG__.LindyBgJob"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <receiver
+            android:name="__PKG__.LindyInstallReceiver"
+            android:exported="false" />
+        <receiver
+            android:name="__PKG__.LindyBriefReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+        <!-- 4.0: Anhaenge aus Mails mit einer passenden App oeffnen (nur Dateien aus cache/anhaenge) -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="__PKG__.lindyfiles"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/lindy_files" />
+        </provider>
+        <!-- /LINDY-WIDGETS -->

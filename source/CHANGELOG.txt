@@ -1,0 +1,862 @@
+LIndy – Changelog
+=================
+
+4.3.0 – Englisch, Tabs & Statistik
+----------------------------------
+- i18n.dart (neu): eigenes Text-Widget (gleiche API inkl. const/Text.rich), uebersetzt beim Zeichnen ueber tr():
+  ganzer Text -> Vorlagen mit {0} (i18n_en.dart, kEn/kEnTpl, ~1500 Eintraege) -> Datum -> Teile mit " · ".
+  Alle Dateien importieren Flutter mit "hide Text". KeepText = nie uebersetzen (Taetigkeiten). I18nScope in main.dart.
+  trJson() fuer Widget-Daten, Tagesuebersicht und Pausen-Benachrichtigung; GlassField-/Login-Hinweise, PDF ueber _safe().
+  Nicht uebersetzt: feste Kotlin-Texte (Widgets leer, Benachrichtigungs-Kanaele), alte Changelog-Eintraege.
+  res/values-en/lindy_w_strings.xml: Widget-Namen nach Systemsprache.
+- settings.dart: lang, pauseCountdown, tabsCfg (+ tabConfig()/setTabConfig(); Heute/Uebersicht/E-Mail-Schalter = versteckt).
+- home_shell.dart: _ids() aus tabConfig: show | hide | <tab> (nur solange dieser Tab offen ist).
+- settings_page.dart: _TabsLangPanel (Tabs anpassen, Pausen-Countdown, Sprache), TabEditor, LangPicker.
+- start_page.dart: _PauseCard (1-s-Countdown aus _computeCd, nur im Schultag bzw. ab 1 h vor Beginn), Weltkugel im Kopf.
+- screens/indy_stats_page.dart (neu): Torten nach Typ/Fach mit Antippen (Herausspringen, Halo, Rest blass, Kaertchen),
+  Tabelle mit Suche/Sortieren/Seiten, PDF ueber buildReportPdf. Einstieg: Profil (Zelle, Nothing-Pille, Stunden/Ring).
+- indy_api.computeStats v6: Protokoll mit Taetigkeit 'a' (LogEntry.a).
+- Sichtbares "LUntis" -> "Untis".
+
+4.2.5 – Sync mit LIndy Web
+--------------------------
+- websync.dart (neu): Abgleich mit https://lindy.projects2025.sz-ybbs.ac.at/ ueber api.php (login, store_get, store_put),
+  Sitzungs-Cookies (lindy, lindy_k) in der sicheren Ablage. Bereiche: grades (grades_v1), saw (grades_sa_weight),
+  tasks (myTasks), done (taskDone), plan (settings.weekPlan). Server fuehrt _t (Aenderungszeit je Bereich).
+- Erster Abgleich: zusammenfuehren (Faecher nach Name, Noten ohne Doppelte, Aufgaben nach id, Stamm-Woche nach Tag+Stunde).
+  Danach je Bereich: am Server neuer und lokal unveraendert (oder Server neuer als die lokale Aenderung) -> uebernehmen,
+  sonst lokale Aenderung hochladen.
+- Ausloeser: nach Anmeldung/Start, beim Zurueckkommen in die App, 3 s nach jeder Aenderung (Grades._save, savePlan,
+  StartPage._saveLocal). Nach Uebernahme: Grades.reload(), StartPage liest eigene Aufgaben neu (WebSync.pulled).
+- Anmeldung mit den gemerkten IndY-Zugangsdaten; ohne "Angemeldet bleiben" einmal in Einstellungen → Sync eingeben.
+  Abmelden loescht Sync-Sitzung und Abgleich-Stand.
+- Web (LIndy Web 2.0.1): eigene Aufgaben im App-Format, "erledigt" wie in der App, Speicher beim Zurueckkommen neu laden.
+
+4.2.4 – Übersicht bei Indy
+--------------------------
+- home_shell.dart: _ids(st, cur) - 'overview' steht nach 'indy' und nur, wenn cur 'indy' oder 'overview' ist.
+  LosTabBar/_HyperBar setzen sich bei geaenderter Knopfzahl ohne Feder um (vorhanden); _TabFade arbeitet mit Keys.
+  Einstellung overviewTab bleibt (aus = nie zeigen). Kurzbefehl/Widget-Aktion 'overview' oeffnet sie weiter direkt.
+
+4.2.3 – Akku: Ruhezustand
+-------------------------
+- Befund: Im Leerlauf zeichneten SeasonOverlay (Schnee, seit 4.1.3 in allen Designs, 30 fps), LiquidLight (LiquidOS,
+  30 fps) und die Profil-Effekte (Standard, bis 60 fps) dauernd weiter. Jedes Bild rastert die ganze Szene samt
+  LiquidGlass/Backdrop neu (Impeller ohne Raster-Cache) -> hoher GPU-Dauerverbrauch bei liegendem Handy.
+- fx_clock.dart: fxIdle + FxIdle.poke(). FxScrollPause (umschliesst die App) meldet Beruehrung, Scrollen und
+  Zurueckkommen; nach 20 s ohne Eingabe fxIdle = true. FxLoop plant dann kein Bild mehr (Stopwatch angehalten,
+  Phase bleibt), bei fxIdle = false geht es an derselben Stelle weiter. LiquidLight gleich.
+- Geprueft und unveraendert: Hintergrund (keine Bilder, Musik pausiert, Update-/Energiespar-Timer nur im Vordergrund,
+  Wecker nur an Stundengrenzen), Aurora (aus), Lade-Schimmer (nur waehrend des Ladens).
+
+4.2.2 – LUntis beim Eintragen
+-----------------------------
+- new_entry_page.dart: Knopf (AppIcons.week) im Kopf oeffnet UntisTab als eigene Seite ueber dem Eintrag
+  (Route darueber, der Eintrag bleibt darunter bestehen). Entwurf je Tag (_drafts, nur im Speicher): wird beim
+  Verlassen gemerkt, beim naechsten Oeffnen wieder eingesetzt (Lehrer/Fach/Stunden nur, wenn noch gueltig),
+  nach erfolgreichem Eintragen geloescht; Hinweis "Angefangener Eintrag wiederhergestellt".
+- untis_page.dart: UntisTab hat optional onBack (Zurueck-Knopf im Kopf) und initialDate (Woche + Tag).
+
+4.2.1 – E-Mail ausgeblendet
+---------------------------
+- kMailEnabled = false (lib/mail/gmail.dart): kein E-Mail-Tab, kein E-Mail-Bereich in den Einstellungen.
+  Code, Einstellung mailTab und google_sign_in bleiben; zum Zurueckholen kMailEnabled auf true.
+
+4.2.0 – Root-Glas für Widgets
+-----------------------------
+- Neu: android_widget/kotlin/LindyGlassHook.kt.tpl. LIndy ist zugleich ein LSPosed/Vector-Modul (Legacy-API 82,
+  assets/xposed_init, Manifest-Metadaten xposedmodule/xposedscope -> com.google.android.apps.nexuslauncher).
+  Im Launcher: Hook auf AppWidgetHostView.updateAppWidget + applyContent; fuer LIndy-Widgets bekommt die
+  Wurzel-Ansicht als Hintergrund ViewRootImpl.createBackgroundBlurDrawable() (Fenster-Unschaerfe, 30 dp,
+  Eckenradius = Radius des Glas-Bilds). ClearGlass liegt unveraendert darueber. Fehler werden nur geloggt.
+- Widget: Eckenradius steht in der contentDescription von "bg" ("lindy-glass:24"), nur bei Glas-Designs;
+  bg ist importantForAccessibility="no" (TalkBack liest das nicht vor).
+- update_lindy.sh/setup_arch.sh: fix_xposed() traegt die Quelle api.xposed.info (nur Gruppe
+  de.robv.android.xposed) und compileOnly de.robv.android.xposed:api:82 ein, ProGuard-Keep fuer den Einstieg;
+  install_widgets kopiert assets/xposed_init.
+- LindyGlassHook.kt und LindyWidgets.kt mit kotlinc 2.1.21 gegen android-37.2 + Xposed-API 82 kompiliert.
+
+4.1.6 – Kürzere Teilen-Links
+----------------------------
+- entry_share.dart: Code nicht mehr Base64(JSON), sondern Byte 3 + Felder mit \x1f getrennt (Tag yyMMdd, Absender,
+  je Stunde 7 Felder, Special = Stunde+100), Byte 4 = dasselbe raw-deflate, wenn kuerzer. Beispiel 1 Stunde
+  234 -> 139 Zeichen, 2 Stunden 395 -> ~150. parse() liest weiter das alte JSON-Format; neues Format wird in die
+  JSON-Form uebersetzt und gleich geprueft (Groessengrenze 8000 Byte nach dem Entpacken).
+- web/e/index.html: decode() async, liest Format 3/4 (DecompressionStream 'deflate-raw') und das alte JSON.
+  Wird von lindy beim Veroeffentlichen nach docs/e/ hochgeladen.
+
+4.1.5 – Leistung
+----------------
+- liquid_light.dart: Ticker lief bei jedem Vsync (120 Hz) und rief damit jedes Mal ein volles Frame samt
+  Glas/Backdrop ab, obwohl nur alle 33 ms neues Licht kam. Jetzt Ticker-Stop + Timer(33 ms) wie AuroraBackdrop;
+  Zeit aus eigener Stopwatch (laeuft ueber Stopps hinweg weiter).
+- home_shell: ProgressiveTopBlur (8 BackdropFilter-Streifen) nur, wenn auf dem aktiven Tab eine senkrechte Liste
+  nicht ganz oben steht (_trackBar/_underBar je Tab, ValueListenableBuilder – kein setState der Shell).
+- season.dart: Schneehaufen mit einem MaskFilter-Blur pro Karte statt je Haufen; Nothing-Pixelhaufen als zwei
+  Pfade statt bis zu ~70 drawRect.
+
+4.1.4 – Update-Suche, Umfrage entfernt
+--------------------------------------
+- update.dart: /releases/latest 404 -> Fallback /releases?per_page=20, hoechster Build mit APK (_fromRelease());
+  ist auch die Liste 404, Meldung "Repository privat?". Hintergrund-Check in LindyNative.kt unveraendert (nur latest).
+- lib/survey.dart und der Aufruf in home_shell entfernt.
+
+4.1.3 – Schnee überall
+----------------------
+- Fix: settings.weatherFx und seasonFx hingen an !plain (plain = uiStyle != 0) und waren dadurch in allen
+  Designs außer Standard immer aus; jetzt reine Schalter. Damit laufen auch Weather.refresh und die Schneehauben.
+- season.dart: Stil 1 (LiquidOS/One UI/HyperOS) Flocken r 0,9–2,2 px, Deckkraft 0,22–0,55, 24 statt 28;
+  SnowCap Stil 1 = _heaps(): 2–3 kleine runde Haufen (3–6,5 px hoch) statt Decke; Nothing _pixels(): 2–3 Pixelhaufen.
+- GlassPanel (glass.dart): SnowCap bekommt weatherStyle(st) statt immer klassisch.
+
+4.1.2 – Wetter-Abfrage
+----------------------
+- Wetter: weatherOn() = settings.weatherFx in allen Designs (seasonFx nur noch "Jahreszeit im Hintergrund"
+  der System-Designs); lib/fun/weather_ask.dart fragt einmal ('weatherAsked'): Jahreszeit / echtes Wetter / aus,
+  nach "Neu in LIndy" in home_shell.
+
+4.1.1 – Feinschliff
+-------------------
+- _TabFade: Motion Blur nur sigmaX (Tippen max 2,4 und nur bei seitlichem Schieben, Wischen |v|/900 max 3),
+  Schalter settings.motionBlur ('motionBlur').
+- LosTabBar: LiquidGlass clipBehavior antiAlias – GlassGlow waechst beim Loslassen auf 10x und wurde an der
+  LiquidGlassCapture-Kante als Kasten abgeschnitten.
+
+4.1.0 – Wetter & weiche Kante
+-----------------------------
+- lib/fun/weather.dart: Wx (none/snow/rain/fog), Open-Meteo current=weather_code (Standort auf 2 Nachkommastellen,
+  hoechstens alle 30 min, Cache 'wx'/'wxAt' bis 3 h), shownWeather()/weatherOn(); settings.weatherFx (System-Designs,
+  Standard aus) und weatherReal. Native: location (getLastKnownLocation/getCurrentLocation NETWORK, 10 s),
+  requestLocation; Manifest ACCESS_COARSE_LOCATION (+ uses-feature location optional).
+- season.dart: SeasonOverlay malt Schnee/Regen/Nebel je Stil (0 Standard/OG, 1 dezent, 2 Nothing-Pixel),
+  SnowCap mit Stil, withSnowCap() fuer die Karten der System-Designs (GlassPanel/FrostCard, nicht auf Lese-Seiten).
+- lib/ui/progressive_blur.dart: 8 Streifen mit steigendem Blur (eigene BackdropGroup = eine Aufnahme),
+  Hoehe Statusleiste + 8, nur mit fx.
+
+4.0.0 – Das grosse Update
+-------------------------
+- Heute: _DayFlow (Jetzt + Tagesablauf als ein Strang, _NowLine, kein Stunden-Countdown mehr; Vollbild-Pause
+  bleibt fuer den Widget-Link), Reihenfolge nach Tageszeit, _HolidayHero (Ferienmodus, settings.holidayMode).
+- Fachfarben: lib/fun/subject_colors.dart (WebUntis getSubjects backColor, Screenshot-Farben, Palette).
+- Noten: Verlauf (_ChartPainter), Trend, Zeugnis-Rueckblick (WrappedPage grades:true), Sperre (gradesLock,
+  LindyNative.authenticate, 10 min), Noten-Erfolge.
+- LUntis: teacher_finder.dart (elements(2) oder eigene Lehrer, week(target:)).
+- Mail: Anhaenge (Gmail has:attachment, Cache 'mailAtt', Download in cache/anhaenge, FileProvider lindyfiles).
+- Teilen: QR zu github.com/<repo>/releases/latest (aus updateSource).
+- Theme "Sonne" (lib/sun.dart, NOAA, Mitte Oesterreich), Auto schonen (PowerManager.isPowerSaveMode,
+  settings.level statt glassMode fuer fx/simpleGlass/quality).
+- Widgets: lib/widget_look.dart (7 Designs), SolidCard + Squircle-Pfad in LindyWidgets.kt, Schriftfarbe pro Design.
+- Animation: Motion Blur in _TabFade, BackPreviewTransitions (Predictive Back, Manifest
+  enableOnBackInvokedCallback), DropRefresh/DropPainter, SelectBounce, Appear in Pixeln + Zoom,
+  Schnee mit ignorePause, Wochenend-Moment (einmal pro Freitag).
+
+3.8.0 – Noten-Rechner & neuer Heute-Tab
+---------------------------------------
+- lib/fun/grades.dart (Modell, SharedPreferences 'grades_v1', laeuft im Backup mit), lib/screens/grades_page.dart.
+- Start-Tab: _Section-Kaesten (Kopfzeile auf der Karte), _Note statt loser Hinweistexte, Noten-Bereich nach IndY.
+
+3.7.9 – Squircle-Ecken
+----------------------
+- Ueberall RoundedSuperellipse statt Kreisbogen: 92 BoxDecorations -> ShapeDecoration(RoundedSuperellipseBorder),
+  20 ClipRRect -> ClipRSuperellipse, Rand-/Licht-/Profil-Painter auf RSuperellipse (Kapseln, Schalter-Knopf
+  und Splash bleiben). Schatten laufen ueber Impellers schnellen RSuperellipse-Blur.
+- Konzentrisch: Sheets Standard/iOS 47 (Kapsel 29 + Abstand 18); One UI/HyperOS/Nothing: Knoepfe im Sheet
+  innen = aussen - Abstand (ConcentricScope, concentric()).
+
+3.7.8 – Eigene Schrift
+----------------------
+- Build unter Windows: windows\lindy.cmd (+ lindy.ps1) holt alle Werkzeuge portabel nach C:\LindyBuild,
+  baut mit lindy.sh in Git-Bash und loescht danach alles (--behalten / --aufraeumen).
+  lindy.sh/setup_arch.sh/update_lindy.sh: Pfade ueber LINDY_DL/LINDY_DIR, Windows-Zweig (WIN=1).
+- Einstellungen -> Schrift: TTF/OTF/TTC waehlen (Kopfpruefung), per FontLoader geladen, gilt in allen Designs
+  (auch statt SamsungOne/InterDisplay/GeistMono; Ndot-Ziffern bleiben). "Standard" setzt zurueck.
+- Maleana: Ideen & Design (Logo, QR-Code-Poster).
+
+3.7.7 – Ueber uns
+-----------------
+- Maleana (Plakate & Tests) jetzt immer im Ueber-uns-Tab; Lunara wird erst mit dem KI-Update erwaehnt.
+
+3.7.6 – Fluessigeres Liquid Glass
+---------------------------------
+- Glaskarten einer Seite teilen sich eine Hintergrund-Aufnahme (BackdropGroup) statt je einer pro Karte und Bild.
+- Tab-Leiste + Lupe in einer kleinen LiquidGlassCapture.
+- Android 15+: setFrameRatePowerSavingsBalanced(false) bei 120 Hz/Maximum.
+- Pull-to-refresh-Blase nie mehr schwarz (GlassFade statt Opacity).
+- Tagesfenster: "NFC empfangen" direkt unter der Schnellaktion.
+- Affen³-Modus heisst jetzt Performance-Modus.
+
+3.7.5 – Liquid Glass ohne schwarzes Aufblitzen
+----------------------------------------------
+- Standard/OG: Glas unter Ueberblendungen (Tab-Wechsel, Seiten, Listen) zeigt waehrend des Blendens Milchglas statt Schwarz, danach weicher Uebergang zu echtem Glas.
+
+3.7.4 – Tab-Leiste folgt dem Finger
+-----------------------------------
+- Alle Designs: Auswahl-Anzeige der Tab-Leiste folgt beim Streichen dem Finger (mit Haptik), Wechsel beim Loslassen.
+
+3.7.3 – Empfangen-Shortcut beim Tag
+-----------------------------------
+- Heute -> IndY: leerer, buchbarer Tag hat die Chips "Empfangen" (NFC/QR) und "Eintragen".
+- Tagesfenster (Kalender, buchbarer Tag): Knopf "Von Freund empfangen" unter "Neuer Eintrag".
+
+3.7.2 – NFC Handy an Handy, direkte App-Links
+---------------------------------------------
+- NFC (LindyNfc.kt): Sender = HCE-Dienst LindyHce mit eigener AID F04C494E445931 (antwortet nur, solange
+  "Per NFC" offen ist, max. 3 min), Empfaenger = Reader-Modus. SELECT -> Laenge, READ B0 in 200-Byte-Stuecken,
+  D0 = fertig (Sender sieht Haken). Inhalt = Teilen-Link. "Heute" -> "Empfangen": NFC-Fenster (Wellen-Animation),
+  "Stattdessen QR-Code scannen"; ohne NFC gleich der Scanner. NFC aus -> Knopf zu den Einstellungen.
+- App-Link: https://liquid-bird.github.io/Lindy/e/... oeffnet LIndy direkt (autoVerify). lindy --push legt
+  .well-known/assetlinks.json (SHA-256 des Signatur-Schluessels) ins Repo <nutzer>.github.io (wird bei Bedarf
+  angelegt, .nojekyll) und schaltet Pages ein. Teilen-Seite akzeptiert auch unbekannte neuere Codes.
+- Empfangen: Ergebnis-Haken springen pro Stunde rein (elastisch), Zeilen gestaffelt.
+
+3.7.1 – Mehrere Stunden teilen, automatisch eintragen
+----------------------------------------------------
+- Teilen-Fenster nimmt alle teilbaren IndY-Stunden des Tages (antippen = abwaehlen). Code v2
+  ({v:2, d, f, e:[...]}), eine Stunde bleibt v1 (von 3.6.6 lesbar). Teilen-Seite zeigt alle Stunden.
+- Empfangen traegt sofort ein (vorher wartete das Fenster auf "Eintragen"): je Stunde Pruefung von
+  Buchungsfenster, Angebot, schon eingetragen und Belegung, dann Eintrag; Ergebnis pro Stunde,
+  bei voller Stunde Platz-frei-Wecker.
+
+3.7.0 – Tests verschwinden nach ihrer Stunde
+--------------------------------------------
+- Heute-Tab: Tests/Schularbeiten von heute verschwinden, sobald ihre Stunde vorbei ist. Ende = endTime aus
+  WebUntis (UntisTask.end, neu, auch im Offline-Speicher) bzw. Stundenende aus dem Plan; sonst die Stunde,
+  die zur Anfangszeit beginnt, sonst die (Doppel-)Stunde des Fachs heute (auch fuer eigene Eintraege).
+  Ohne Anhaltspunkt bleibt der Eintrag bis morgen. Pruefung jede Minute (nur neu zeichnen, wenn sich was aendert).
+
+3.6.6 – Eintraege teilen (Link + QR), Profilbild-Ausschnitt, Heute-Tab neu
+--------------------------------------------------------------------------
+- Teilen (lib/share/entry_share.dart): Teilen-Knopf an IndY-Eintraegen im Tages-Fenster und im neuen
+  IndY-Bereich auf Heute (nur echte Stunden, die der Freund noch buchen kann: ab morgen bis +7 Tage).
+  Fenster mit Zusammenfassung, QR-Code, "Per Nachricht senden" (Text + Link) und "Link kopieren".
+  Code = base64url(JSON: Datum, Stunde, Kuerzel, Fach, Taetigkeit, Raum, Lehrer-/Fachname, Vorname).
+  Link: https://<nutzer>.github.io/<repo>/e/#CODE (Teilen-Seite web/e/index.html, LIndy-Look, oeffnet
+  LIndy per intent:// mit einem Tipp, sonst Download-Link zum neuesten Release).
+- Empfangen: lindy://e/CODE (activity-alias LindyShareLink, Link wird vor Flutter abgefangen, damit er
+  nicht als Route landet) oder QR-Code scannen ("Scannen" im IndY-Bereich). Fenster "<Name> teilt einen
+  Eintrag": prueft Buchungsfenster, ob das Angebot beim Empfaenger existiert, Fach, Belegung (voll ->
+  Platz-frei-Wecker) und ob man schon eingetragen ist; Taetigkeit und Fach aenderbar, ein Tipp "Eintragen".
+  Alle Felder aus fremden Links werden geprueft (Laenge, Format).
+- lindy --push laedt die Teilen-Seite nach docs/e/index.html ins Repo und schaltet GitHub Pages einmalig ein
+  (Fehler stoppen nichts; QR in LIndy geht immer).
+- Profilbild: runder Ausschnitt-Editor (crop_editor circle-Modus, Bild ausserhalb abgedunkelt sichtbar),
+  Ergebnis als 600x600-PNG, Original bleibt fuer "Ausschnitt aendern". GIFs bleiben ganz. Antippen des
+  Profilbilds: Neues Foto / Ausschnitt aendern / Entfernen. Bildgroesse jetzt wie angezeigt (EXIF-Drehung).
+- Heute-Tab: Reihenfolge Ferien-Leiste -> Jetzt (Countdown) -> Aenderungen -> IndY (heute + naechster
+  IndY-Tag, mit Teilen, "Noch nichts eingetragen" oeffnet das Tages-Fenster) -> Aufgaben -> Ueber uns.
+  Ferien: schmale Leiste (40 hoch) in der Akzentfarbe ganz oben, immer sichtbar sobald die naechsten Ferien
+  bekannt sind ("in 16 Tagen", in den Ferien "noch 5 Tage"), Antippen zeigt die Daten; die grosse
+  Ferien-Karte ist weg. Einheitliche Abschnitts-Koepfe, Aufgaben auch im Standard-Design als ruhige
+  Tageskarten mit Trennlinien und getoenten Kuerzeln statt Einzelkarten mit Vollfarbe; leichtere Schrift.
+  "Ueber uns" bleibt unten im Heute-Tab und ist zusaetzlich unter Einstellungen -> Ueber LIndy.
+- E-Mail mit Schul-Gmail (Google Workspace for Education): Hinweis im Anmeldefenster und eigene Meldung,
+  wenn der Schul-Admin LIndy noch nicht freigegeben hat.
+- E-Mail-Freigabe-Schalter: kMailOpen (--dart-define=LINDY_MAIL_OPEN=true, gesetzt vom Build-Skript, wenn
+  ~/.lindy/mail_freigegeben existiert und eine Client-ID da ist). Vorher zeigt der Tab "Noch nicht
+  freigegeben - spaetestens ab naechster Woche ...". Langer Druck auf den Hinweis = Testmodus (mailTest)
+  fuer eingetragene Testnutzer; ausschalten in den Einstellungen (E-Mail-Tab -> Testmodus).
+- MainActivity: Cookie-Flush des alten Web-Tabs entfernt.
+
+3.6.5 – E-Mail-Tab statt Web-Tab, Lunara-Backend (aus)
+-------------------------------------------------------
+- Web-Tab komplett entfernt (web_page.dart, webview_flutter, Einstellungen webTab/webUrl/webName/webDesk).
+  Widgets/Benachrichtigungen mit 'tab:web' oeffnen jetzt den E-Mail-Tab.
+- Neuer E-Mail-Tab (mail_page.dart, Schalter "E-Mail-Tab" = mailTab, Standard an):
+  Anmeldung mit dem Google-Konto des Handys (google_sign_in 7, Android Credential Manager, kein Browser),
+  danach holt LIndy die Mails selbst ueber die Gmail-API (Scope gmail.readonly). Posteingang nach Tagen
+  gruppiert, Ungelesene fett mit Punkt, Ziehen zum Aktualisieren, "Aeltere laden", letzter Stand offline
+  sichtbar (Cache nur Absender/Betreff/Vorschau). Mail im Fenster: Text (HTML wird zu lesbarem Text mit
+  antippbaren Links), Anhaenge mit Groesse, "In Gmail oeffnen". Anmeldung erst beim ersten Oeffnen des Tabs,
+  Token wird still erneuert (401 -> neues Token). Abmelden in den Einstellungen (Zugriff wird widerrufen).
+- Build: Web-Client-ID aus ~/.lindy/google_client_id (oder LINDY_GOOGLE_CLIENT_ID) per --dart-define;
+  fehlt sie, zeigt der Tab "noch nicht eingerichtet". R8-Regel fuer den Credential Manager.
+- Lunara (KI-Zusammenfassungen, lib/ai/lunara.dart): fertig eingebaut, aber AUS (kAiFeatures = false) bis
+  zum KI-Update. OpenAI-kompatibel (POST /v1/chat/completions), Zugang nur verschluesselt auf dem Handy,
+  nur mit Zustimmung. Zusammenfassung einer Mail (max. 3 Punkte, Fristen zuerst) und des Posteingangs.
+
+3.6.4 – Uebersicht-Tab wieder da
+--------------------------------
+- Der Uebersicht-Tab (seit 2.5.4 entfernt) ist zurueck: OverviewPage ("Stundenliste") mit allen IndY-Angeboten,
+  Filtern nach Kuerzel, Tag, Stunde und Raum, Belegung, "Woche eintragen" und Eintragen per Fenster.
+  Reihenfolge: Heute, LUntis, Uebersicht, Indy, Web, Profil (ab 3.6.5 E-Mail statt Web). Schalter "Uebersicht-Tab" in den Einstellungen
+  (overviewTab, Standard an). Widgets/Benachrichtigungen mit 'tab:overview' oder 0 oeffnen wieder die Uebersicht
+  (ausgeschaltet -> Indy-Tab).
+- LiquidOS-Leiste: Beschriftungen werden bei bis zu sechs Tabs kleiner statt sich zu ueberlappen (FittedBox).
+
+3.6.3 – Hintergruende nach echten Referenzen, Licht-Shader, Jahreszeiten, Text-Fix in Fenstern
+----------------------------------------------------------------------------------------------
+- FIX: Text in Fenstern der System-Designs (Lehrerauswahl, Changelog, alle Auswahllisten) war kaputt
+  (gross, rot, gelb unterstrichen). Ursache: der neuen Fenster-Route (_SkinSheetRoute, 3.6.2) fehlte ein
+  Material-Vorfahr -> Flutter zeigt dann den Fehler-Textstil. Jetzt Material(type: transparency) um die Seite.
+  Die Schriften selbst waren in Ordnung (Glyphen geprueft).
+- Recherche "Referenzen Marken Hintergruende 2026": die echten Bilder angesehen (rund 110 Referenz-Screenshots,
+  nur als Vorlage, nicht in der App). Neue, eigene Kompositionen im Stil der Marken:
+  LiquidOS: Bogen, Bogen Blau (matte Papierboegen in S/Z-Diagonale, Haarkante, getoenter Schatten),
+  Band, Band Eis (flaches Band in Etagen ueber die ganze Breite, Leuchtkanten, Korn), Roehre (gluehende Glasroehre
+  bzw. polierte Glasplatte), Rosette (schillernde Bluetenblaetter), Scheiben (Glasscheiben mit Jalousie-Licht).
+  HyperOS: Kokon (Schalen mit Gegenlicht), Kapsel, Jade (zwei Glaspillen auf 50 Grad mit gluehendem Rand und
+  leuchtendem Schlitz), Halo (riesiger Ring mit Geisterring), Faecher (Federblaetter), Mattglas (HyperOS-4-Scheiben
+  mit Farbsaum). One UI: Iris, Lagune, Koralle, Schiefer (Glasform mit S-Falte, satte dunkle Raender, warmer Kern,
+  Pastellgrund), Pistazie, Flieder (Satinbaender mit feinen Faeden). Nothing: Sanduhr, Sanduhr Rose (Acryl-Schale
+  und -Kuppel, halbe Kapsel), Linse (unscharfe Makro-Scheibe, ein LED-Glimmen), Saeulen (Scheibenstapel, rote
+  Lasche), Schlaufe (Glasroehre), Rillen (rotes Rillenglas). LiquidOS hat jetzt 7 Bilder (losBg bis 20 erlaubt).
+- LiquidOS: Licht-Shader (shaders/liquid_light.frag, Flutter FragmentProgram): vier weiche Lichtseen und zwei
+  feine Lichtschweife wandern langsam in den Farben des Bildes; Liquid Glass bricht es. Auf 1/5 gerechnet,
+  ~30 Bilder/s, nur ab "Ausgewogen", nicht auf Lese-Seiten; "Bewegung reduzieren" = ruhendes Bild; ohne Shader
+  laeuft alles wie vorher. GLSL mit glslang geprueft (Gegenprobe mit fehlerhaftem Shader schlaegt fehl).
+  update_lindy.sh / setup_arch.sh kopieren shaders/ und tragen sie in die pubspec.yaml ein (LINDY-SHADERS).
+- Jahreszeiten fuer die System-Designs (statt Schneefall und Schneehauben, die bleiben Standard vorbehalten):
+  nur Licht und Farbe (Winter Dez-Feb kuehles Streiflicht und Frosthauch, Fruehling rosa/gruen, Sommer warm,
+  Herbst Bernstein). HyperOS im Winter zusaetzlich feiner Funkenstaub, Nothing ein feines Pixelfeld wie
+  Glyph-Licht. Bewusst kein Glitzer und keine Symbole (wirkt laut Recherche bei allen Marken billig).
+  LiquidOS-Licht im Winter kuehler. Schalter "Jahreszeiten" unter Bewegung (= seasonFx).
+
+3.6.2 – Vollbild-Hintergruende im Stil der Marken, Menue-Glas und Touch-Leuchten
+------------------------------------------------------------------------------------
+- Recherche (Bericht "Hintergruende und Glas der Marken 2026"): Apple legt das Licht in haarfeine Kanten,
+  Xiaomi laesst Raender dunkler Koerper von hinten leuchten, Samsung leuchtet aus dem Kern, Nothing aus LEDs.
+- Hintergruende neu (je 6, hell und dunkel, weiter zur Laufzeit gezeichnet, 0 KB Bilder):
+  LiquidOS Bluete/Haken/Eis/Linse/Azur/Duene, HyperOS Amethyst/Saphir/Bernstein/Rubin/Kobalt/Lagune,
+  One UI Iris/Gletscher/Rose/Vanille/Minze/Flieder, Nothing Glyph/Matrix/Roehren/Kreise/Orange/Gruen.
+  Apple- und Samsung-Namen (Vitra, Himmel, Halo, Daemmerung, Kobaltviolett ...) nicht mehr verwendet.
+- walls.dart: zwei neue Befehle – 7 BAND (flaches Band mit runden Enden, feinem Raster und Leuchtkante,
+  Umriss wie tools/engine.py band_outline) und 8 DOTSX (Punktraster als weichgezeichnete Leuchtebene: LEDs mit
+  Lichthof, Sterne, Funkenstaub). Python-Vorschau und Dart lesen dieselben Daten (Dekodier-Reihenfolge geprueft).
+- Hintergrund immer Vollbild: _LosHeaderWall entfernt. Lese-Seiten (Einstellungen usw.) zeigen das Bild
+  weichgezeichnet statt grau (Walls.image(soft): klein zeichnen, einmal mit Blur hochziehen, als Bild halten).
+  LiquidOS-Karten ueber dem Bild wieder als iOS-Material (etwas dichter: hell B8, dunkel 9E).
+- Fenster/Menues der System-Designs als eigene Route (_SkinSheetRoute) mit Ziehen zum Schliessen:
+  LiquidOS waechst aus dem getippten Knopf (LastTouch, globaler Zeiger-Router) und materialisiert sich
+  (LiquidGlassVisibility), HyperOS hebt weich an und zeichnet den Hintergrund weich (Blur 14), One UI schiebt
+  von unten mit Samsung-Kurve, Nothing blendet kurz ein. Schleier je System (20/15/30/55 %).
+- Menue-Glas je System: LiquidOS Liquid Glass glasiger (Toenung 0,6 statt 0,72), HyperOS Soft Light Glass
+  (70-75 %, Blur 44, Lichtschein von oben), One UI Milchscheibe 85 % mit Blur 40, Nothing "Lucent"
+  (leichte Mattscheibe 86 %, Haarlinie, feines Punktraster oben). Nothing-Leiste ebenfalls Lucent.
+- Touch-Leuchten (_TouchLight) nur an passenden Stellen: Glas-Knoepfe, Glas-Kreisknoepfe, Chips und alles in
+  Fenstern/Menues (TouchLightZone), Tab-Leisten. Nicht auf Karten und Listen. Apple: Licht von innen, das sich
+  ausbreitet, Kante faengt Licht; HyperOS: Licht folgt dem Finger, Farbe aus dem Hintergrund; One UI: leise
+  Aura; Nothing: LED-Punkte um den Finger. Liquid-Glass-Leiste nutzt GlassGlow des Pakets. OG unveraendert,
+  "Bewegung reduzieren" schaltet es ab.
+- IndY-Verbindung: Fehler werden unterschieden (_netError). Ungueltiges/abgelaufenes Zertifikat des
+  Schul-Servers (HandshakeException, CERTIFICATE_VERIFY_FAILED) bekommt eine eigene, klare Meldung statt
+  "Keine Verbindung"; Zeitueberschreitung ebenso. Der Offline-Hinweis oben nennt den Grund (offlineWhy).
+  Anlass: Zertifikat von indy.sz-ybbs.ac.at am 03.12.2026 07:45 UTC abgelaufen (Let's Encrypt, nicht erneuert).
+
+3.6.1 – LiquidOS neu, Liquid Glass im Standard-Design, ohne Suche
+-------------------------------------------------------------------
+- LiquidOS: Schrift Inter (OFL, statische Latin-Instanzen 400/600/700) und Inter Display (opsz 32,
+  300/700) fuer grosse Titel, Sheet-Titel, Profilname und Countdown-Ziffern (duenn wie in iOS-Widgets).
+  Theme-Laufweite wie SF (_appleTracking: Body -0,2 ... Display -1,0). Zellen 17 regular, Overline in
+  Apples Sekundaergrau.
+- LiquidOS: Hintergrund nur im Kopfbereich (_LosHeaderWall: obere 62 %, Bild nach unten verschoben, Verlauf
+  in den Grund); Karten immer deckend mit dem leichten iOS-Schatten (kein Material mehr ueber dem Bild).
+- LosTabBar: Form einstellbar (corner). LiquidOS = abgerundetes Quadrat (Radius 26, Auswahl/Lupe
+  konzentrisch), 66 hoch, beim Scrollen 54. Standard/OG nutzt dieselbe Leiste als Kapsel (echtes Liquid
+  Glass immer in voller Qualitaet, auch im Affen³-Modus); die alte GlassTabBar ist entfernt.
+- Suche komplett entfernt: Suchkreis neben der Leiste, Such-Tab (Affen³), Suchknopf/-pille in den Kopfzeilen
+  (One UI, Nothing, HyperOS), Universal-Suche im Heute-Tab, search_page.dart, Suchknopf im
+  Schnellzugriff-Widget. Die Auswahl-Suchen (Klasse/Lehrer waehlen) bleiben.
+- Musik: in jedem Design verfuegbar (Einstellungen > Musik), die Frage beim Start kommt in jedem Design einmal.
+
+3.6.0 – Vier Designs neu gedacht (Recherche Dez. 2026)
+------------------------------------------------------
+- Recherche (Bericht "Designsprachen Apple Xiaomi Nothing Samsung 2026"): Glas haben 2026 alle; unterscheiden
+  muss, was das Licht tut. Apple bricht es, HyperOS laesst es leuchten, One UI filtert es, Nothing verzichtet.
+- Hintergruende: alle alten Bilder (48 WebP, 2,2 MB) entfernt. Neu je Design 6 eigene Kompositionen, hell und
+  dunkel, die zur Laufzeit gezeichnet werden (lib/ui/walls.dart + walls_data.dart, erzeugt von tools/walls.py):
+  Verlaeufe, Lichtflecken, Pfade, Ellipsen, Satinbaender, Punktraster. Einmal per toImageSync gerendert und als
+  fertiges Bild gehalten (WallView, Cache mit clone/dispose). LiquidOS Vitra/Gletscher/Daemmerung/Himmel/Halo/
+  Silber, HyperOS Violett/Petrol/Kupfer/Smaragd/Lichtbaender/Seide, One UI Glaskern/Acht/Kobalt/Minze/Rose/
+  Schatten, Nothing Raster/Welle/Sonne/Glyph/Stunden/Kapsel.
+- LiquidOS: Glas mit iOS-27-Kontur (contourStrength 0,52 / dunkel 0,9) und Glanz 0,7; iOS-26-Schalter
+  (62 x 28, Kapsel-Knopf, streckt sich beim Druecken), Regler mit Kapsel-Knopf, Zellen-Symbole als Squircle 29/7.
+- One UI: Karten immer deckend (SESL #FCFCFF / #17171A), Milchscheibe 80 % (#CCFCFCFF / #CC3A3A3D) nur auf
+  Schwebendem; Leiste 56 hoch, Auswahl = 10-%-Graupille, gleitet mit Cubic(0.22,0.25,0,1); Recoil-Druckfeder
+  ohne Ueberschwingen; Seitenwechsel als Gleiten mit SESL-Kurven (_OneUiPageTransitions); Dialoge mit
+  Textknoepfen und Trennlinie; Schalter 40 x 22 mit Knopfrand; dicker Quick-Panel-Regler (13).
+- HyperOS: Soft Light Glass (Blur, Flaeche + 10-16 % Wallpaper-Farbe aus Walls.ambient, Lichtkante oben hell,
+  Oberlicht auf Karten); Leuchten am Beruehrpunkt in jedem Pressable (_TouchGlow); Leiste mit Lichtspur unter dem
+  Finger und Ziehen zum Tab, Folme-Feder; Countdown als schwarze Insel mit fetten MiSans-Ziffern; Regler als mit
+  Licht gefuellte Glaspille; 16er-Squircles (grosse Kacheln 22); Titel 30 halbfett; 2.5D-Symbolkacheln.
+- Nothing: flache Leiste ueber die ganze Breite mit Haarlinie, Linien-Symbolen, Geist-Mono-Versalien und einem
+  roten Punkt; Karten und Fenster mit 1-px-Haarlinie; Countdown-Kachel ohne rote Flaeche, Glyph-Punktreihe mit
+  rotem "jetzt"-Punkt; Abhaken invertiert statt rot; Profil mit Glyph-Punktring. Schrift Geist / Geist Mono
+  (SIL OFL, Lizenz unter Einstellungen > Lizenzen).
+- Kleiner: video_player (ExoPlayer) entfernt, das Easter-Egg-Video spielt LindyNative.playVideo (VideoView im
+  Vollbild-Dialog); Widget-Vorschauen als verlustfreie WebP (541 -> 307 KB, pixelgleich); SamsungOne ohne
+  Hinting (78 -> 45 KB); Build mit --obfuscate.
+- lindy.sh: baut nur noch. Veroeffentlichen erst nach dem Test mit "lindy --push" (stellt genau die gebaute APK
+  hoch, prueft die Pruefsumme). Halb fertige Releases werden repariert (aus der neueren lindy.sh uebernommen).
+- setup_arch.sh traegt jetzt auch die Schriften in die pubspec.yaml ein (fehlte bei Neuinstallation).
+
+3.5.7 – Umfrage Runde 2
+-----------------------
+- Umfrage erneut für alle (neue Taste surveyDone2), rote Warnkarte oben: Claude programmiert, was ihr schreibt,
+  auch Blödsinn. Betreff und .txt tragen "Runde 2"
+
+3.5.6 – Umfrage-Versand repariert
+--------------------------------
+- formsubmit.co lehnte Anfragen ohne Herkunft ab ("open this page through a web server"): Referer/Origin-Header
+  ergänzt. Gespeicherte Antworten (surveyPending) gehen beim nächsten Start raus
+
+3.5.5 – Umfrage, kürzere Musik
+-----------------------------
+- Neue Pflicht-Umfrage (lib/survey.dart), einmal je Gerät nach dem Changelog: 6 Auswahl- und 5 Freitextfragen,
+  nicht wegwischbar bis abgeschickt. Versand anonym (nur Version + Design) über formsubmit.co als .txt-Anhang,
+  ohne Netz bleibt die Antwort gespeichert und wird beim nächsten Start nachgeschickt
+- bg_music.mp3: 60 s aus dem Original, 64 kbit/s, Ein-/Ausblenden für die Schleife: 2,4 MB -> 0,5 MB
+- app_icon.png auf 256-Farben-Palette: 0,3 MB -> 75 KB; not_3_dark.webp q80: 283 KB -> 155 KB
+- MiSans ExtraLight/Light entfernt (Flutter nimmt das nächste vorhandene Gewicht)
+
+3.5.4 – Kleiner und ruhiger
+---------------------------
+- Hintergründe als WebP (q92, 1080 breit): 5,9 MB -> 2,4 MB; Los.wallpaperOf lädt .webp
+- Schriften auf Latein beschnitten (fontTools subset): 2,9 MB -> 0,6 MB
+- bg_music.mp3: erste 5 min, 64 kbit/s, Ein-/Ausblenden für die Schleife: 14,5 MB -> 2,4 MB
+- assets/app_icon.png auf 512 px (Launcher-Symbol kommt weiter aus assets/icon): 1,1 MB -> 0,3 MB
+- mobile_scanner unbundled (gradle.properties, Modell kommt über Google Play Services)
+- Standard: Aurora-Animation aus (Schalter entfernt, aurora immer false), Profil-Bildschirmeffekte
+  (Regen/Sterne/Konfetti/Schnee) samt Editor-Abschnitt entfernt; SeasonOverlay nur noch Saison-Schnee
+
+3.5.3 – Sechs Hintergründe pro Design, Nothing-Leiste
+----------------------------------------------------
+- Je Design 6 Hintergründe + flach (losBg 0..6, Picker in Reihen zu 4). Neu, angelehnt an die Recherche zu
+  den vorinstallierten 2026-Hintergründen (eigene Kompositionen, keine Kopien):
+  LiquidOS Faltung/Gletscher/Lichthof (iOS 27 "Celosia", iPhone 18 Pro), One UI Glaskern/Schleife/
+  Morgenbogen/Halbmond (S26, Fold8/Flip8, One UI 9.5), HyperOS Glutbogen/Glasperlen/Lamellen/Horizont
+  (17 Ultra, Redmi Note, HyperOS 4, Super-Wallpaper), Nothing Punktfeld/Ringe/Raster/Röhren (Phone 3a/4a)
+- Nothing: Tab-Leiste als weiße/anthrazit Kapsel mit Kreisen (aktiv rot) und Mono-Beschriftung
+- skinPhysics(): iOS/HyperOS Bouncing, One UI/Nothing Clamping + Android-Stretch (MaterialScrollBehavior)
+- Tab-Wechsel je Design (iOS Fade+Zoom, One UI seitlich 400 ms, HyperOS seitlich+Wachsen 450 ms, Nothing 160 ms Fade)
+- GlassChip, Abhak-Kästchen im Heute-Tab und Haptic.select je Design
+
+3.5.2 – Profil je Design, HyperOS-Milchglas, Wischen im Web-Tab
+----------------------------------------------------------------
+- Profil: in den System-Designs eigener Aufbau statt Profil-Leinwand (_skinProfile): iOS Apple-ID-Seite mit
+  Ring-Karte und Liste; One UI Konto-Karte + zwei Health-Kacheln (SamsungOne-Zahlen, Balken); HyperOS bunte
+  Verlaufs-Kopfkarte + 2×2 farbige Kontrollzentrum-Kacheln (Füllstand); Nothing Widget-Brett (Kreis mit
+  Quote in Ndot, schwarzes Quadrat Fehlstunden, rote Pille Stunden, weiße Pillen). Einstellungen oben im Kopf
+- HyperOS: Karten über Bildern als echtes Milchglas (BackdropFilter.grouped σ 24, ein BackdropGroup pro Seite);
+  bunte Hintergründe "Seide" (Blau→Violett→Pink→Orange) und "Bögen"
+- Web-Tab: WebView bekommt nur senkrechtes Scrollen und Zoomen, seitliches Wischen wechselt den Tab
+- Web-Tab: Cookies werden beim Verlassen der App sofort gespeichert (CookieManager.flush in onPause);
+  vorher war man nach schnellem Schließen abgemeldet
+
+3.5.1 – Neue Looks für One UI, Nothing und HyperOS (Veröffentlichung)
+---------------------------------------------------------------------
+- Nach Referenzbildern neu gestaltet, jedes Design eine eigene Welt:
+  - One UI: Milchglas-Karten (Blur-Look ohne Blur, weiß 62 % / dunkel 55 %) über bunten Verläufen
+    "Regenbogen" und "Flieder"; weiße runde Knöpfe; Leiste als Milchglas-Pille mit dunkler Auswahl-Kapsel;
+    Titel, Knöpfe, Leiste und Abschnitte in SamsungOne 600; Countdown mit dickem Regler-Balken
+  - Nothing: Ndot 57 statt selbst gezeichneter Punktmatrix; geriffelte Hintergründe "Rillen" und "Rot"
+    (oder Punktraster); deckende Widget-Karten (r24); schwarze Kreis-Knöpfe; statt Leiste einzelne Kreise,
+    der aktive rot; Countdown als rote Karte mit Punktmatrix-Zeit und Punktreihe
+  - HyperOS: MiSans in der ganzen App; milchiges Glas mit heller 1-px-Kante (r24) über "Seide" (silberblaue
+    Stofffalten) und "Salbei" (Bögen); Countdown in MiSans ExtraLight mit senkrechter Kontrollzentrum-Kapsel
+- Hintergründe je Design wählbar (Los.wallNamesOf, assets/fx/oui_*, hyp_*, not_*; gemeinsame Nummer, begrenzt)
+- Schriften in assets/fonts; update_lindy.sh kopiert sie und trägt sie zwischen "# LINDY-FONTS"-Markern in
+  die pubspec.yaml ein
+- Profil-Editor und verspielte Effekte weiterhin nur im Standard-Design
+- Große 3.x-Vollbildseite entfernt (Lindy3Page); nach dem Update kommt wieder das kleine "Neu"-Fenster
+
+3.5.0 – Drei neue Designs: One UI, Nothing, HyperOS
+-------------------------------------------------
+- Design-Auswahl: unter "Mehr Designs" One UI (Samsung), Nothing und HyperOS (Xiaomi); uiStyle 3/4/5,
+  Skin-Enum in settings.dart. Sie nutzen das ruhige LiquidOS-Gerüst (liquidOs = true), aber eigene Optik
+  über Los.skin (Farben, Radien, Flächen, Schalter, Segmente, Felder, Fenster, Kopfzeilen, Leisten, Federn)
+- One UI (Werte aus Samsungs SESL9-Ressourcen): Seite #F3F3F5/#010102, Container #FCFCFF/#17171A r26,
+  Blau #387AFF, Knöpfe r18; erweiterte Kopfzeile mit Samsungs Höhen-Tabelle (Titel 34/w600 mittig unten im
+  Lesebereich), darunter Werkzeugzeile mit Zurück links und Aktionen/Suche rechts; schwebende Pille
+  56 hoch, max. 430, Auswahl 10 % Kapsel; Schalter 32×20; Kurve sineOut80; Seitenwechsel Zoom
+- Nothing (Markenfarben, Nothing OS 5.0): Schwarz/Weiß, #1A1A1A-Flächen, Akzent = Schwarz/Weiß, Rot #D71921
+  nur für den laufenden Countdown; Titel und Countdown als selbst gezeichnete 5×7-Punktmatrix (DotText),
+  Überschriften/Knöpfe in Monospace-Großbuchstaben, Punktraster im Hintergrund, Kreis-Knöpfe mit Haarlinie,
+  flache Leiste über die ganze Breite mit invertierter Auswahl, Schalter aus = nur Rand, kurze Bewegungen
+- HyperOS (Werte aus miuix): Seite #F7F7F7/#000, Karten #FFF/#242424 r16, Blau #3482FF/#277AF7; großer
+  Titel 32/w400 links, Suchpille darunter; Abschnitte 14 fett #8C93B0; keine Trennlinien; Schalter 49×28
+  mit federndem Knopf; schwebende Glas-Pille (36 vom Rand) nur mit Symbolen; Fenster 12 vom Rand, r32;
+  Druck-Federn nach Folme (ζ 0,99)
+- Android-Designs: Bestätigungsfenster mit zwei Knöpfen nebeneinander (Abbrechen links)
+- Suche in jedem Design: Standard/OG runde Glas-Suche neben der Leiste, LiquidOS Affen³ als Such-Tab,
+  One UI/Nothing/HyperOS oben in der Kopfzeile (SearchScope)
+- Behoben: Texte liefen auf manchen Handys ineinander (System-Schriftgröße bis 130 % trifft auf feste
+  Höhen) – Schrift wieder fest (MediaQuery.withNoTextScaling)
+- Große Seite (jetzt "LIndy 3.5") erscheint für alle mit Build < 350
+
+3.0.3 – LiquidOS nach iOS 26 neu gebaut
+--------------------------------------
+- Echtes Liquid Glass eingeschaltet: Impeller + Flutter GPU per Manifest (EnableImpeller/EnableFlutterGPU
+  im LINDY-WIDGETS-Block, alte Doppel-Einträge werden entfernt). Vorher lief immer FakeGlass ohne Brechung
+- Tab-Leiste LiquidOS neu (LosTabBar, nach dem Beispiel aus liquid_glass_renderer): Glaskapsel 62 hoch,
+  20 vom Rand, runder Glas-Suchknopf daneben (öffnet die Universal-Suche), beide in einer BlendGroup;
+  ruhige Auswahl gemalt, Akzentfarbe genau auf die Auswahl zugeschnitten; beim Halten/Ziehen schwillt die
+  Leiste um 4,2 % an und eine klare Glas-Lupe (Dispersion -0.3) folgt dem Finger; Auswahl erst beim Loslassen
+- Federn wie SwiftUI (SpringDescription.withDurationAndBounce): Tippen snappy 0,4 s/0,15, Loslassen bouncy
+  0,4 s/0,3 mit Fingergeschwindigkeit, Lupe smooth 0,3 s; Wisch wird 0,3 s vorausgedacht
+- GlassTabBar wieder nur für Standard/OG (LiquidOS-Zweige entfernt)
+- Glas-Werte nach iOS-Preset: Glanz 0,6/0,8, Brechung 60/80, Dispersion 0/-0,15 (Ausgewogen/Quality)
+- Karten über Hintergrundbild: halbdurchsichtiges Material mit feiner Lichtkante (wie Kontakte/Kontrollzentrum),
+  ohne Blur und ohne Schatten; über Grau/OLED/lesbaren Seiten weiter deckend. Radius max. 26
+- Überschriften von Gruppen: 17 pt semibold in normaler Schreibung (iOS 26)
+- Neue Hintergründe (Himmel, Abend, Halo), Glasbänder in Oklab gerechnet, mit Dither, 1290×2796
+- Suchfeld im Heute-Tab nur noch ohne Glas-Leiste (Affen³/Standard/OG)
+- Große 3.0-Seite erscheint für alle mit Build < 303 noch einmal
+
+3.0.2 – LiquidOS runder, Tab-Leiste repariert
+---------------------------------------------
+- Behoben: LiquidOS-Tab-Leiste war in Ruhe unsichtbar bzw. sprang (der leere Glastropfen war ein nicht
+  positioniertes Kind, dadurch schrumpfte der Stack auf Breite 0); Leiste hat jetzt feste volle Breite
+- Schmale Leiste beim Scrollen mit Hysterese (40 px runter / 28 px hoch, nicht im Gummiband am Rand)
+- Runder: kontinuierliche Apple-Ecken (RoundedSuperellipseBorder) für Karten, Flächen und LUntis-Plan,
+  Radien +6 (max. 30), runde Symbol-Kreise in Listen, Eingabefelder als Kapseln, Fenster mit 40er Rundung
+- Glas nur auf der Bedienebene: Knöpfe auf Karten sind ruhige graue Kreise (InCard-Markierung)
+- Countdown im Apple-Stil: dünne große Ziffern, Fortschritts-Ring rechts, "Vollbild" als kleine Kapsel
+- Quality-Glas stärker (Brechung 110, Dispersion -0.55), Ausgewogen leicht stärker
+- Große 3.0-Seite erscheint für alle mit Build < 302 noch einmal
+
+3.0.1 – LIndy 3.0: LiquidOS neu gemacht
+---------------------------------------
+- 3.0.0 war ein Testbuild; die große Vollbild-Seite kommt für alle mit Build < 301 (auch 3.0.0) noch einmal
+- LiquidOS komplett überarbeitet:
+  - Ausgewogen/Quality: echtes Liquid Glass (auch ohne Quality-Modus) mit eigener Einstellung
+    (losGlassSettings: Brechung 72/96, Dispersion -0.28/-0.45) für Tab-Leiste, Knöpfe, Suchfeld, Sheets, Toasts
+  - Tab-Leiste: schwebende Glas-Pille, ruhige Auswahl-Kapsel, beim Tippen/Ziehen hebt sich ein Glastropfen
+    über die Symbole; wird beim Runterscrollen schmal (nur Symbole), beim Hochscrollen wieder voll
+  - Affen³: klassischer Apple-Look ohne Liquid Glass (Milchglas, Leiste über die ganze Breite)
+  - Hintergründe: Grau oder drei Bilder im iOS-Stil (assets/fx/los_1..3_light/dark.jpg, prozedural erzeugt)
+  - deckende Karten mit feinem Schatten, iOS-Schrift (34er Titel mit Datum darüber, 500er/600er Gewichte),
+    Einstellungen als Zeilen statt Kacheln, Trennlinien ab dem Text, sanftere Kurven, Tab-Wechsel mit Zoom
+  - Heute: Glas-Suchfeld, Countdown mit dünnen großen Ziffern, Tests/HÜ als gruppierte Liste mit Abhaken
+  - keine Emojis (auch in den Morgen-Mitteilungen), feinere Vibration (Haptic.soft)
+  - Anmeldung neu im iOS-Stil
+  - weicher Rand oben unter der Statusleiste
+- Auswahl von Hintergrund und Glas-Stufe in der Einführung, auf der 3.0-Seite und unter Einstellungen → Design
+
+3.0.0 – LIndy 3.0: LiquidOS, Heute & Universal-Suche
+----------------------------------------------------
+- Design-Umschalter (uiStyle): 0 Standard, 1 LiquidOS (neuer Standard für alle, auch nach dem Update),
+  2 OG Lindy. Alte Werte bleiben gespeichert, LiquidOS/OG liefern nur Standardwerte (wie bisher OG)
+- LiquidOS: Systemflächen wie iOS (#F2F2F7 / dunkel), deckende Karten ohne Rand und Schatten,
+  großer Titel, neutrale Segmente, keine Feder-Animation; Glas nur auf Tab-Leiste (weichgezeichnet),
+  Sheets und Toasts; ungefärbte Knöpfe als graue Fläche; LUntis-Plan auf deckender Karte
+- Effekt-Regler, Musik, Profil-Editor, Layout-Editor, Bilder, Schnee nur im Standard-Design
+- Echtes Schwarz (OLED) als Schalter unter Design
+- Heute-Tab (vorher Start): Universal-Suche oben, Erledigtes ausgeblendet ("Erledigte anzeigen"),
+  leere Bereiche weg, "Alles erledigt ✓", Ferien-Countdown erst ab 30 Tagen vorher, Zähl-Kacheln entfernt
+- Universal-Suche: Aktionen (Tabs, Pause-Vollbild, IndY eintragen, eigener Test/HÜ, Design, Schwarz,
+  Hell/Dunkel, Updates, Über uns), Lehrer, Fächer, Räume (mit Detail-Fenster: nächste Stunden,
+  IndY-Angebote zum direkten Eintragen), Tests & HÜ, Ferien, IndY-Angebote, Einstellungs-Seiten
+- Offline zuerst: Heute und LUntis zeigen den gespeicherten Stand sofort und laden leise nach;
+  scheitert das Laden, bleibt der Stand mit "Stand HH:MM" stehen
+- Widgets: Schnellzugriff (Knöpfe Suche / Pause / Eintragen), "Nächste Stunde": Countdown öffnet
+  die Pausen-Uhr; Request-Code-Kollision Tagesübersicht/Nächste Stunde (44) behoben
+- Neue App-Aktionen: search, pause_full, settings, settings:<seite>, changed
+- Einführung (3 Seiten) beim allerersten Start vor der Anmeldung; nach dem Update auf 3.0 einmal
+  eine große Vollbild-Seite mit allen Neuerungen und Design-Auswahl
+- Systemschriftgröße wird respektiert (begrenzt auf 85–130 %)
+- Neues App-Icon (vorübergehend): Vogel "LINDY!"; altes Icon liegt in icon_alt/
+- lindy.sh lädt wieder automatisch auf GitHub hoch (Markierung kein_auto_upload entfernt)
+
+2.7.0 – Ferien-Countdown, Serie & neues Widget
+----------------------------------------------
+- Widget "LIndy · Nächste Stunde" (2x2): aktuelle bzw. nächste LUntis-Stunde, Raum, Countdown per
+  Chronometer ("noch 12:34" / "in 5:00"), "Danach: ..." wenn Platz; Wecker an jeder Stundengrenze
+- Start-Tab: Ferien-Countdown (WebUntis + NÖ-Kalender), auch während der Ferien ("noch X Tage")
+- Profil: Abzeichnungs-Serie in Wochen (offene Stunden brechen sie, Ferienwochen nicht;
+  laufende Woche zählt erst, wenn alles abgezeichnet ist)
+- Start-Animation: ohne Unschärfe und Ladebalken, 1,3 s statt 1,85 s
+- lindy.sh: "lindy --hochladen" stellt eine schon gebaute APK auf GitHub; diese ZIP lädt nicht automatisch hoch
+
+2.6.3 – Startet wieder zuverlaessig
+-----------------------------------
+- 2.6.2 lud nicht mehr. Zurueckgenommen (bewaehrtes Verhalten wie 2.6.1):
+  - Zusammenlegen gleichzeitiger IndY-GET-Anfragen und compute()-Auswertung grosser Antworten
+  - Zusammenlegen von WebUntis-Anmeldung und Wochen-Abrufen
+  - paralleler Start (Glas/Einstellungen/Systemfarbe)
+  - Merken von Datei-Pruefungen im Profil
+- Start abgesichert: LiquidGlass.precache (max. 4 s) und Systemfarbe (max. 2 s) mit Fehler-/Zeitschutz,
+  Start-Animation endet spaetestens nach 4 s
+- behalten aus 2.6.2: eigene Zeichenebene je Tab, MediaQuery-Aspekte, Timer nur im Vordergrund,
+  verkleinertes Logo in der Start-Animation, Build-Beschleunigung
+
+2.6.2 – Schneller
+-----------------
+- Start: LiquidGlass.precache, Einstellungen und Systemfarbe parallel
+- MediaQuery.of -> sizeOf/paddingOf/orientationOf/...: Tastatur & Co. bauen nicht mehr ganze Seiten neu
+- RepaintBoundary je Tab (Wischen/Ueberblenden = nur Verschieben) und um den Sekunden-Countdown
+- Start-Animation: Logo einmal bestimmt und verkleinert dekodiert (vorher Dateipruefung in jedem Bild)
+- Profil: Dateipruefungen fuer Fotos/Hintergrund gemerkt
+- IndY: gleichzeitige GET-Anfragen zusammengelegt, grosse JSON-Antworten per compute() im Hintergrund
+- WebUntis: gleichzeitige Anmeldungen und Wochen-Abrufe zusammengelegt
+- Timer (Start-Tab, LUntis-Uhr, Update-Check) nur im Vordergrund bzw. bei sichtbarem Tab
+- Web-Tab-Name in den Einstellungen: Uebernahme nach Tipp-Pause statt bei jedem Buchstaben
+- Build: --split-debug-info (kleinere APK), Gradle-Cache + paralleles Bauen
+
+2.6.1 – Web-Tab einfacher
+-------------------------
+- Desktop-Ansicht standardmaessig an (auch fuer bestehende Installationen einmal zurueckgesetzt)
+- Adresse aendern: Tippen auf Seitentitel oder Stift oeffnet ein Feld mit der aktuellen Adresse,
+  dazu "Diese Seite als Start" und Vorschlaege; kein Zurueck zur leeren Einrichtungsseite mehr
+- Java 21 + abgeschalteter Release-Lint in den Bau-Skripten (Build-Fix fuer neues Android-Gradle-Plugin)
+
+2.6.0 – Neuer Web-Tab
+---------------------
+- Web-Tab (zwischen Indy und Profil): beliebige Website in LIndy
+  - ohne Adresse: Feld "URL eintragen:" mit Erklärung, Vorschläge (Moodle, Teams, Outlook, OneDrive)
+  - bleibt beim Tab-Wechsel geladen, Cookies/Anmeldungen bleiben (auch Microsoft-Login, Drittanbieter-Cookies an)
+  - Kopfzeile mit Zurück, Seitentitel, Neu laden und Menü; Ladebalken; Fehlerseite mit "Nochmal versuchen"
+  - Android-Zurück-Taste: erst im Web zurück
+  - Datei-Upload; PDFs/Office-Dateien und Links wie mailto:/msteams: öffnen die passende App
+  - Desktop-Ansicht für Seiten, die Handys aussperren (Teams)
+  - "Abmelden & Daten löschen" setzt Cookies, Cache und Speicher zurück
+- Einstellungen: Web-Tab-Karte unter dem Start-Tab (an/aus, Name, URL, Desktop-Ansicht)
+- Wischen zwischen Tabs: in der Website selbst gehören die Gesten der Seite, Tab-Wechsel über die Kopfzeile
+- update_lindy.sh installiert webview_flutter
+- neues Komplett-Skript lindy.sh: installiert Fehlendes nach, baut aus der ZIP, prueft die Signatur
+  und stellt die APK als Release auf GitHub (danach reicht im Terminal: lindy)
+- lindy.sh laeuft auf Void Linux (xbps, openjdk17; bei Void-musl automatisch in einem Arch-Container
+  per distrobox), weiterhin auch auf Arch und Debian/Ubuntu; holt den Signatur-Schluessel aus der ZIP
+
+2.5.8 – Wischen zwischen Tabs
+-----------------------------
+- Tabs per Wischen wechseln: Seite folgt dem Finger, Nachbar-Tab schiebt sich herein, Gummi-Effekt am Rand,
+  schnelles Wischen reicht auch bei kurzer Strecke
+- innere Wisch-Gesten haben Vorrang (LUntis-Woche/Tag, Indy-Kalender-Monat, Regler)
+- Schalter "Wischen zwischen Tabs" unter Liquid Glass → Bewegung (Standard: an)
+
+2.5.7 – Pausen-Countdown überall
+--------------------------------
+- Vollbild-Countdown (Symbol oben rechts in der Countdown-Karte): große Ziffern, Fortschritt, Jetzt/Danach,
+  Bildschirm bleibt an, hoch und quer; Tippen schließt
+- Einstellungen → Benachrichtigungen → Pausen-Countdown (beides Standard aus):
+  - dauerhafte Benachrichtigung, zählt selbst herunter (Chronometer), wechselt an jeder Stunden-/Pausengrenze
+    (genaue Wecker), ab 1 Stunde vor Schulbeginn bis Schulschluss
+  - Samsung Now Bar / Live-Update (Android 16, One UI 8): Status-Chip + Now Bar; Knopf, falls Live-Updates
+    für LIndy in Android ausgeschaltet sind
+- neue Android-Berechtigungen: POST_PROMOTED_NOTIFICATIONS, USE_EXACT_ALARM
+
+2.5.6 – Über uns mit Logos
+--------------------------
+- Über uns: GitHub- und Steam-Logo an den Link-Knöpfen (auf weißem Kreis, auch im dunklen Modus sichtbar)
+- Claude-Profilbild mit dem Claude-Logo
+
+2.5.5 – NEUES SECRET VIDEO!!!!
+------------------------------
+- NEUES SECRET VIDEO!!!!
+- Start-Tab: "Über uns" (ganz unten) mit Liquid-Bird (Entwickler, Links zu GitHub und Steam) und Claude
+
+2.5.4 – Ohne Übersicht-Tab
+--------------------------
+- Übersicht-Tab entfernt (Tabs: Start | LUntis | Indy | Profil)
+- Widgets/Pushs mit Ziel Übersicht (z. B. "Platz frei") öffnen den Indy-Tab
+- Layout-Editor bearbeitet nur noch den Indy-Tab
+
+2.5.3 – Profil-Look für die ganze App
+-------------------------------------
+- Vorlagen/Profil-Look für die ganze App (Schalter bei Vorlagen und im Profil-Hintergrund):
+  Hintergrund und Bildschirm-Effekt in allen Tabs, außerhalb des Profils leicht abgedunkelt
+- Profil-Effekte laden nicht mehr nach:
+  - alle Tabs zeichnen sich unter der Start-Animation einmal unsichtbar vor (Bilder, Glas, Effekte)
+  - Tabs bleiben vollständig geladen, unsichtbare werden nur nicht gezeichnet (Animationen pausieren)
+  - scharfer Hintergrund fürs Profil wird kurz nach dem Start im Hintergrund mitgerechnet
+- Tab-Wechsel mitten im Scrollen hält die Effekte im neuen Tab nicht mehr an
+- update_lindy.sh nimmt zusätzliche Medien und Pakete mit
+
+2.5.2 – Schnee, neue Start-Animation & pünktliche Pushs
+-------------------------------------------------------
+- LUntis Ferien/Feiertage:
+  - eingebauter Kalender für Niederösterreich (Weihnachts-, Semester-, Oster-, Pfingst-, Sommer-, Herbstferien
+    und alle schulfreien Feiertage inkl. Mariä Empfängnis, Allerseelen, Hl. Leopold)
+  - WebUntis-Ferien (auch schulautonome Tage) und Ferien aus der QR-Anmeldung haben Vorrang
+  - Kalendertage werden nur gezeigt, wenn an dem Tag wirklich kein Unterricht ist
+  - Optionen in LUntis zeigen, woher die Ferien kommen
+- LUntis Tests: nur die betroffene Stunde ist gelb, keine Umrandung des ganzen Tages mehr
+- Start-Animation neu (Apple-Stil): Logo aus der Unschärfe, dünner Ladebalken, App öffnet sich aus dem Logo
+  wie unter iOS; nutzt das eigene Logo (oder den Schriftzug bei "kein Logo"); App-Zustand bleibt erhalten
+- Schnee:
+  - Dezember, Ausgewogen/Quality: Schneedecke auf großen Glasplatten und Karten
+  - Affen³: sparsamer Schneefall (weniger Flocken, ~12 Bilder/s)
+  - Profil-Vorlagen: Tab "Affen³" (Winterruhe, Stille Nacht, Regentag, Sternennacht, Konfetti, Schlicht)
+  - Profil-Hintergrund: Effekt über den Bildschirm (Schnee, Regen, Sterne, Konfetti)
+- Pushs: Hintergrund-Prüfung immer alle 15 Minuten (Android-Minimum), Update-Check alle 10 Minuten,
+  in der App ebenfalls alle 10 Minuten; Hinweis + Knopf für die Akku-Optimierungs-Ausnahme
+- Profil-Statistik: vom KV entschuldigte/abgezeichnete Tage (Code 5/6) zählen nicht mehr als offen
+  (auch nicht in der Freitags-Erinnerung und im PDF-Export)
+
+2.5.1 – Ferien & Feiertage
+--------------------------
+- LUntis: Ferien, Feiertage und schulfreie Tage (aus WebUntis) sind voll in der LUntis-Farbe gefärbt
+  - mit Namen (z. B. "Weihnachtsferien", "Mariä Empfängnis") und Art (Ferien / Feiertag / Schulfrei)
+  - aufeinanderfolgende Tage = eine Fläche; schmal steht der Name hochkant
+  - Tagesansicht: große Karte statt "Kein Unterricht", Tages-Chips leicht eingefärbt
+  - offline: letzter Stand
+
+2.5 – Tagesübersicht & Start-Animation
+--------------------------------------
+- Tagesübersicht per Push am Morgen (Standard: an, 6:30):
+  - Tests/Schularbeiten, fällige Hausübungen, Vertretungen, Entfall, Raumänderungen, IndY-Stunden, Beginn
+  - Uhrzeit (5:00–10:00, in 5-Minuten-Schritten) und Ein/Aus unter Einstellungen → Mitteilungen
+  - "Heutige Übersicht jetzt zeigen" zum Ausprobieren
+  - an freien Tagen (Wochenende, Ferien) keine Nachricht
+  - wird beim Öffnen von LIndy für die nächsten zwei Wochen vorgerechnet
+- Start-Animation im Apple-Stil (Standard: an): Logo federt herein, Schriftzug zieht sich zusammen,
+  dann zoomt alles durch und die App erscheint. Nur beim frischen Start, nicht beim Zurückwechseln.
+  Abschaltbar unter Liquid Glass → Bewegung. Hinweise und Pop-ups kommen erst danach.
+- LUntis: Tage mit Test/Schularbeit farbig umrandet (Schularbeit rot, Test orange), Kürzel unter dem Datum,
+  Karte mit allen Prüfungen in der Tagesansicht, Rahmen auch an den Tages-Chips
+
+2.4.6 – Affen³ & Challenges
+---------------------------
+- Performance-Modus heißt jetzt Affen³-Modus
+- Wochen-Challenges: Schluss ist am Freitag ("noch X Tage" zählt nur bis Freitag, am Wochenende "Woche vorbei")
+- Challenges ohne echte Wahl entfernt: 3/5 Stunden, 3 Tage, Frühaufsteher, Doppelpack, 3× abzeichnen
+  - neu: Fach, das du bei IndY noch nie hattest; bei 2 bzw. 3 Lehrern; 3 Fächer
+  - nie zwei ähnliche zugleich (z. B. 2 und 3 Fächer)
+  - die Zahl geschaffter Challenges im Schuljahr wird mit den neuen Challenges neu gezählt
+- KV: Code 6 = "Vom KV abgezeichnet" (wurde als "nicht entschuldigt" angezeigt)
+- LUntis: die Heute-Tönung über die ganze Spalte ist weg (sah aus wie eine verlängerte Stunde, z. B. bei COPR)
+
+2.4.5 – Schneller & Wrapped zum Schulschluss
+--------------------------------------------
+- Performance (ohne Qualitätsverlust), besonders für Snapdragon 8 Elite Gen 5 und Tensor G5:
+  - Deko-Effekte (Wolken, Auren, Rahmen, Verläufe, Schnee) wecken die App nur noch, wenn wirklich
+    gezeichnet wird, statt bei jedem Vsync (120/144/165 Hz) alle Glasflächen neu zu rendern
+  - LUntis: ein unsichtbarer Ladebalken lief dauernd weiter und ließ die App ununterbrochen mit voller
+    Bildrate zeichnen, behoben
+  - Bildrate: „Maximum“ wählt den schnellsten Display-Modus ausdrücklich (manche Hersteller-ROMs ließen
+    Apps sonst bei 60/90 Hz); „Automatisch“ im Quality-Modus = gleichmäßige 120 Hz
+  - vergangene Tage/Stunden in LUntis brauchen eine Zeichenebene statt zwei
+- IndY Wrapped nur zum Schulschluss: ab dem letzten Schultag in Niederösterreich bis Ende August
+  (2027: ab Fr, 2. Juli), mit Hinweis in der App und Push-Nachricht
+- Start-Tab: IndY-Stunden zählen als Stunde (wurden als Freistunde angezeigt)
+
+2.4.4 – LUntis-Glas einstellbar
+-------------------------------
+- Einstellungen → Liquid Glass → LUntis-Plan: Glas hinter dem Wochenplan mit Live-Vorschau
+  - Stile: Milchglas, Klarglas, Deckend, Aus
+  - Regler: Weichzeichnen (0–40) und Milchigkeit (0–100 %)
+- Einstellungen zusammengefasst:
+  - Sichern, Wiederherstellen und PDF-Übersicht in einer Kachel „Daten & Export“
+  - Musik unter „Aussehen“ statt bei „Sicherheit & Daten“
+  - „Animierter Hintergrund“ bei Bilder → Hintergrund (dort, wo das Hintergrundbild eingestellt wird)
+  - Liquid Glass gegliedert in Qualität, Look, LUntis-Plan und Bewegung
+
+2.4.3 – Milchglas
+-----------------
+- LUntis: Hintergrund des Wochenplans ist jetzt blurry Milchglas (bleibt beim Wochenwechsel stehen, nur der Plan schiebt sich)
+
+2.4.2 – Gruppen in einem Balken
+-------------------------------
+- LUntis: zwei Gruppen im selben Fach zur selben Zeit (z. B. COPR, auch ITSI_1/ITSI_2) = ein Balken statt zwei nebeneinander
+- Lehrer und Räume beider Gruppen stehen zusammen in der Stunde; ändert sich bei einer Gruppe etwas, ist es grün markiert
+- Entfällt nur eine Gruppe, bleiben die beiden getrennt, damit man den Entfall sieht
+
+2.4.1 – Feinschliff
+-------------------
+- LUntis: heute schon geschaffte Stunden werden grau (Woche und Tag), wie vergangene Tage
+- Tab-Leiste: die Auswahl-Blase ist ein runder Kreis, auch bei fünf Tabs
+- Start-Tab abschaltbar: Einstellungen, neben dem OG-Modus. Aus = LIndy startet in LUntis
+
+2.4 – Start-Tab, fremde Pläne & Animationen
+-------------------------------------------
+- Neuer Start-Tab (die App startet jetzt dort):
+  - Tests, Schularbeiten und Hausübungen für diese und nächste Woche, nach Tagen sortiert
+  - kommt aus WebUntis (Prüfungen, Hausübungen) und aus dem Stundenplan
+  - eigene Einträge mit dem Plus, Hausübungen abhaken
+  - Live-Countdown bis zur Pause, zum Schulbeginn oder zum Schluss, mit nächster Stunde und Raum
+  - Änderungen im Plan für heute und morgen auf einen Blick
+- LUntis:
+  - Pläne von anderen Klassen, Lehrern und Räumen ansehen (Lupe oben), zuletzt angesehene gemerkt
+  - Animation beim Wechseln von Woche und Tag (auch beim Wischen)
+  - leserlicher: Wochentage bleiben oben stehen, ruhiger Untergrund hinter dem Plan, größere Schrift
+  - Fehler behoben: Parallelstunden wurden so schmal, dass nur noch einzelne Buchstaben zu sehen waren,
+    und ganztägige Einträge belegten eine eigene Spalte über den ganzen Tag
+- Push-Nachricht und Pop-up, sobald eine neue LIndy-Version da ist
+- Nach jedem Update zeigt LIndy einmal, was neu ist (auch unter Einstellungen → Über LIndy)
+- Leichte Animationen jetzt auch im Performance-Modus (Tabs, Listen, Einstellungen)
+- Der Kalender-Tab heißt jetzt „Indy“
+- Tab-Reihenfolge: Start · Übersicht · LUntis · Indy · Profil
+
+2.3.2 – LUntis per QR-Code
+--------------------------
+- LUntis mit dem QR-Code aus WebUntis verbinden (Profil → Freigaben)
+  - mit der Kamera scannen, Taschenlampe inklusive
+  - oder einen Screenshot/ein Foto des QR-Codes hochladen
+  - oder den QR-Link aus der Zwischenablage einfügen
+- Kein Passwort nötig, funktioniert auch bei Schulen mit Microsoft- oder IServ-Anmeldung
+- Der Schlüssel aus dem QR-Code liegt verschlüsselt im sicheren Speicher
+- update_lindy.sh hält sich ab jetzt selbst aktuell (neuere Fassung aus der ZIP)
+
+2.3.1 – Kleinigkeiten
+---------------------
+- LUntis: vergangene Tage dieser Woche ausgegraut und dunkler (Woche und Tag)
+- Tagesansicht zeigt bei vergangenen Tagen ein "Vorbei"-Schild
+
+2.3 – LUntis & neue Einstellungen
+---------------------------------
+- Neuer Tab LUntis: Stundenplan im Untis-Format (Woche) und Tagesansicht
+  - Vertretungen, Raumänderungen, Entfall, Prüfungen und Infos auf einen Blick
+  - Doppelstunden zusammengefasst, Fachfarben, Jetzt-Linie, Wischen für Woche/Tag
+  - Änderungen pro Tag als Liste, Details zu jeder Stunde
+  - Deine IndY-Stunden direkt im Plan
+  - Schule suchen und anmelden direkt im Tab, offline der letzte Stand
+- Neue Tab-Reihenfolge: Übersicht · LUntis · IndY · Profil, Start im LUntis-Tab
+- Der Kalender heißt jetzt IndY
+- Einstellungen neu: übersichtliche Kacheln, immer Milchglas und weicher Hintergrund
+- Lesbarkeit ist keine Einstellung mehr, sondern fest eingebaut
+- App-Sperre: Fingerabdruck, Gesicht oder Handy-Sperre wählbar (je nach Handy), oder LIndy-PIN
+
+2.2.1 – Mehr Tempo
+------------------
+- Ruhige 60 Hz als Standard (einstellbar unter Liquid Glass: Auto / 60 Hz / Max)
+- Leichtere Glas-Karten in Stundenliste und Kalender, kleine Knöpfe als Milchglas
+- Performance-Modus ganz ohne teuren Weichzeichner (ideal für ältere Handys)
+- Effekte (Hintergrund, Auren, Rahmen, Schnee) pausieren kurz beim Scrollen
+- Deko-Animationen mit weniger Bildern pro Sekunde, einzeln neu gezeichnet
+- Etwas schwächere Auren, kleinere Schatten, weniger Farbsaum im Quality-Modus
+
+2.2 – Das große Update
+----------------------
+Neu
+- IndY Wrapped: Jahresrückblick im Story-Stil, als Bild teilbar
+- Wochen-Challenges: jede Woche drei neue, mit eigenen Abzeichen
+- Saison-Looks: Winter, Weihnachten, Halloween, Frühling, Sommer
+- Neue Auren „Schnee“ und „Blüten“, Schneefall im Dezember
+- Saison-Erfolge (z. B. Adventsfleiß, Weihnachtself, Gruselstunde)
+- Ziel-Prognose als Statistik („100 h erreicht am …“)
+- Platz-frei-Wecker: Glocke bei vollen Stunden, Meldung sobald ein Platz frei wird
+- Erinnerungen: „Morgen noch nichts eingetragen“ und fehlende Unterschriften (freitags)
+- Wochenplan: Stamm-Stunden festlegen, „Woche eintragen“ mit einem Tipp
+- App-Sperre mit PIN und Fingerabdruck
+- LUntis: WebUntis-Stundenplan zeigt Freistunden und Kollisionen bei jedem Angebot
+- PDF-Übersicht mit Stunden, Unterschriften und Fehlstunden
+- Looks teilen per Code oder QR
+- Akzentfarbe „System“ (Material You)
+- Einstellungen sichern und wiederherstellen (samt Bildern)
+- Offline-Modus: letzte Daten bleiben ohne Netz sichtbar
+- Updates direkt in der App (über ein GitHub-Release)
+
+Technik
+- Fester Signatur-Schlüssel für alle Rechner: kein „App nicht installiert“ mehr
+- Versionsnummer wird automatisch gesetzt
+
+2.1 – Erfolge & OG-Modus
+------------------------
+- Erfolge: Stunden-Meilensteine, Lehrer-Erfolge mit Namen
+  (z. B. „20 Stunden bei Zauner Stefan“), lustige und geheime Erfolge
+- Erfolge-Karte im Profil, Abzeichen frei platzierbar, Meldung bei neuen Erfolgen
+- Fertige Profil-Vorlagen (Galaxie, Neon, Feuer, Eis, Royal, Gamer, Pastell,
+  Minimal, Statistik-Profi) und eigene Vorlagen speichern
+- OG-Modus: nur Grundfunktionen, ohne Anpassungen – Erfolge bleiben
+- Start im Performance-Modus mit Hinweis für ältere Handys
+- Fix: „Vom KV entschuldigt“ wurde als fehlend angezeigt
+  (Status-Code jetzt im Tages-Fenster sichtbar)
+
+2.0 – Neuer Look
+----------------
+- Komplett neues Liquid-Glass-Design mit Quality-Modus
+- Homescreen-Widgets (nächste Stunden, Tagesübersicht, Schnelleintrag, Lieblingslehrer)
+- Belegungsanzeige bei jedem Angebot
+- Profil-Editor (Fotos, Texte, Auren, animierte Rahmen, Statistiken)
+- Layout-Editor für Übersicht und Kalender
+- Hintergrund mit Bildausschnitt und Lesbarkeits-Einstellungen

@@ -76,22 +76,41 @@
   var code = (location.hash || '').replace(/^#/, '');
   var $ = function (id) { return document.getElementById(id); };
 
-  function decode(c) {
-    if (!/^[A-Za-z0-9_-]{10,1400}$/.test(c)) return null;
+  // alte Links: JSON ('{'); ab LIndy 4.1.6 kompakt: Byte 3 = Felder mit \x1f getrennt, 4 = dasselbe mit Deflate
+  async function decode(c) {
+    if (!/^[A-Za-z0-9_-]{10,3000}$/.test(c)) return null;
     try {
       var b = c.replace(/-/g, '+').replace(/_/g, '/');
       while (b.length % 4) b += '=';
       var bin = atob(b), bytes = new Uint8Array(bin.length);
       for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-      var j = JSON.parse(new TextDecoder('utf-8').decode(bytes));
+      var j;
+      if (bytes[0] === 3 || bytes[0] === 4) {
+        var body = bytes.subarray(1);
+        if (bytes[0] === 4) {
+          var st = new Blob([body]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+          body = new Uint8Array(await new Response(st).arrayBuffer());
+        }
+        var p = new TextDecoder('utf-8').decode(body).split('\x1f');
+        if (p.length < 9 || (p.length - 2) % 7 || !/^\d{6}$/.test(p[0])) return null;
+        j = { v: 2, d: '20' + p[0].slice(0, 2) + '-' + p[0].slice(2, 4) + '-' + p[0].slice(4), f: p[1], e: [] };
+        for (var k = 2; k < p.length; k += 7) {
+          var h = parseInt(p[k], 10);
+          j.e.push({ k: h >= 100 ? 's' : 'n', h: h % 100, t: p[k + 1], s: p[k + 2], a: p[k + 3],
+            r: p[k + 4], tn: p[k + 5], sn: p[k + 6] });
+        }
+      } else {
+        j = JSON.parse(new TextDecoder('utf-8').decode(bytes));
+      }
       if (!j || !/^\d{4}-\d{2}-\d{2}$/.test(j.d)) return null;
       var l = j.v === 1 ? [j] : (j.v === 2 && Array.isArray(j.e) ? j.e : []);
-      l = l.filter(function (e) { return e && typeof e.h === 'number' && e.t; });
+      l = l.filter(function (e) { return e && typeof e.h === 'number' && !isNaN(e.h) && e.t; });
       return l.length ? { d: j.d, f: j.f, e: l } : null;
     } catch (e) { return null; }
   }
 
-  var j = decode(code);
+  decode(code).then(show);
+  function show(j) {
   if (!j) {
     // neueres Format, das diese Seite noch nicht kennt: LIndy selbst prueft den Code
     if (!/^[A-Za-z0-9_-]{10,3000}$/.test(code)) { $('bad').hidden = false; return; }
@@ -126,6 +145,7 @@
     $('hint').textContent = 'Öffne diesen Link auf deinem Handy mit LIndy, um dich einzutragen.';
   }
   $('ok').hidden = false;
+  }
 })();
 </script>
 </body>
