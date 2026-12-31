@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lindy_hce_desc">LIndy · Share entries via NFC</string>
+    <string name="lindy_tile_name">Next lesson</string>
+    <string name="lindy_tile_none">No lessons</string>
+    <string name="lindy_w_day_desc">Today (or the next IndY day) hour by hour.</string>
+    <string name="lindy_w_day_name">LIndy · Day overview</string>
+    <string name="lindy_w_lesson_desc">Subject, room and countdown to the next lesson (from Untis).</string>
+    <string name="lindy_w_lesson_name">LIndy · Next lesson</string>
+    <string name="lindy_w_next_desc">Your next IndY hours you have entered.</string>
+    <string name="lindy_w_next_name">LIndy · Next hours</string>
+    <string name="lindy_w_quick_desc">Enter, universal search and break clock with one tap.</string>
+    <string name="lindy_w_quick_name">LIndy · Quick access</string>
+    <string name="lindy_w_teacher_desc">Who you had the most IndY hours with.</string>
+    <string name="lindy_w_teacher_name">LIndy · Favourite teacher</string>
+</resources>

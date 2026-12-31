@@ -1,0 +1,51 @@
+.class public final Lr51;
+.super Ljava/lang/Object;
+.source "r8-map-id-f014a6a2d861ddefe1638fee7c5df9ca9df448a2910f4f22e0904a8c1206e9bf"
+
+# interfaces
+.implements Ljava/lang/Iterable;
+.implements Loj0;
+
+
+# instance fields
+.field public final synthetic V:Law;
+
+
+# direct methods
+.method public constructor <init>(Law;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lr51;->V:Law;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final iterator()Ljava/util/Iterator;
+    .locals 1
+
+    .line 1
+    new-instance v0, Lzv;
+
+    .line 2
+    .line 3
+    iget-object p0, p0, Lr51;->V:Law;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, p0}, Lzv;-><init>(Law;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-object v0
+.end method

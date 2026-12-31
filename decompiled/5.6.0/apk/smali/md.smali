@@ -1,0 +1,149 @@
+.class public final synthetic Lmd;
+.super Ljava/lang/Object;
+.source "r8-map-id-f014a6a2d861ddefe1638fee7c5df9ca9df448a2910f4f22e0904a8c1206e9bf"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic V:I
+
+.field public final synthetic W:I
+
+.field public final synthetic X:Ljava/lang/Object;
+
+.field public final synthetic Y:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljw;ILjava/lang/Object;)V
+    .locals 1
+
+    .line 14
+    const/4 v0, 0x1
+
+    iput v0, p0, Lmd;->V:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lmd;->X:Ljava/lang/Object;
+
+    iput p2, p0, Lmd;->W:I
+
+    iput-object p3, p0, Lmd;->Y:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lqd;Lpd;Lk11;I)V
+    .locals 0
+
+    .line 1
+    const/4 p2, 0x0
+
+    .line 2
+    iput p2, p0, Lmd;->V:I
+
+    .line 3
+    .line 4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 5
+    .line 6
+    .line 7
+    iput-object p1, p0, Lmd;->X:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    iput-object p3, p0, Lmd;->Y:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    iput p4, p0, Lmd;->W:I
+
+    .line 12
+    .line 13
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lmd;->V:I
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lmd;->Y:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    iget v2, p0, Lmd;->W:I
+
+    .line 6
+    .line 7
+    iget-object p0, p0, Lmd;->X:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    packed-switch v0, :pswitch_data_0
+
+    .line 10
+    .line 11
+    .line 12
+    check-cast p0, Ljw;
+
+    .line 13
+    .line 14
+    iget-object p0, p0, Ljw;->c:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    check-cast p0, Lby0;
+
+    .line 17
+    .line 18
+    invoke-interface {p0, v2, v1}, Lby0;->g(ILjava/lang/Object;)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+
+    .line 22
+    :pswitch_0
+    check-cast p0, Lqd;
+
+    .line 23
+    .line 24
+    check-cast v1, Lk11;
+
+    .line 25
+    .line 26
+    invoke-static {v1}, Lpd;->c(Lk11;)I
+
+    .line 27
+    .line 28
+    .line 29
+    move-result v0
+
+    .line 30
+    invoke-virtual {p0, v0, v2}, Lqd;->d(II)V
+
+    .line 31
+    .line 32
+    .line 33
+    return-void
+
+    .line 34
+    nop
+
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

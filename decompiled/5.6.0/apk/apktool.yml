@@ -1,0 +1,23 @@
+version: 2.12.1
+apkFileName: LIndy-5.6.0.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 24
+  targetSdkVersion: 36
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 560
+  versionName: 5.6.0
+doNotCompress:
+- arsc
+- jpg
+- mp3
+- mp4
+- png
+- so
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
